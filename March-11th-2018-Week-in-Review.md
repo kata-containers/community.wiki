@@ -1,9 +1,13 @@
 # March 11th 2018 Week in Review
 
-This is a first of our series of posts that will happen weekly or bi-weekly. It will start will a basic format and grow from there. So if your new and just following then hopefully some of the links can help you get caught up to where the community is tracking today.  
+This is a first of our series of posts that will happen weekly or bi-weekly. It will start with a basic format and grow from there. So if your new and just following then hopefully some of the information included can help you get caught up to where the community is tracking today.  
 
-### Notable Pull Requests:  
-
+### Notable Pull Request Information:  
+Runtime  
+* It's happened the initial import of virtcontainers to Kata Containers runtime. It is a Go library designed to manage hardware virtualized pods and containers. It is the core Clear Containers framework and will become the core Kata Containers framework today. Efforts ongoing cleaning things up.  
+* After the import the initial runtime CLI implementation was added.
+* Early start to the kata API is ongoing and has been extended to include K8s pods, Storage, Network, plugins, VM templates, and proxy.
+* With the initial import of virtcontainers runtime into Kata Containers runtime we now have the beginnings of a plugin for hypervisor which will add the ability to communicate with qemu initially.
 
 ### Getting in touch with the community:  
 
