@@ -1,6 +1,8 @@
 # March 11th 2018 Week in Review
 
-This is a first of our series of posts that will happen weekly or bi-weekly. It will start with a basic format and grow from there. So if your new and just following then hopefully some of the information included can help you get caught up to where the community is tracking today.  
+This is a first of our series of posts that will happen weekly or bi-weekly. It will start with a basic format and grow from there. So if your new and just following then hopefully some of the information included can help you get caught up to where the community is tracking today. 
+
+If your looking to kick the tires and try things out with the current code base you can get it integrated and running with OpenStack Zun which is the OpenStack Container Service. Read through the public post to get this working with DevStack today [here](https://gist.github.com/eadamsintel/86bd12acd7052ea061766f9698f69819). 
 
 ### Notable Pull Request Information:  
 Runtime  
