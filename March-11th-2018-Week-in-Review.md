@@ -9,10 +9,11 @@ This is a first of our series of posts that will happen weekly or bi-weekly. It 
 
 ### How to get involved:  
 https://github.com/kata-containers/community/blob/master/CONTRIBUTING.md  
-</br>
+
+### Meeting Discussion March 12th
+* Discussed virtcontainers proposed API extensions since the initial merge
 
 ### Meeting Schedules  
-</br>
 
 | Working Committee Schedule | Architecture Committee Schedule |  
 |:-------------------------------------------------:|:-----------------------------------------------:|  
