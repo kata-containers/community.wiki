@@ -4,8 +4,7 @@ This is a first of our series of posts that will happen weekly or bi-weekly. It 
 
 If your looking to kick the tires and try things out with the current code base you can get it integrated and running with OpenStack Zun which is the OpenStack Container Service. Read through the public post to get this working with DevStack today [here](https://gist.github.com/eadamsintel/86bd12acd7052ea061766f9698f69819). 
 
-### Notable Pull Request Information:  
-Runtime  
+### Notable Pull Request Information:    
 * It's happened the initial import of virtcontainers to Kata Containers runtime. It is a Go library designed to manage hardware virtualized pods and containers. It is the core Clear Containers framework and will become the core Kata Containers framework today. Efforts ongoing cleaning things up.  
 * After the import the initial runtime CLI implementation was added.
 * Early start to the kata API is ongoing and has been extended to include K8s pods, Storage, Network, plugins, VM templates, and proxy.
