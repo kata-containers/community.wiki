@@ -10,7 +10,14 @@ If your looking to kick the tires and try things out with the current code base 
 * Early start to the kata API is ongoing and has been extended to include K8s pods, Storage, Network, plugins, VM templates, and proxy.
 * With the initial import of virtcontainers runtime into Kata Containers runtime we now have the beginnings of a plugin for hypervisor which will add the ability to communicate with qemu initially.
 
-### Getting in touch with the community:  
+### Getting in touch with the community:
+We would love to see you get involved. Come and speak to us. We have several ways that you can connect to us from IRC, Slack, mailing list, etc. the links to each are below.
+
+[Mailing List](http://lists.katacontainers.io/)  
+Freednode IRC [#kata-dev](http://webchat.freenode.net/?channels=kata-dev) [#kata-general](http://webchat.freenode.net/?channels=kata-general)  
+Slack [Channel](https://katacontainers.slack.com/) or [invite](http://bit.ly/KataSlack)  
+[Facebook](https://www.facebook.com/KataContainers)  
+[Twitter](https://twitter.com/KataContainers)  
 
 ### How to get involved:  
 https://github.com/kata-containers/community/blob/master/CONTRIBUTING.md  
