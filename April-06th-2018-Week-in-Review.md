@@ -8,6 +8,12 @@ This is a second of our series of posts that will happen weekly or bi-weekly. It
 * Support for hot plugging VFIO devices
 * Added developer guide
 
+### Meeting Discussions and other planning activities
+* Work being done towards 1 release. Packaging requirements are being finalized.
+* New proposal submitted to provide metrics for CI. This will help check PRs for regressions, catch performance issues early, provide snapshot of project health and long term analysis of progress.
+* VM templating proposal is now under active discussion.
+* Network hot plug support is being worked to allow detection and addition of new interface or route.
+
 ### Getting in touch with the community:
 We would love to see you get involved. Come and speak to us. We have several ways that you can connect to us from IRC, Slack, mailing list, etc. the links to each are below.
 
@@ -19,12 +25,6 @@ Slack [Channel](https://katacontainers.slack.com/) or [invite](http://bit.ly/Kat
 
 ### How to get involved:  
 https://github.com/kata-containers/community/blob/master/CONTRIBUTING.md  
-
-### Meeting Discussion April 2nd and other planning activities
-* Work being done towards 1 release. Packaging requirements are being finalized.
-* New proposal submitted to provide metrics for CI. This will help check PRs for regressions, catch performance issues early, provide snapshot of project health and long term analysis of progress.
-* VM templating proposal is now under active discussion.
-* Network hot plug support is being worked to allow detection and addition of new interface or route.
 
 ### Meeting Schedules  
 
