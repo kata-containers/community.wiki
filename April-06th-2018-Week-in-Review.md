@@ -9,7 +9,7 @@ This is a second of our series of posts that will happen weekly or bi-weekly. It
 * Added developer guide
 
 ### Meeting Discussions and other planning activities
-* Work being done towards 1 release. Packaging requirements are being finalized.
+* Work being done towards 1.0 release. Packaging requirements are being finalized.
 * New proposal submitted to provide metrics for CI. This will help check PRs for regressions, catch performance issues early, provide snapshot of project health and long term analysis of progress.
 * VM templating proposal is now under active discussion.
 * Network hot plug support is being worked to allow detection and addition of new interface or route.
