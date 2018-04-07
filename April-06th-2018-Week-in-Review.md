@@ -2,11 +2,17 @@
 
 This is a second of our series of posts that will happen weekly or bi-weekly. It will start with a basic format and grow from there. So if your new and just following then hopefully some of the information included can help you get caught up to where the community is tracking today. 
 
-### Notable Pull Request Information:    
-* Script to setup and run Kata containers on CentOS added
-* Moved from qemu 2.7 to qemu 2.11
-* Support for hot plugging VFIO devices
-* Added developer guide
+### Notable Pull Request Information - Merged:    
+* [Script to setup and run Kata containers on CentOS added](https://github.com/kata-containers/tests/pull/207)
+* [Moved from qemu 2.7 to qemu 2.11](https://github.com/kata-containers/runtime/pull/119)
+* [Support for hot plugging VFIO devices](https://github.com/kata-containers/runtime/pull/117)
+* [Added developer guide](https://github.com/kata-containers/documentation/pull/30)
+
+### Notable Pull Request Information - Opened:    
+* [Script to setup and run Kata containers on CentOS added](https://github.com/kata-containers/tests/pull/207)
+* [Moved from qemu 2.7 to qemu 2.11](https://github.com/kata-containers/runtime/pull/119)
+* [Support for hot plugging VFIO devices](https://github.com/kata-containers/runtime/pull/117)
+* [Added developer guide](https://github.com/kata-containers/documentation/pull/30)
 
 ### Meeting Discussions and other planning activities
 * Work being done towards 1.0 release. Packaging requirements are being finalized.
