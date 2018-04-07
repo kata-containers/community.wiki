@@ -2,13 +2,14 @@
 
 This is a second of our series of posts that will happen weekly or bi-weekly. It will start with a basic format and grow from there. So if your new and just following then hopefully some of the information included can help you get caught up to where the community is tracking today. 
 
-### Notable Pull Request Information - Merged:    
-* [Script to setup and run Kata containers on CentOS added](https://github.com/kata-containers/tests/pull/207)
-* [Moved from qemu 2.7 to qemu 2.11](https://github.com/kata-containers/runtime/pull/119)
-* [Support for hot plugging VFIO devices](https://github.com/kata-containers/runtime/pull/117)
-* [Added developer guide](https://github.com/kata-containers/documentation/pull/30)
-
 ### Notable Pull Request Information - Opened:    
+* [Initial Openshift testing](https://github.com/kata-containers/tests/pull/221)
+* [Add base metrics framework and tests](https://github.com/kata-containers/runtime/pull/217)
+* [Update CRI-O version](https://github.com/kata-containers/runtime/pull/183)
+* [Add initial swarm tests](https://github.com/kata-containers/documentation/pull/199)
+* [Add builtin proxy and shim capability](https://github.com/kata-containers/documentation/pull/173)
+
+### Notable Pull Request Information - Merged:    
 * [Script to setup and run Kata containers on CentOS added](https://github.com/kata-containers/tests/pull/207)
 * [Moved from qemu 2.7 to qemu 2.11](https://github.com/kata-containers/runtime/pull/119)
 * [Support for hot plugging VFIO devices](https://github.com/kata-containers/runtime/pull/117)
