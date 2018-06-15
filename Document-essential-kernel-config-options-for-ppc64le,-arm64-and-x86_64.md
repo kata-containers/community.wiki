@@ -1,0 +1,1 @@
+Document what all kernel configs "must" be enabled to run Kata containers on all the supported archs(ppc64le, arm64, x86_64). Also, it would be nice if we could also have some reasoning/explanatory text to go along with those. 
