@@ -6,7 +6,7 @@ Anybody can participate. You do not have to be a subject matter expert or Kata e
 
 Kata has a [PR review guideline document](https://github.com/kata-containers/community/blob/master/PR-Review-Guide.md) that you are recommended to read before you start reviewing.
 
-If you wish to help out and want to be added to the below rota, please notify the Kata team via one of the contact methods listed on https://katacontainers.io/ before editing this page.
+If you wish to help out and want to be added to the below rota, please notify the Kata team via one of the contact methods listed on https://katacontainers.io/ before editing this page. Don't forget to include your contact details to place in the Rota table, preferably your github name.
 
 > **Note** Do not edit the dates of other members review slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
 
