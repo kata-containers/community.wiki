@@ -20,13 +20,13 @@ It can also be a good idea to review any high priority PRs that may be open. You
 
 The Rota is divided into three main regions of the world, the aim being to try and spread the reviewers availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with reviewers from different timezones than yourself.
 
-|  Date |      APAC     |      EMEA     |      AMER     |
-| ----- | ------------- | ------------- | ------------- |
-| 8/13  | @bergwolf     |               | @amshinde     |
-| 8/20  |               |               | @devimc       |
-| 8/27  |               |               | @raravena80   |
-| 9/03  |               |               | @jcvenegas    |
-| 9/10  |               |               | @sboeuf       |
-| 9/17  |               |               | @egernst      |
-| 9/24  |               | @jodh-intel   | @raravena80   |
-| 10/01 |               | @grahamwhaley |               |
+|  Date |      APAC         |      EMEA     |      AMER     |
+| ----- | ----------------- | ------------- | ------------- |
+| 8/13  | @bergwolf         |               | @amshinde     |
+| 8/20  |                   |               | @devimc       |
+| 8/27  | @ydjainopensource |               | @raravena80   |
+| 9/03  |                   |               | @jcvenegas    |
+| 9/10  |                   |               | @sboeuf       |
+| 9/17  |                   |               | @egernst      |
+| 9/24  |                   | @jodh-intel   | @raravena80   |
+| 10/01 |                   | @grahamwhaley |               |
