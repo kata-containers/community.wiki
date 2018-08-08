@@ -1,0 +1,30 @@
+# Kata Review Team Rota page
+
+This Kata Containers project runs a rolling rota of members and volunteers who donate some of their time to try and assess, review and generally push along and reduce any PR backlog across the repos.
+
+Anybody can participate. You do not have to be a subject matter expert or Kata expert to contribute. It is also a great way to expand your knowledge of the project and your skillset. Sometimes all it needs is for somebody to read the list of open PRs, nudge them along and ask the relevant subject matter experts if they can review or help with a PR.
+
+Kata has a [PR review guideline document](https://github.com/kata-containers/community/blob/master/PR-Review-Guide.md) that you are recommended to read before you start reviewing.
+
+If you wish to help out and want to be added to the below rota, please notify the Kata team via one of the contact methods listed on https://katacontainers.io/ before editing this page.
+
+## Finding the open PRs
+
+You can view a list of all open PRs across the Kata repos by using [this link](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen). That view is then sortable. Some useful sort orders are for instance are to show the [oldest](https://github.com/search?o=asc&q=org%3Akata-containers+is%3Apr+is%3Aopen&s=created&type=Issues) or the [least recently updated](https://github.com/search?o=asc&q=org%3Akata-containers+is%3Apr+is%3Aopen&s=updated&type=Issues) PRs first, as they may be the ones that are being least loved, forgotten or have just gone stale and out of date.
+
+It can also be a good idea to review any high priority PRs that may be open. You can find those by searching on the labels [P1](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen+label%3AP1) and [P2](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen+label%3AP2) for instance.
+
+## The Rota
+
+The Rota is divided into three main regions of the world, the aim being to try and spread the reviewers availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with reviewers from different timezones than yourself.
+
+|  Date |      APAC     |      EMEA     |      AMER     |
+| ----- | ------------- | ------------- | ------------- |
+| 8/13  | @bergwolf     |               | @amshinde     |
+| 8/20  |               |               | @devimc       |
+| 8/27  |               |               | @raravena80   |
+| 9/03  |               |               | @jcvenegas    |
+| 9/10  |               |               | @sboeuf       |
+| 9/17  |               |               | @egernst      |
+| 9/24  |               | @jodh-intel   | @raravena80   |
+| 10/01 |               | @grahamwhaley |               |
