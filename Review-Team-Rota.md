@@ -8,6 +8,8 @@ Kata has a [PR review guideline document](https://github.com/kata-containers/com
 
 If you wish to help out and want to be added to the below rota, please notify the Kata team via one of the contact methods listed on https://katacontainers.io/ before editing this page.
 
+> **Note** Do not edit the dates of other members review slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
+
 ## Finding the open PRs
 
 You can view a list of all open PRs across the Kata repos by using [this link](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen). That view is then sortable. Some useful sort orders are for instance are to show the [oldest](https://github.com/search?o=asc&q=org%3Akata-containers+is%3Apr+is%3Aopen&s=created&type=Issues) or the [least recently updated](https://github.com/search?o=asc&q=org%3Akata-containers+is%3Apr+is%3Aopen&s=updated&type=Issues) PRs first, as they may be the ones that are being least loved, forgotten or have just gone stale and out of date.
