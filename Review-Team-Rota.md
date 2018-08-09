@@ -20,13 +20,24 @@ It can also be a good idea to review any high priority PRs that may be open. You
 
 The Rota is divided into three main regions of the world, the aim being to try and spread the reviewers availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with reviewers from different timezones than yourself.
 
-|  Date |      APAC         |      EMEA     |      AMER     |
-| ----- | ----------------- | ------------- | ------------- |
-| 8/13  | @bergwolf         |               | @amshinde     |
-| 8/20  |                   |               | @devimc       |
-| 8/27  | @ydjainopensource |               | @raravena80   |
-| 9/03  |                   |               | @jcvenegas    |
-| 9/10  |                   |               | @sboeuf       |
-| 9/17  |                   |               | @egernst      |
-| 9/24  |                   | @jodh-intel   | @raravena80   |
-| 10/01 |                   | @grahamwhaley |               |
+| YYYY-MM-DD |      APAC         |      EMEA     |      AMER     | Notes
+| ---------- | ----------------- | ------------- | ------------- |--------
+| 2018-08-13 | [bergwolf][bergwolf] |               | [amshinde][amshinde]     | |
+| 2018-08-20 |                   |               | [devimc][devimc]       | |
+| 2018-08-27 | [ydjainopensource][ydjainopensource] | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | James out Monday (UK holiday \o/) |
+| 2018-09-03 |                   |               | [jcvenegas][jcvenegas]    | |
+| 2018-09-10 |                   |               | [sboeuf][sboeuf]       | |
+| 2018-09-17 |                   |               | [egernst][egernst]      | |
+| 2018-09-24 |                   | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
+| 2018-10-01 |                   | [grahamwhaley][grahamwhaley] |               | |
+
+[amshinde]: https://github.com/amshinde
+[bergwolf]: https://github.com/bergwolf
+[devimc]: https://github.com/devimc
+[egernst]: https://github.com/egernst
+[grahamwhaley]: https://github.com/grahamwhaley
+[jcvenegas]: https://github.com/jcvenegas
+[jodh-intel]: https://github.com/jodh-intel
+[raravena80]: https://github.com/raravena80
+[sboeuf]: https://github.com/sboeuf
+[ydjainopensource]: https://github.com/ydjainopensource
