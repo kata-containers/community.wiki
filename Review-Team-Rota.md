@@ -2,6 +2,8 @@
 
 This Kata Containers project runs a rolling rota of members and volunteers who donate some of their time to try and assess, review and generally push along and reduce any PR backlog across the repos.
 
+Informally, this team is sometimes referred to as the "Kat Herding Team".
+
 Anybody can participate. You do not have to be a subject matter expert or Kata expert to contribute. It is also a great way to expand your knowledge of the project and your skillset. Sometimes all it needs is for somebody to read the list of open PRs, nudge them along and ask the relevant subject matter experts if they can review or help with a PR.
 
 Kata has a [PR review guideline document](https://github.com/kata-containers/community/blob/master/PR-Review-Guide.md) that you are recommended to read before you start reviewing.
