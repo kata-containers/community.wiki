@@ -29,6 +29,7 @@ Feel free to update! :smile:
 | [Pennyzct][Pennyzct] | ARM64 | |
 | [rbradford][rbradford] | qemu, hypervisors | https://github.com/intel/govmm |
 | [sboeuf][sboeuf] | all, agent, CRIO | |
+| [raravena80][raravena80] | K8s, CI, Integrations, documentations |
 | [WeiZhang555][WeiZhang555] | all, hotplug | |
 | [ydjainopensource][ydjainopensource] | zSeries | |
 
