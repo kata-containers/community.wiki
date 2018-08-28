@@ -19,7 +19,7 @@ Feel free to update! :smile:
 | [gnawux][gnawux] | all | |
 | [grahamwhaley][grahamwhaley] | metrics |
 | [intelkevinputnam][intelkevinputnam] | documentation | |
-| [jcvenegas][jcvenegas] | packaging | |
+| [jcvenegas][jcvenegas] | all, memory hotplug, kernel, containerd, packaging | |
 | [jodh-intel][jodh-intel] | all, logging, tracing, static analysis, process, documentation | |
 | [klynnrif][klynnrif] | documentation | |
 | [markdryan][markdryan] | qemu, hypervisors | https://github.com/intel/govmm |
