@@ -48,19 +48,32 @@ The table below lists users who are a good "point of contact" (first person to a
 
 | Repo | Main points of contact | Notes |
 |-|-|-|
+| [ci] | [chavafg], [grahamwhaley] | |
+| [community] | [jodh-intel], [grahamwhaley], [annabellebertooch] | |
+| [documentation] | [jodh-intel], [egernst], [grahamwhaley] | |
+| [kata] | [jodh-intel], [grahamwhaley], [gnawux] | |
 | [kata-agent] | [bergwolf], [sboeuf], [jodh-intel] | |
-| [kata-osbuilder] | [bergwolf], [jcvenegas], [jodh-intel] | |
+| [kata-ksm-throttler] | [jcvenegas], [sboeuf], [jodh-intel] | |
 | [kata-proxy] | [bergwolf], [sboeuf], [jodh-intel] | |
 | [kata-runtime] | [bergwolf], [sboeuf], [jodh-intel] | |
 | [kata-shim] | [bergwolf], [sboeuf], [jodh-intel] | |
-| [kata-tests] | [chavafg], [GabyCT], [devimc], [jodh-intel] | |
+| [osbuilder] | [bergwolf], [jcvenegas], [jodh-intel] | |
+| [tests] | [chavafg], [GabyCT], [devimc], [jodh-intel] | |
+| [packaging] | [jcvenegas], [devimc], [jodh-intel], [nitkon] | |
 
 [kata-agent]: https://github.com/kata-containers/agent
+[kata-ksm-throttler]: https://github.com/kata-containers/ksm-throttler
 [kata-proxy]: https://github.com/kata-containers/proxy
 [kata-runtime]: https://github.com/kata-containers/runtime
 [kata-shim]: https://github.com/kata-containers/shim
-[kata-tests]: https://github.com/kata-containers/tests
-[kata-osbuilder]: https://github.com/kata-containers/osbuilder
+
+[ci]: https://github.com/kata-containers/ci
+[community]: https://github.com/kata-containers/community
+[documentation]: https://github.com/kata-containers/documentation
+[kata]: https://github.com/kata-containers/kata-containers
+[osbuilder]: https://github.com/kata-containers/osbuilder
+[packaging]: https://github.com/kata-containers/packaging
+[tests]: https://github.com/kata-containers/tests
 
 [amshinde]: https://github.com/amshinde
 [annabellebertooch]: https://github.com/annabellebertooch
