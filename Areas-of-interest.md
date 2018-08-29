@@ -9,11 +9,11 @@ Feel free to update! :smile:
 
 | User | Interests | Notes |
 |--|--|--|
-| [amshinde][amshinde] | networking | |
+| [amshinde][amshinde] | networking, storage | |
 | [annabellebertooch][annabellebertooch] | overall project | |
 | [bergwolf][bergwolf] | all, agent | |
 | [chavafg][chavafg] | tests, CI, K8s |
-| [devimc][devimc] | cpu, memory constraints, hotplug | |
+| [devimc][devimc] | cpu, memory constraints, hotplug, storage | |
 | [egernst][egernst] | middleware integration / orchestration (K8s, etc) | |
 | [GabyCT][GabyCT] | tests, CI |
 | [gnawux][gnawux] | all | |
@@ -23,7 +23,7 @@ Feel free to update! :smile:
 | [jodh-intel][jodh-intel] | all, logging, tracing, static analysis, process, documentation | |
 | [klynnrif][klynnrif] | documentation | |
 | [markdryan][markdryan] | qemu, hypervisors | https://github.com/intel/govmm |
-| [mcastelino][mcastelino] | networking | |
+| [mcastelino][mcastelino] | networking, storage | |
 | [mltullis][mltullis] | documentation | |
 | [nitkon][nitkon] | PPC64le | |
 | [Pennyzct][Pennyzct] | ARM64 | |
