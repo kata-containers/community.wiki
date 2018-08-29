@@ -28,6 +28,7 @@ Feel free to update! :smile:
 | [intelkevinputnam][intelkevinputnam] | documentation | |
 | [jcvenegas][jcvenegas] | all, memory hotplug, kernel, containerd, guest os,packaging | |
 | [jodh-intel][jodh-intel] | all, logging, tracing, static analysis, process, documentation | |
+| [jon][jon] | hypervisors, production lifecycle, networking | |
 | [klynnrif][klynnrif] | documentation | |
 | [markdryan][markdryan] | qemu, hypervisors | https://github.com/intel/govmm |
 | [mcastelino][mcastelino] | networking, storage | |
