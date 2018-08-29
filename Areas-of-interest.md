@@ -1,5 +1,5 @@
-* [Areas of interest](areas-of-interest)
-* [Repo points of contact](repo-points-of-contact)
+* [Areas of interest](#areas-of-interest)
+* [Repo points of contact](#repo-points-of-contact)
 
 ---
 
