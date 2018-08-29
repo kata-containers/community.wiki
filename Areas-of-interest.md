@@ -88,6 +88,7 @@ The table below lists users who are a good "point of contact" (first person to a
 [intelkevinputnam]: https://github.com/intelkevinputnam
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
+[jon]: https://github.com/jon
 [klynnrif]: https://github.com/klynnrif
 [markdryan]: https://github.com/markdryan
 [mcastelino]: https://github.com/mcastelino
