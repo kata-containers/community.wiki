@@ -14,7 +14,7 @@ Feel free to update! :smile:
 | [bergwolf][bergwolf] | all, agent | |
 | [chavafg][chavafg] | tests, CI, K8s |
 | [devimc][devimc] | cpu, memory constraints, hotplug | |
-| [egernst][egernst] | middleware integration (K8s, etc) | |
+| [egernst][egernst] | middleware integration / orchestration (K8s, etc) | |
 | [GabyCT][GabyCT] | tests, CI |
 | [gnawux][gnawux] | all | |
 | [grahamwhaley][grahamwhaley] | metrics |
