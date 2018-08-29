@@ -17,7 +17,7 @@ Feel free to update! :smile:
 | [egernst][egernst] | middleware integration / orchestration (K8s, etc) | |
 | [GabyCT][GabyCT] | tests, CI |
 | [gnawux][gnawux] | all | |
-| [grahamwhaley][grahamwhaley] | metrics |
+| [grahamwhaley][grahamwhaley] | metrics, CI |
 | [intelkevinputnam][intelkevinputnam] | documentation | |
 | [jcvenegas][jcvenegas] | all, memory hotplug, kernel, containerd, guest os,packaging | |
 | [jodh-intel][jodh-intel] | all, logging, tracing, static analysis, process, documentation | |
