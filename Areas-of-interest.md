@@ -1,3 +1,10 @@
+* [Areas of interest](areas-of-interest)
+* [Repo points of contact](repo-points-of-contact)
+
+---
+
+# Areas of interest
+
 The table below lists users along with (some of) their areas of interest.
 
 This could be used for example to:
@@ -32,6 +39,28 @@ Feel free to update! :smile:
 | [raravena80][raravena80] | K8s, CI, Integrations, documentations |
 | [WeiZhang555][WeiZhang555] | all, hotplug | |
 | [ydjainopensource][ydjainopensource] | zSeries | |
+
+---
+
+# Repo points of contact
+
+The table below lists users who are a good "point of contact" (first person to ask) about particular repositories. They are also all maintainers for the repositories in question.
+
+| Repo | Main points of contact | Notes |
+|-|-|-|
+| [kata-agent] | [bergwolf], [sboeuf], [jodh-intel] | |
+| [kata-osbuilder] | [bergwolf], [jcvenegas], [jodh-intel] | |
+| [kata-proxy] | [bergwolf], [sboeuf], [jodh-intel] | |
+| [kata-runtime] | [bergwolf], [sboeuf], [jodh-intel] | |
+| [kata-shim] | [bergwolf], [sboeuf], [jodh-intel] | |
+| [kata-tests] | [chavafg], [GabyCT], [devimc], [jodh-intel] | |
+
+[kata-agent]: https://github.com/kata-containers/agent
+[kata-proxy]: https://github.com/kata-containers/proxy
+[kata-runtime]: https://github.com/kata-containers/runtime
+[kata-shim]: https://github.com/kata-containers/shim
+[kata-tests]: https://github.com/kata-containers/tests
+[kata-osbuilder]: https://github.com/kata-containers/osbuilder
 
 [amshinde]: https://github.com/amshinde
 [annabellebertooch]: https://github.com/annabellebertooch
