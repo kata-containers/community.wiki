@@ -27,7 +27,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2018-08-13 | [bergwolf][bergwolf] |               | [amshinde][amshinde]     | |
 | 2018-08-20 |                   |               | [devimc][devimc]       | |
 | 2018-08-27 | [ydjainopensource][ydjainopensource] | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | James out Monday (UK holiday \o/) |
-| 2018-09-03 |                   |               | [jcvenegas][jcvenegas]    | |
+| 2018-09-03 |                   | [marcov][marcov]<br/> [jodh-intel][jodh-intel] | [jcvenegas][jcvenegas]    | |
 | 2018-09-10 |                   |               | [sboeuf][sboeuf]       | |
 | 2018-09-17 |                   |               | [egernst][egernst]      | |
 | 2018-09-24 |                   | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
@@ -40,6 +40,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [grahamwhaley]: https://github.com/grahamwhaley
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
+[marcov]: https://github.com/marcov
 [raravena80]: https://github.com/raravena80
 [sboeuf]: https://github.com/sboeuf
 [ydjainopensource]: https://github.com/ydjainopensource
