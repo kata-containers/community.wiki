@@ -29,7 +29,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2018-08-27 | [ydjainopensource][ydjainopensource] | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | James out Monday (UK holiday \o/) |
 | 2018-09-03 | [caoruidong][caoruidong] | [marcov][marcov]<br/> [jodh-intel][jodh-intel] | [jcvenegas][jcvenegas]    | |
 | 2018-09-10 |                   |               | [sboeuf][sboeuf]       | |
-| 2018-09-17 |                   |               | [egernst][egernst]      | |
+| 2018-09-17 |                   | [grahamwhaley][grahamwhaley] | [egernst][egernst]      | |
 | 2018-09-24 |                   | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
 | 2018-10-01 |                   | [grahamwhaley][grahamwhaley] |               | |
 
