@@ -24,14 +24,14 @@ The Rota is divided into three main regions of the world, the aim being to try a
 
 | YYYY-MM-DD |      APAC         |      EMEA     |      AMER     | Notes
 | ---------- | ----------------- | ------------- | ------------- |--------
-| 2018-08-13 | [bergwolf][bergwolf] |               | [amshinde][amshinde]     | |
-| 2018-08-20 |                   |               | [devimc][devimc]       | |
-| 2018-08-27 | [ydjainopensource][ydjainopensource] | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | James out Monday (UK holiday \o/) |
-| 2018-09-03 | [caoruidong][caoruidong] | [marcov][marcov]<br/> [jodh-intel][jodh-intel] | [jcvenegas][jcvenegas]    | |
-| 2018-09-10 |                   |               | [sboeuf][sboeuf]       | |
 | 2018-09-17 |                   | [grahamwhaley][grahamwhaley] | [egernst][egernst]      | |
 | 2018-09-24 |                   | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
 | 2018-10-01 |                   | [grahamwhaley][grahamwhaley] |               | |
+| 2018-10-08 | [bergwolf][bergwolf] |               | [amshinde][amshinde]     | |
+| 2018-10-15 |                   |               | [devimc][devimc]       | |
+| 2018-10-22 | [ydjainopensource][ydjainopensource] | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
+| 2018-10-29 | [caoruidong][caoruidong] | [marcov][marcov]<br/> [jodh-intel][jodh-intel] | [jcvenegas][jcvenegas]    | |
+| 2018-11-05 |                   |               | [sboeuf][sboeuf]       | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
