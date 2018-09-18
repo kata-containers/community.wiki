@@ -1,0 +1,31 @@
+This is a guide to help new contributors in Kata Containers community navigate through all the docs to help them get started.
+
+There are many areas where new contributors can help out. This is a high level list of all the Kata components:
+
+- [Documentation](https://github.com/kata-containers/documentation)
+   - Contains all the Kata Containers general documentation files.
+- [Runtime](https://github.com/kata-containers/runtime)
+   - This is the main repo for the Kata runtime
+   - The structure is broken down into the following directories:
+     - arch
+     - cli
+     - data
+     - netmon
+     - vendor
+     - virtcontainers
+- [Agent](https://github.com/kata-containers/agent)
+   - This is the repo where we keep the code for the Kata agent.
+     The Kata agent runs in the Kata VM rootfs or initrd
+     The main purpose for the Kata agent is to run the container in the Kata VM.
+- [Proxy](https://github.com/kata-containers/proxy)
+   - This is the repo where we keep the code for the Kata proxy.
+     The Kata proxy runs on the host machine (either VM with nested virtualization or bare-metal machine).
+     The main purpose of the Kata proxy is for the runtime to communicate with the Kata agent.
+- [Shim](https://github.com/kata-containers/shim)
+   - This is the repo where we keep the code for the Kata shim.
+     The Kata shim runs on the host machine (either VM with nested virtualization or bare-metal machine).
+     The main purpose of the Kata shim is to stdio and signals between the host machine and the containers.
+- [Osbuilder](https://github.com/kata-containers/osbuilder)
+   - This repo contains all the scripts related to building a rootfs or initrd images.
+- [Tests](https://github.com/kata-containers/tests)
+   - This repo container all the scripts related to the Kata CI tests.
