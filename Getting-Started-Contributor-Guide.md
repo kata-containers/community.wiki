@@ -30,6 +30,6 @@ There are many areas where new contributors can help out. This is a high-level l
      The Kata shim runs on the host machine (either VM with nested virtualization or bare-metal machine).
      The main purpose of the Kata shim is to stdio and signals between the host machine and the containers.
 - [Osbuilder](https://github.com/kata-containers/osbuilder)
-   - This repo contains all the scripts related to building a rootfs or initrd images.
+   - This repo contains all the scripts related to building rootfs or initrd images for the Kata VM.
 - [Tests](https://github.com/kata-containers/tests)
    - This repo container all the scripts related to the Kata CI tests.
