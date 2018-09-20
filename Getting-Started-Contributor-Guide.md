@@ -2,6 +2,8 @@ This is a guide to help new contributors in Kata Containers community navigate t
 
 There are many areas where new contributors can help out. This is a high level list of all the Kata components:
 
+- [Community](https://github.com/kata-containers/community)
+  - Anything related to governance of the project.
 - [Documentation](https://github.com/kata-containers/documentation)
    - Contains all the Kata Containers general documentation files.
 - [Runtime](https://github.com/kata-containers/runtime)
