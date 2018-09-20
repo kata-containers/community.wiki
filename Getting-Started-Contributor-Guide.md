@@ -14,7 +14,7 @@ There are many areas where new contributors can help out. This is a high-level l
      - cli - Kata Containers main command line interface
      - data - Runtime collection script and cli completion script.
      - netmon - Network monitoring process
-     - vendor - Third party golang libraries.
+     - vendor - Third party golang libraries. For information on how to update this, see the [vendoring document](https://github.com/kata-containers/community/blob/master/VENDORING.md).
      - virtcontainers - Main library used to build hardware-virtualized container runtimes.
 - [Agent](https://github.com/kata-containers/agent)
    - This is the repo where we keep the code for the Kata agent.
