@@ -11,7 +11,8 @@ There are many areas where new contributors can help out. This is a high-level l
    - This is the main repo for the Kata runtime
    - The structure is broken down into the following directories:
      - arch - Custom Makefile architecture options for amd64, arm64, and ppc64.
-     - cli - Kata Containers main command line interface
+     - cli - Kata Containers main command line interface.
+     - cli/config - Kata Containers configuration file.
      - data - Runtime collection script and cli completion script.
      - netmon - Network monitoring process
      - vendor - Third party golang libraries. For information on how to update this, see the [vendoring document](https://github.com/kata-containers/community/blob/master/VENDORING.md).
