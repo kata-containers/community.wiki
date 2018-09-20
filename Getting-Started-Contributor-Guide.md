@@ -9,12 +9,12 @@ There are many areas where new contributors can help out. This is a high level l
 - [Runtime](https://github.com/kata-containers/runtime)
    - This is the main repo for the Kata runtime
    - The structure is broken down into the following directories:
-     - arch
-     - cli
-     - data
-     - netmon
-     - vendor
-     - virtcontainers
+     - arch - Custom Makefile architecture options for amd64, arm64, and ppc64.
+     - cli - Kata Containers main command line interface
+     - data - Runtime collection script and cli completion script.
+     - netmon - Network monitoring process
+     - vendor - Third party golang libraries.
+     - virtcontainers - Main library used to build hardware-virtualized container runtimes.
 - [Agent](https://github.com/kata-containers/agent)
    - This is the repo where we keep the code for the Kata agent.
      The Kata agent runs in the Kata VM rootfs or initrd
