@@ -18,8 +18,8 @@ There are many areas where new contributors can help out. This is a high-level l
      - virtcontainers - Main library used to build hardware-virtualized container runtimes.
 - [Agent](https://github.com/kata-containers/agent)
    - This is the repo where we keep the code for the Kata agent.
-     The Kata agent runs in the Kata VM rootfs or initrd
-     The main purpose for the Kata agent is to run the container in the Kata VM.
+     The Kata agent runs in the Kata VM rootfs or initrd.
+     The main purpose for the Kata agent is to manage the container in the Kata VM.
 - [Proxy](https://github.com/kata-containers/proxy)
    - This is the repo where we keep the code for the Kata proxy.
      The Kata proxy runs on the host machine (either VM with nested virtualization or bare-metal machine).
