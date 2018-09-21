@@ -33,3 +33,6 @@ There are many areas where new contributors can help out. This is a high-level l
    - This repo contains all the scripts related to building rootfs or initrd images and kernels for the Kata VM.
 - [Tests](https://github.com/kata-containers/tests)
    - This repo container all the scripts that are executed by the Kata CI tests.
+
+### Links for Beginners
+* [Here's a a presentations](https://www.youtube.com/watch?v=X4eG8f-sYtI) on  how the Kata Containers community works and what you need to know to become a Kata Containers contributor.
