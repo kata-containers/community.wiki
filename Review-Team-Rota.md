@@ -22,15 +22,18 @@ It can also be a good idea to review any high priority PRs that may be open. You
 
 The Rota is divided into three main regions of the world, the aim being to try and spread the reviewers availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with reviewers from different timezones than yourself.
 
-| YYYY-MM-DD |      APAC         |      EMEA     |      AMER     | Notes
-| ---------- | ----------------- | ------------- | ------------- |--------
-| 2018-09-17 |                   | [grahamwhaley][grahamwhaley] | [egernst][egernst]      | |
-| 2018-09-24 |                   | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
-| 2018-10-01 |                   | [grahamwhaley][grahamwhaley] |               | |
-| 2018-10-08 | [bergwolf][bergwolf] | [jodh-intel][jodh-intel] | [amshinde][amshinde]     | |
-| 2018-10-15 |                   |               | [devimc][devimc]       | |
+<!--
+ TIP: a single [username] is enough!
+-->
+| YYYY-MM-DD |      APAC           |      EMEA     |      AMER     | Notes
+| ---------- | --------------------| ------------- | ------------- |--------
+| 2018-09-17 |                     | [grahamwhaley][grahamwhaley] | [egernst][egernst]      | |
+| 2018-09-24 |                     | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
+| 2018-10-01 |                     | [grahamwhaley][grahamwhaley] |               | |
+| 2018-10-08 | [bergwolf][bergwolf]| [jodh-intel][jodh-intel] | [amshinde][amshinde]     | |
+| 2018-10-15 |                     |[marcov]              | [devimc][devimc]       | |
 | 2018-10-22 | [ydjainopensource][ydjainopensource] | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
-| 2018-10-29 |                   | [marcov][marcov]<br/> [jodh-intel][jodh-intel] | [jcvenegas][jcvenegas]    | |
+| 2018-10-29 |                     |  [jodh-intel][jodh-intel] | [jcvenegas][jcvenegas]    | |
 | 2018-11-05 | [caoruidong][caoruidong] |               | [sboeuf][sboeuf]       | |
 
 [amshinde]: https://github.com/amshinde
