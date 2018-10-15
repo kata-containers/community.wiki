@@ -16,7 +16,7 @@ Feel free to update! :smile:
 
 | User | Interests | Notes |
 |--|--|--|
-| [amshinde][amshinde] | networking, storage | |
+| [amshinde][amshinde] | networking, storage, agent | |
 | [annabellebertooch][annabellebertooch] | overall project | |
 | [bergwolf][bergwolf] | all, agent | |
 | [chavafg][chavafg] | tests, CI, K8s |
@@ -53,11 +53,11 @@ The table below lists users who are a good "point of contact" (first person to a
 | [community] | [jodh-intel], [grahamwhaley], [annabellebertooch] | |
 | [documentation] | [jodh-intel], [egernst], [grahamwhaley] | |
 | [kata] | [jodh-intel], [grahamwhaley], [gnawux] | |
-| [kata-agent] | [bergwolf], [sboeuf], [jodh-intel] | |
+| [kata-agent] | [bergwolf], [sboeuf], [jodh-intel], [amshinde] | |
 | [kata-ksm-throttler] | [jcvenegas], [sboeuf], [jodh-intel] | |
 | [kata-proxy] | [bergwolf], [sboeuf], [jodh-intel] | |
-| [kata-runtime] | [bergwolf], [sboeuf], [jodh-intel] | |
-| [kata-shim] | [bergwolf], [sboeuf], [jodh-intel] | |
+| [kata-runtime] | [bergwolf], [sboeuf], [jodh-intel], [amshinde] | |
+| [kata-shim] | [bergwolf], [sboeuf], [jodh-intel], [amshinde] | |
 | [osbuilder] | [bergwolf], [jcvenegas], [jodh-intel] | |
 | [tests] | [chavafg], [GabyCT], [devimc], [jodh-intel] | |
 | [packaging] | [jcvenegas], [devimc], [jodh-intel], [nitkon] | |
