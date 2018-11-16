@@ -1,0 +1,38 @@
+# Kata Review Team Rota page
+
+This Kata Containers project runs a rolling rota of members and volunteers who donate some of their time to make releases of the Kata Containers project. 
+
+Kata has a [release document]() that you are recommended to read before volunteering.
+
+If you wish to help out and want to be added to the below rota, please notify the Kata team via the kata developers mailing list. 
+
+> **Note** Do not edit the dates of other members review slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
+
+## The Rota
+
+The Rota is divided into three main regions of the world, the aim being to try and spread the reviewers availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with reviewers from different timezones than yourself.
+
+<!--
+ TIP: a single [username] is enough!
+-->
+| YYYY-MM-DD |      Owner          | Notes
+| ---------- | --------------------| -------------  
+| 2018-11-21 |    [bergwolf]       |    release of 1.4
+| 2018-12-05 |     [jcvenegas]      | stable release
+| 2018-12-19 |     tbd      | stable release
+| 2019-01-09 |    tbd      | stable release
+| 2019-01-23 |    tbd      | release of 1.5 (delayed a week due to end of year holidays)
+          
+
+[amshinde]: https://github.com/amshinde
+[bergwolf]: https://github.com/bergwolf
+[caoruidong]: https://github.com/caoruidong
+[devimc]: https://github.com/devimc
+[egernst]: https://github.com/egernst
+[grahamwhaley]: https://github.com/grahamwhaley
+[jcvenegas]: https://github.com/jcvenegas
+[jodh-intel]: https://github.com/jodh-intel
+[marcov]: https://github.com/marcov
+[raravena80]: https://github.com/raravena80
+[sboeuf]: https://github.com/sboeuf
+[ydjainopensource]: https://github.com/ydjainopensource
