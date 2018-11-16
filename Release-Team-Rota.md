@@ -2,8 +2,6 @@
 
 This Kata Containers project runs a rolling rota of members and volunteers who donate some of their time to make releases of the Kata Containers project. 
 
-Kata has a [release document]() that you are recommended to read before volunteering.
-
 If you wish to help out and want to be added to the below rota, please notify the Kata team via the kata developers mailing list. 
 
 > **Note** Do not edit the dates of other members review slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
