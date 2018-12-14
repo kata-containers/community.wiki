@@ -33,7 +33,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2018-11-26 |                     | [grahamwhaley][grahamwhaley] |               | |
 | 2018-12-03 | [bergwolf][bergwolf]| [jodh-intel][jodh-intel] | [amshinde][amshinde]     | |
 | 2018-12-10 |                     |[marcov]              | [devimc][devimc]       | |
-| 2018-12-17 | [ydjainopensource][ydjainopensource] | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
+| 2018-12-17 | [ydjainopensource][ydjainopensource] | ~~[jodh-intel][jodh-intel]~~   | [raravena80][raravena80]   | |
 | 2018-12-24 | TheElves |  SantaClaus | RudolfReindeer [jcvenegas][jcvenegas] | |
 | 2018-12-31 | [caoruidong][caoruidong] |               | [sboeuf][sboeuf]       | |
 
