@@ -25,17 +25,15 @@ The Rota is divided into three main regions of the world, the aim being to try a
 <!--
  TIP: a single [username] is enough!
 -->
-| YYYY-MM-DD |      APAC           |      EMEA     |      AMER     | Notes
-| ---------- | --------------------| ------------- | ------------- |--------
-| 2018-11-05 | [caoruidong][caoruidong] |               | [sboeuf][sboeuf]       | |
-| 2018-11-12 |                     | | | |
-| 2018-11-19 |                     | [jodh-intel][jodh-intel]   | [raravena80][raravena80]   | |
-| 2018-11-26 |                     | [grahamwhaley][grahamwhaley] |               | |
-| 2018-12-03 | [bergwolf][bergwolf]| [jodh-intel][jodh-intel] | [amshinde][amshinde]     | |
-| 2018-12-10 |                     |[marcov]              | [devimc][devimc]       | |
-| 2018-12-17 | [ydjainopensource][ydjainopensource] | ~~[jodh-intel][jodh-intel]~~   | [raravena80][raravena80]   | |
-| 2018-12-24 | TheElves |  SantaClaus | RudolfReindeer [jcvenegas][jcvenegas] | |
-| 2018-12-31 | [caoruidong][caoruidong] |               | [sboeuf][sboeuf]       | |
+| YYYY-MM-DD |      APAC           |              EMEA            |          AMER            | Notes
+| ---------- | --------------------| ---------------------------- | ------------------------ |--------
+| 2019-01-07 |                     | [jodh-intel]                 | [raravena80]             | |
+| 2019-01-14 |                     | [grahamwhaley]               |                          | |
+| 2019-01-21 | [bergwolf]          | [jodh-intel]                 | [amshinde]               | |
+| 2019-01-28 |                     | [marcov]                     | [devimc]                 | |
+| 2019-02-04 | [ydjainopensource]  |                              | [raravena80]             | |
+| 2019-02-11 |                     |                              | [jcvenegas]              | |
+| 2019-02-18 | [caoruidong]        |                              | [sboeuf]                 | |
 
 
 [amshinde]: https://github.com/amshinde
