@@ -72,6 +72,12 @@ It looks like probot may already contain a number of features we would like to u
 - [WIP checking](https://probot.github.io/apps/wip/)
 - [mergable configurable plugin](https://github.com/jusx/mergeable) looks quite like pullapprove...
 
+### [Zuul](https://zuul-ci.org/)
+
+Zuul can be configured to assess the required conditions using lightweight jobs and report back results.
+
+See [Zuul GitHub driver docs](https://zuul-ci.org/docs/zuul/admin/drivers/github.html)
+
 There may be more...
 
 ## Summary Table
@@ -85,8 +91,9 @@ There may be more...
 
 | What | SoB | WIP | acks | grouped acks | Notes |
 | ---- | --- | --- | ---- | ------------ | ----- |
-| [PullApprove](https://www.pullapprove.com/) | Y | Y | Y | Y | |
+| [PullApprove](https://www.pullapprove.com/) | Y | Y | Y | Y | third-party service |
 | [github](https://help.github.com/) | ? | ? | Y | N | |
 | [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits) | Y | N | N | N | |
-| [mergify.io](https://mergify.io/) | ? | ? | ? | ? | |
-| [probot](https://github.com/probot) | Y | Y (P?) | ? | ? | |
+| [mergify.io](https://mergify.io/) | ? | ? | ? | ? | third-party service |
+| [probot](https://github.com/probot) | Y | Y (P?) | ? | ? | requires hosting the service |
+| [Zuul](https://zuul-ci.org/) | ? | ? | ? | ? | can reuse OSF's Zuul instance |
