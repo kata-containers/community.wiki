@@ -70,6 +70,7 @@ It looks like probot may already contain a number of features we would like to u
 
 - [DCO checking](https://probot.github.io/apps/dco/)
 - [WIP checking](https://probot.github.io/apps/wip/)
+- [mergable configurable plugin](https://github.com/jusx/mergeable) looks quite like pullapprove...
 
 There may be more...
 
