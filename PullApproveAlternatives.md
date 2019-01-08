@@ -1,0 +1,91 @@
+# Kata Containers PR CI checking
+
+Kata Containers uses [PullApprove](https://www.pullapprove.com/) extensively for CI checking its PRs.
+Unfortunately PullApprove is [changing its pricing structure](https://medium.com/dropseed/changes-to-our-free-plans-2660423c3f6), which will we believe disallow the current Kata free use of PullApprove as a 'free project'.
+
+To that end, let's document what features we currently use on PullApprove, and investigate what alternative options are available.
+
+## Our use of PullApprove
+
+> *Note:* We currently use PullApprove Version 2. They are now on Version 3, which adds a few features and changes
+> the workflow slightly by binding more tightly to the github review process.
+
+### SignedOffBy check
+
+We use the PullApprove [signed-off-by option](https://www.pullapprove.com/v2/requirements/signed_off_by/)
+to check that all commits are signed off, and the signoff email matches the author.
+We use this feature heavily to ensure all code contributions conform with the `Developer Certificate of Origin`, as
+detailed in our [Contribution docs](https://github.com/kata-containers/community/blob/master/CONTRIBUTING.md#certificate-of-origin).
+
+### WIP/RFC merge blocking
+
+We use the PullApprove [always pending](https://www.pullapprove.com/v2/groups/always_pending/) feature to check for
+`WIP` or `RFC` in the PR titles, and/or `do-not-merge`, `wip` or `rfc` labels on PRs, and use PullApprove to block
+merging of the PR if any of those is present.
+This is a very useful feature for us to easily temporarily prevent accidental merges of PRs that are in flight with known
+issues or rework.
+
+> *Note:* the two routes in play here - blocking both via keywords in the PR subject lines, and via labels. Ideally we
+> would continue to support both.
+
+### Group ack/nacks
+
+We make use of PullApproves [group approval](https://www.pullapprove.com/v2/groups/) method to define and check we have
+enough 'acks' from the right number of groups of people to merge a PR.
+
+One feature we use that may not be available in other tools is the ability to have multiple groups, and require acks
+from all the groups. For instance, we have used this heavily in the past to ensure the documentation team must ack any
+PRs that make changes to document files.
+
+Being able to count the number of acks from a known trusted group of developers (ideally dictated by a github org group/team
+membership as can be done with pullapprove) is fairly critical to maintain our merged code quality.
+
+## PullApprove alternatives
+
+There are a number of different potential routes to examine that may be able to replace the PullApprove functionality:
+
+### github
+
+Github can be [configured to check for a required number of reviews](https://help.github.com/articles/approving-a-pull-request-with-required-reviews/). The major lacking feature though is, afaict, lack of support for checking multiple groups,
+or easily subsetting the members of a project to those who can ack.
+
+### [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits)
+
+Our own existing [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits) tool could
+be used to supplement some features - such as it already supports the SoB check (but it is normally disabled by default).
+`checkcommits` probably cannot provide all the functionality though, as it ties into part of our CI runtime, and does not
+report directly back into github as an 'app', thus it nominally functions at a 'different level'. We should keep it in
+mind though in case it is the best/easiest way to supplement another tool to achieve complete functionality for the
+project.
+
+### [mergify.io](https://mergify.io/)
+
+Mergify looks like a direct competitor to PullApprove, and is still currently free to open
+source project. But, what is to say that will be the way forever (as per PullApprove changes in terms).
+
+### [probot](https://github.com/probot)
+
+Probot is a project up on github that helps enable github plugins for robot tasks.
+It looks like probot may already contain a number of features we would like to use:
+
+- [DCO checking](https://probot.github.io/apps/dco/)
+- [WIP checking](https://probot.github.io/apps/wip/)
+
+There may be more...
+
+## Summary Table
+
+| Identifier | Means |
+| ---------- | ----- |
+| Y | Yes, supported |
+| N | No, not supported |
+| P | Partially supported |
+| ? | Unknown |
+
+| What | SoB | WIP | acks | grouped acks | Notes |
+| ---- | --- | --- | ---- | ------------ | ----- |
+| [PullApprove](https://www.pullapprove.com/) | Y | Y | Y | Y | |
+| [github](https://help.github.com/) | ? | ? | Y | N | |
+| [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits) | Y | N | N | N | |
+| [mergify.io](https://mergify.io/) | ? | ? | ? | ? | |
+| [probot](https://github.com/probot) | Y | Y (P?) | ? | ? | |
