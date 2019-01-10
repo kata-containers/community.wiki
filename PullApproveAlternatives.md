@@ -75,16 +75,20 @@ It looks like probot may already contain a number of features we would like to u
 ### [Zuul](https://zuul-ci.org/)
 
 Zuul can be configured to assess the required conditions using lightweight jobs and report back results.
+We should be able to add lightweight (nodeless) jobs to cover all our needs:
 
-See [Zuul GitHub driver docs](https://zuul-ci.org/docs/zuul/admin/drivers/github.html)
+- There is a standard job for [DCO checking](https://github.com/ansible-network/ansible-zuul-jobs/tree/master/roles/validate-dco-license)
+- Still checking how to do WIP
 
-There may be more...
+See [Zuul GitHub driver docs](https://zuul-ci.org/docs/zuul/admin/drivers/github.html) for more details.
+
 
 ## Summary Table
 
 | Identifier | Means |
 | ---------- | ----- |
 | Y | Yes, supported |
+| D | Can be done but requires minimal development |
 | N | No, not supported |
 | P | Partially supported |
 | ? | Unknown |
@@ -92,8 +96,8 @@ There may be more...
 | What | SoB | WIP | acks | grouped acks | Notes |
 | ---- | --- | --- | ---- | ------------ | ----- |
 | [PullApprove](https://www.pullapprove.com/) | Y | Y | Y | Y | third-party service |
-| [github](https://help.github.com/) | ? | ? | Y | N | |
+| [github](https://help.github.com/) | N | N | Y | N | already a dependency |
 | [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits) | Y | N | N | N | |
 | [mergify.io](https://mergify.io/) | ? | ? | ? | ? | third-party service |
 | [probot](https://github.com/probot) | Y | Y (P?) | ? | ? | requires hosting the service |
-| [Zuul](https://zuul-ci.org/) | ? | ? | ? | ? | can reuse OSF's Zuul instance |
+| [Zuul](https://zuul-ci.org/) | Y | D? | D? | D? | can reuse OSF's Zuul instance |
