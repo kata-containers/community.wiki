@@ -52,6 +52,9 @@ or easily subsetting the members of a project to those who can ack.
 We may be able to get a similar effect to multiple group acks by using/supplementing with the [github codeowner](https://help.github.com/articles/about-code-owners/) feature.
 Elaborated at https://blog.github.com/2017-07-06-introducing-code-owners/
 
+Note also, the github [require signed commits](https://help.github.com/articles/about-commit-signature-verification/) feature is **not** the same as an SoB/DCO signed check. It is a check for crytographically signed
+commits.
+
 ### [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits)
 
 Our own existing [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits) tool could
