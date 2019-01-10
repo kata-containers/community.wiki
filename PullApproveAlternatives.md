@@ -97,7 +97,7 @@ See [Zuul GitHub driver docs](https://zuul-ci.org/docs/zuul/admin/drivers/github
 | ---- | --- | --- | ---- | ------------ | ----- |
 | [PullApprove](https://www.pullapprove.com/) | Y | Y | Y | Y | third-party service |
 | [github](https://help.github.com/) | N | N | Y | N | already a dependency |
-| [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits) | Y | N | N | N | |
+| [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits) | Y | N | N | N | part of CI, not a GitHub check |
 | [mergify.io](https://mergify.io/) | ? | ? | ? | ? | third-party service |
 | [probot](https://github.com/probot) | Y | Y (P?) | ? | ? | requires hosting the service |
 | [Zuul](https://zuul-ci.org/) | Y | D? | D? | D? | can reuse OSF's Zuul instance |
