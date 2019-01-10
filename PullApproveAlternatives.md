@@ -49,6 +49,9 @@ There are a number of different potential routes to examine that may be able to 
 Github can be [configured to check for a required number of reviews](https://help.github.com/articles/approving-a-pull-request-with-required-reviews/). The major lacking feature though is, afaict, lack of support for checking multiple groups,
 or easily subsetting the members of a project to those who can ack.
 
+We may be able to get a similar effect to multiple group acks by using/supplementing with the [github codeowner](https://help.github.com/articles/about-code-owners/) feature.
+Elaborated at https://blog.github.com/2017-07-06-introducing-code-owners/
+
 ### [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits)
 
 Our own existing [checkcommits](https://github.com/kata-containers/tests/tree/master/cmd/checkcommits) tool could
