@@ -78,7 +78,7 @@ Zuul can be configured to assess the required conditions using lightweight jobs 
 We should be able to add lightweight (nodeless) jobs to cover all our needs:
 
 - There is a standard job for [DCO checking](https://github.com/ansible-network/ansible-zuul-jobs/tree/master/roles/validate-dco-license)
-- Still checking how to do WIP
+- Still checking how to do WIP [likely using the github label/unlabelled event triggers](https://zuul-ci.org/docs/zuul/admin/drivers/github.html#attr-pipeline.trigger.%3Cgithub%20source%3E.label)
 
 See [Zuul GitHub driver docs](https://zuul-ci.org/docs/zuul/admin/drivers/github.html) for more details.
 
