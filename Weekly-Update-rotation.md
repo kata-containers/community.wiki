@@ -38,3 +38,7 @@ If you wish to help out and want to be added to the below rota, please notify th
 [raravena80]: https://github.com/raravena80
 [sboeuf]: https://github.com/sboeuf
 [ydjainopensource]: https://github.com/ydjainopensource
+[zhangwei_cs]: https://github.com/zhangwei_cs
+[gnawxu]: https://github.com/gnawxu
+[sameo]: https://github.com/sameo
+[jon]: https://github.com/jon
