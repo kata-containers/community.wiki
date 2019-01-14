@@ -19,8 +19,8 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2018-12-05 |     [jcvenegas]      | stable release
 | 2018-12-19 |     [egernst]      | stable release
 | 2019-01-09 |    [bergwolf]      | stable release
-| 2019-01-23 |    tbd      | release of 1.5 (delayed a week due to end of year holidays)
-| 2019-02-06 |    tbd      | stable release
+| 2019-01-23 |    [jcvenegas]      | release of 1.5 (delayed a week due to end of year holidays)
+| 2019-02-06 |    [egernst]      | stable release
 | 2019-02-20 |    tbd      | stable release
 | 2019-03-06 |    tbd      | stable release
 | 2019-03-20 |    tbd      | release of 1.6
