@@ -88,6 +88,12 @@ We should be able to add lightweight (nodeless) jobs to cover all our needs:
 
 See [Zuul GitHub driver docs](https://zuul-ci.org/docs/zuul/admin/drivers/github.html) for more details.
 
+### Github actions (https://developer.github.com/actions/) (beta)
+
+GitHub Actions uses GitHub API to interact with a repository, some basic validations could be added if this support
+create blocking PR jobs. 
+
+
 
 ## Summary Table
 
