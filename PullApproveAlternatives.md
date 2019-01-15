@@ -93,7 +93,7 @@ See [Zuul GitHub driver docs](https://zuul-ci.org/docs/zuul/admin/drivers/github
 GitHub Actions uses GitHub API to interact with a repository, some basic validations could be added if this support
 create blocking PR jobs. 
 
-
+ > *Note*: that you can probably run the probot apps as github actions, which may allow us to use 'mergeable' as an action. https://probot.github.io/docs/deployment/#github-actions
 
 ## Summary Table
 
