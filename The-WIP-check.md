@@ -13,4 +13,4 @@ The `ara-report` directory in the logs gives you access to a more user-friendly 
 You can re-run the kata-github-wip job by adding or removing any label, or modifying your PR.
 
 ### I'm completely lost! Who can I ask for help ?
-You can ask @gwhaley or @ttx on the #kata-dev Slack channel or on your PR.
+You can ask @[gwhaley](https://github.com/grahamwhaley/) or @[ttx](https://github.com/ttx/) on the #kata-dev Slack channel or on your PR. See the [communication section](https://katacontainers.io/) of the website for more details.
