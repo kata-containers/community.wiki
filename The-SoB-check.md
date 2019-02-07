@@ -1,5 +1,5 @@
 ### What is this ?
-The Signed-off-By check (SoB check in short) tests that the proposed commits in the PR all include Developer Certificate of Origin (DCO) information. 
+The Signed-off-By check (SoB check in short) tests that the proposed commits in the PR all include Developer Certificate of Origin ([DCO](https://developercertificate.org/)) information as noted in our [Contribution documentation](https://github.com/kata-containers/community/blob/master/CONTRIBUTING.md#certificate-of-origin). 
 
 ### This check failed. What should I do to fix it ?
 All proposed commits should include a `Signed-Off-By: <your-email-address>` line in their commit message. This is most conveniently done by using `--signoff` (`-s`) when running `git commit`.
@@ -13,4 +13,4 @@ The `ara-report` directory in the logs gives you access to a more user-friendly 
 You can re-run the dco-license job by writing `/zuul-recheck` in a comment on the affected PR.
 
 ### I'm completely lost! Who can I ask for help ?
-You can ask @gwhaley or @ttx on the #kata-dev Slack channel or on your PR.
+You can ask @[gwhaley](https://github.com/grahamwhaley/) or @[ttx](https://github.com/ttx/) on the #kata-dev Slack channel or on your PR. See the [communication section](https://katacontainers.io/) of the website for more details.
