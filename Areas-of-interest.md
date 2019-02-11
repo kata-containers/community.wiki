@@ -17,7 +17,6 @@ Feel free to update! :smile:
 | User | Interests | Notes |
 |--|--|--|
 | [amshinde][amshinde] | networking, storage, agent | |
-| [annabellebertooch][annabellebertooch] | overall project | |
 | [bergwolf][bergwolf] | all, agent | |
 | [chavafg][chavafg] | tests, CI, K8s |
 | [devimc][devimc] | cpu, memory constraints, hotplug, storage | |
@@ -37,6 +36,7 @@ Feel free to update! :smile:
 | [Pennyzct][Pennyzct] | ARM64 | |
 | [rbradford][rbradford] | qemu, hypervisors | https://github.com/intel/govmm |
 | [sboeuf][sboeuf] | all, agent, CRIO | |
+| [ttx][ttx] | overall project | |
 | [raravena80][raravena80] | K8s, CI, Integrations, documentations |
 | [WeiZhang555][WeiZhang555] | all, hotplug, networking, storage | |
 | [ydjainopensource][ydjainopensource] | zSeries | |
@@ -77,7 +77,6 @@ The table below lists users who are a good "point of contact" (first person to a
 [tests]: https://github.com/kata-containers/tests
 
 [amshinde]: https://github.com/amshinde
-[annabellebertooch]: https://github.com/annabellebertooch
 [bergwolf]: https://github.com/bergwolf
 [chavafg]: https://github.com/chavafg
 [devimc]: https://github.com/devimc
@@ -98,5 +97,6 @@ The table below lists users who are a good "point of contact" (first person to a
 [raravena80]: https://github.com/raravena80
 [rbradford]: https://github.com/rbradford
 [sboeuf]: https://github.com/sboeuf
+[ttx]: https://github.com/ttx
 [WeiZhang555]: https://github.com/WeiZhang555
 [ydjainopensource]: https://github.com/ydjainopensource
