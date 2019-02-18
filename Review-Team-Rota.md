@@ -27,13 +27,21 @@ The Rota is divided into three main regions of the world, the aim being to try a
 -->
 | YYYY-MM-DD |      APAC           |              EMEA            |          AMER            | Notes
 | ---------- | --------------------| ---------------------------- | ------------------------ |--------
-| 2019-01-07 |                     | [jodh-intel]                 | [raravena80]             | |
-| 2019-01-14 |                     | [grahamwhaley]               |                          | |
-| 2019-01-21 | [bergwolf]          | [jodh-intel]                 | [amshinde]               | |
-| 2019-01-28 |                     |                              | [devimc]                 | |
-| 2019-02-04 | [ydjainopensource]  |                              | [raravena80]             | |
-| 2019-02-11 |                     |                              | [jcvenegas]              | |
 | 2019-02-18 | [caoruidong]        |                              | [sboeuf]                 | |
+| 2019-02-25 |                     | [jodh-intel]                 | [raravena80]             | |
+| 2019-03-04 |                     | [grahamwhaley]               |                          | |
+| 2019-03-11 | [bergwolf]          | [jodh-intel]                 | [amshinde]               | |
+| 2019-03-18 |                     |                              | [devimc]                 | |
+| 2019-03-25 | [ydjainopensource]  |                              | [raravena80]             | |
+| 2019-04-01 |                     |                              | [jcvenegas]              | |
+| 2019-04-08 | [caoruidong]        |                              | [sboeuf]                 | |
+| 2019-04-15 |                     | [jodh-intel]                 | [raravena80]             | |
+| 2019-04-22 |                     | [grahamwhaley]               |                          | |
+| 2019-04-29 | [bergwolf]          | [jodh-intel]                 | [amshinde]               | |
+| 2019-05-06 |                     |                              | [devimc]                 | |
+| 2019-05-13 | [ydjainopensource]  |                              | [raravena80]             | |
+| 2019-05-20 |                     |                              | [jcvenegas]              | |
+| 2019-05-27 | [caoruidong]        |                              | [sboeuf]                 | |
 
 
 [amshinde]: https://github.com/amshinde
