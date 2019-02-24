@@ -32,7 +32,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2019-03-04 |                     | [grahamwhaley]               |                          | |
 | 2019-03-11 | [bergwolf]          | [jodh-intel]                 | [amshinde]               | |
 | 2019-03-18 |                     |                              | [devimc]                 | |
-| 2019-03-25 | [ydjainopensource]  |                              | [raravena80]             | |
+| 2019-03-25 |                     |                              | [raravena80]             | |
 | 2019-04-01 |                     |                              | [jcvenegas]              | |
 | 2019-04-08 | [caoruidong]        |                              | [sboeuf]                 | |
 | 2019-04-15 |                     | [jodh-intel]                 | [raravena80]             | |
