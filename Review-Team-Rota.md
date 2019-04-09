@@ -27,7 +27,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 -->
 | YYYY-MM-DD |      APAC           |              EMEA            |          AMER            | Notes
 | ---------- | --------------------| ---------------------------- | ------------------------ |--------
-| 2019-04-08 | [caoruidong]        |                              | [sboeuf] [jcvenegas]     | |
+| 2019-04-08 |                     |                              | [sboeuf] [jcvenegas]     | |
 | 2019-04-15 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
 | 2019-04-22 |                     | [grahamwhaley]               | [GabyCT] [raravena80]    | |
 | 2019-04-29 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
