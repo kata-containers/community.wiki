@@ -18,6 +18,15 @@ You can view a list of all open PRs across the Kata repos by using [this link](h
 
 It can also be a good idea to review any high priority PRs that may be open. You can find those by searching on the labels [P1](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen+label%3AP1) and [P2](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen+label%3AP2) for instance.
 
+## Stable branches
+
+If a PR is just a fix add the label `stable-candidate` and ask the author to backport the fix to the last 2 stable branches.
+
+## Stability tracking 
+
+When you are part of the `Review Team Rota`, you will see and track multiples PRs in a day, this could help you to identify tests that fail randomly. If it is the case open an issue or reference it if already exist. This will help to identify the flaky test and will
+help to prioritize the problematic bugs that make review/merge slower.
+
 ## The Rota
 
 The Rota is divided into three main regions of the world, the aim being to try and spread the reviewers availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with reviewers from different timezones than yourself.
