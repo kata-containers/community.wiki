@@ -27,6 +27,8 @@ If a PR is just a fix add the label `stable-candidate` and ask the author to bac
 When you are part of the `Review Team Rota`, you will see and track multiples PRs in a day, this could help you to identify tests that fail randomly. If it is the case open an issue or reference it if already exist. This will help to identify the flaky test and will
 help to prioritize the problematic bugs that make review/merge slower.
 
+[stable-candidate list](https://github.com/issues?utf8=%E2%9C%93&q=user%3Akata-containers+label%3Astable-candidate+)
+
 ## The Rota
 
 The Rota is divided into three main regions of the world, the aim being to try and spread the reviewers availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with reviewers from different timezones than yourself.
