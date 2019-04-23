@@ -40,12 +40,12 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | ---------- | --------------------| ---------------------------- | ------------------------ |--------
 | 2019-04-08 |                     |                              | [sboeuf] [jcvenegas]     | |
 | 2019-04-15 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-04-22 |                     | [grahamwhaley]               | [GabyCT] [raravena80]    | |
+| 2019-04-22 |                     | [grahamwhaley]               | [GabyCT]                 | |
 | 2019-04-29 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
 | 2019-05-06 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
 | 2019-05-13 | [caoruidong]        |                              | [sboeuf] [jcvenegas]     | |
 | 2019-05-20 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-05-27 |                     | [grahamwhaley]               | [GabyCT] [raravena80]    | |
+| 2019-05-27 |                     | [grahamwhaley]               | [GabyCT]                 | |
 | 2019-06-03 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
 | 2019-06-10 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
 
