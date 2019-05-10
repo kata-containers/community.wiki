@@ -14,7 +14,25 @@ If you wish to help out and want to be added to the below rota, please notify th
 
 ## Finding the open PRs
 
-You can view a list of all open PRs across the Kata repos by using [this link](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen). That view is then sortable. Some useful sort orders are for instance are to show the [oldest](https://github.com/search?o=asc&q=org%3Akata-containers+is%3Apr+is%3Aopen&s=created&type=Issues) or the [least recently updated](https://github.com/search?o=asc&q=org%3Akata-containers+is%3Apr+is%3Aopen&s=updated&type=Issues) PRs first, as they may be the ones that are being least loved, forgotten or have just gone stale and out of date.
+- [PRs that are ready for review](https://github.com/pulls?page=1&q=is%3Aopen+is%3Apr+org%3Akata-containers+-label%3Ado-not-merge+-label%3Awip&utf8=%E2%9C%93)
+
+  Note: If you look at the url for the link above, all the ugly parameters are there to exclude `do-not-merge` and `wip` (work in progress) PRs since they denote the PR is essentially "not ready yet".
+
+The view is sortable. Some useful sort orders are:
+
+- [Oldest PRs](https://github.com/pulls?q=is%3Aopen+is%3Apr+org%3Akata-containers+-label%3Ado-not-merge+-label%3Awip+sort%3Acreated-asc)
+- [Least recently updated](https://github.com/pulls?q=is%3Aopen+is%3Apr+org%3Akata-containers+-label%3Ado-not-merge+-label%3Awip+sort%3Aupdated-asc)
+
+  The "least loved" PRs which may have been forgotten or have just gone stale and out of date.
+
+- [Highest priority PRs](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+org%3Akata-containers+-label%3Ado-not-merge+-label%3Awip+label%3AP1)
+
+- [Medium priority PRs](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+org%3Akata-containers+-label%3Ado-not-merge+-label%3Awip+label%3AP2)
+
+- [Important PRs](https://github.com/pulls?utf8=%E2%9C%93&q=is%3Aopen+is%3Apr+org%3Akata-containers+-label%3Ado-not-merge+-label%3Awip+label%3AP2)
+
+
+  
 
 It can also be a good idea to review any high priority PRs that may be open. You can find those by searching on the labels [P1](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen+label%3AP1) and [P2](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen+label%3AP2) for instance.
 
