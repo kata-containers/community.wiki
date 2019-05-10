@@ -5,7 +5,7 @@ The Work-In-Progress check (WIP check in short) tests that the PR does not conta
 If the PR is indeed ready to merge, you should remove any `do-not-merge`, `wip` or `rfc` label. You should also remove any mention of `WIP` or `RFC` in the PR title.
 
 ### I'm pretty sure the check should have passed. Where can I get more information ?
-You can find the raw logs of the test run by visiting [https://zuul.opendev.org/](https://zuul.opendev.org/), then choosing `Builds` on the `kata-containers` line. Look for the last `kata-github-wip` job that corresponds to your pull request, and click on the corresponding `Results`. That will let you access the job logs.
+You can find the raw logs of the test run by visiting [https://zuul.opendev.org/](https://zuul.opendev.org/t/kata-containers/builds?pipeline=WIP-check). Look for the last `kata-github-wip` job that corresponds to your pull request, and click on the corresponding `Results`. That will let you access the job logs.
 
 The `ara-report` directory in the logs gives you access to a more user-friendly view of the logs, making it easier to find which playbook in the job run actually failed.
 
