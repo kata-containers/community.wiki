@@ -29,3 +29,7 @@ To trigger another test for the same PR (a subsequent or "re-test"), add the fol
 ```
 /retest
 ```
+
+### Known CI issue
+
+See the [Jenkins status page](http://jenkins.katacontainers.io/view/CI%20Status).
