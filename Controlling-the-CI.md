@@ -30,6 +30,18 @@ To trigger another test for the same PR (a subsequent or "re-test"), add the fol
 /retest
 ```
 
+#### Specific job triggers
+
+Some jobs (such as for a particularly architecture, feature or distro) can be triggered individually, which
+helps target individual CIs, and saves re-triggering all CIs and consuming more CI resource than necessary.
+Current specific triggers are:
+
+| Phrase | Triggers |
+| ------ | -------- |
+| (re)test-arm | (re)-trigger ARM architecture jobs |
+| (re)test-fedora | (re)-trigger Fedora distro jobs |
+| (re)test-nemu | (re)-trigger NEMU hypervisor jobs |
+
 ### Known CI issue
 
 See the [Jenkins status page](http://jenkins.katacontainers.io/view/CI%20Status).
