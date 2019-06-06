@@ -38,9 +38,9 @@ Current specific triggers are:
 
 | Phrase | Triggers |
 | ------ | -------- |
-| (re)test-arm | (re)-trigger ARM architecture jobs |
-| (re)test-fedora | (re)-trigger Fedora distro jobs |
-| (re)test-nemu | (re)-trigger NEMU hypervisor jobs |
+| `/(re)test-arm` | (re)-trigger ARM architecture jobs |
+| `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
+| `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
 
 ### Known CI issue
 
