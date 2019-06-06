@@ -42,6 +42,6 @@ Current specific triggers are:
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
 | `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
 
-### Known CI issue
+### Known CI issues
 
 See the [Jenkins status page](http://jenkins.katacontainers.io/view/CI%20Status).
