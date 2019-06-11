@@ -2,15 +2,7 @@
 
 This Kata Containers project runs a rolling rota of members and volunteers who donate some of their time to try and assess, review and generally push along and reduce any PR backlog across the repos.
 
-Informally, this team is sometimes referred to as the "Kat Herding Team".
-
-Anybody can participate. You do not have to be a subject matter expert or Kata expert to contribute. It is also a great way to expand your knowledge of the project and your skillset. Sometimes all it needs is for somebody to read the list of open PRs, nudge them along and ask the relevant subject matter experts if they can review or help with a PR.
-
-Kata has a [PR review guideline document](https://github.com/kata-containers/community/blob/master/PR-Review-Guide.md) that you are recommended to read before you start reviewing.
-
-If you wish to help out and want to be added to the below rota, please notify the Kata team via one of the contact methods listed on https://katacontainers.io/ before editing this page. Don't forget to include your contact details to place in the Rota table, preferably your github name.
-
-> **Note** Do not edit the dates of other members review slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
+For full details of what this team does and who can join, see [the Kata Rota Process documentation](https://github.com/kata-containers/community/blob/master/Rota-Process.md).
 
 ## Finding the open PRs
 
@@ -37,16 +29,6 @@ It can also be a good idea to review any high priority PRs that may be open. You
 
 - [Issues that have not been reviewed](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+org%3Akata-containers+label%3Aneeds-review)
 
-## Stable branches
-
-If a PR is just a fix add the label `stable-candidate` and ask the author to backport the fix to the last 2 stable branches.
-
-## Stability tracking 
-
-When you are part of the `Review Team Rota`, you will see and track multiples PRs in a day, this could help you to identify tests that fail randomly. If it is the case open an issue or reference it if already exist. This will help to identify the flaky test and will
-help to prioritize the problematic bugs that make review/merge slower.
-
-[stable-candidate list](https://github.com/issues?utf8=%E2%9C%93&q=user%3Akata-containers+label%3Astable-candidate+)
 
 ## The Rota
 
