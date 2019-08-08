@@ -120,6 +120,7 @@ The table below lists users who are a good "point of contact" (first person to a
 | Zuul CI configuration | [grahamwhaley] [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | |
 | Packet.net metrics CI slaves | [grahamwhaley]  | | https://github.com/kata-containers/ci/issues/6 |
 | IBM Power8 CI slaves | [nitkon] | [grahamwhaley] | https://github.com/kata-containers/tests/issues/1043 |
+| ARM AArch64 CI slaves | [Pennyzct] | [grahamwhaley] | https://github.com/kata-containers/ci/issues/30 |
 | IBM S390 CI slaves | [alicefr], [jschintag], [tuan-hoang1] | [chavafg] | **Add other IBM folks to the list **  https://github.com/kata-containers/kata-containers/issues/33 |
 | Github management | [kata-containers/architecture-committee] [chavafg] [grahamwhaley] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
 | [Travis CI](https://travis-ci.org/kata-containers) | [jodh-intel] | | https://github.com/kata-containers/kata-containers/issues/22 |
