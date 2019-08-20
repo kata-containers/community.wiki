@@ -29,6 +29,12 @@ It can also be a good idea to review any high priority PRs that may be open. You
 
 - [Issues that have not been reviewed](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+org%3Akata-containers+label%3Aneeds-review)
 
+## Check or add CI stability issues
+
+If the CI jobs has some known issues should be added in:
+
+http://jenkins.katacontainers.io/view/CI%20Status/
+
 
 ## The Rota
 
