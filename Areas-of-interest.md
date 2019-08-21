@@ -29,6 +29,8 @@ Feel free to update! :smile:
 | [jcvenegas][jcvenegas] | all, memory hotplug, kernel, containerd, guest os,packaging | |
 | [jodh-intel][jodh-intel] | all, logging, tracing, static analysis, process, documentation | |
 | [jon][jon] | hypervisors, production lifecycle, networking | |
+| [jongwu][jongwu] | ARM64 | |
+| [justin-he][justin-he] | ARM64 | |
 | [klynnrif][klynnrif] | documentation | |
 | [markdryan][markdryan] | qemu, hypervisors | https://github.com/intel/govmm |
 | [mcastelino][mcastelino] | networking, storage | |
@@ -92,7 +94,9 @@ The table below lists users who are a good "point of contact" (first person to a
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
 [jon]: https://github.com/jon
+[jongwu]: https://github.com/jongwu
 [jschintag]: https://github.com/jschintag
+[justin-he]: https://github.com/justin-he
 [kata-containers/architecture-committee]: https://github.com/kata-containers/architecture-committee
 [klynnrif]: https://github.com/klynnrif
 [marcov]: https://github.com/marcov
@@ -120,7 +124,7 @@ The table below lists users who are a good "point of contact" (first person to a
 | Zuul CI configuration | [grahamwhaley] [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | |
 | Packet.net metrics CI slaves | [grahamwhaley]  | | https://github.com/kata-containers/ci/issues/6 |
 | IBM Power8 CI slaves | [nitkon] | [grahamwhaley] | https://github.com/kata-containers/tests/issues/1043 |
-| ARM AArch64 CI slaves | [Pennyzct] | [grahamwhaley] | https://github.com/kata-containers/ci/issues/30 |
+| ARM AArch64 CI slaves | [Pennyzct] | [ justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
 | IBM S390 CI slaves | [alicefr], [jschintag], [tuan-hoang1] | [chavafg] | **Add other IBM folks to the list **  https://github.com/kata-containers/kata-containers/issues/33 |
 | Github management | [kata-containers/architecture-committee] [chavafg] [grahamwhaley] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
 | [Travis CI](https://travis-ci.org/kata-containers) | [jodh-intel] | | https://github.com/kata-containers/kata-containers/issues/22 |
