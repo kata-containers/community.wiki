@@ -42,6 +42,7 @@ Current specific triggers are:
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
 | `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
+| `/(re)test-power` | (re)-trigger POWER architecture jobs |
 
 ### Known CI issues
 
