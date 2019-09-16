@@ -61,12 +61,12 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2019-08-26 | [caoruidong]        |                              | [jcvenegas]              | |
 | 2019-09-02 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
 | 2019-09-09 |                     | [~grahamwhaley~]               | [GabyCT]                 | |
-| 2019-09-16 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
+| 2019-09-16 | [bergwolf]          |                              | [amshinde] [~gnbeyer~]     | |
 | 2019-09-23 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
 | 2019-09-30 | [caoruidong]        |                              | [jcvenegas]              | |
 | 2019-10-07 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
 | 2019-10-14 |                     | [~grahamwhaley~]               | [GabyCT]                 | |
-| 2019-10-21 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
+| 2019-10-21 | [bergwolf]          |                              | [amshinde] [~gnbeyer~]     | |
 | 2019-10-28 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
 
 
