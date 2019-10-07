@@ -43,6 +43,7 @@ Current specific triggers are:
 | `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/(re)test-power` | (re)-trigger POWER architecture jobs |
+| `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
 
 ### Known CI issues
 
