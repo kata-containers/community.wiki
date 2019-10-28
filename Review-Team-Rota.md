@@ -45,30 +45,16 @@ The Rota is divided into three main regions of the world, the aim being to try a
 -->
 | YYYY-MM-DD |      APAC           |              EMEA            |          AMER            | Notes
 | ---------- | --------------------| ---------------------------- | ------------------------ |--------
-| 2019-05-27 |                     | [grahamwhaley]               | [GabyCT]                 | |
-| 2019-06-03 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
-| 2019-06-10 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-06-17 | [caoruidong]        |                              | [jcvenegas]              | |
-| 2019-06-24 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-07-01 |                     | [grahamwhaley]               | [GabyCT]                 | |
-| 2019-07-08 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
-| 2019-07-15 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-07-22 | [caoruidong]        |                              | [jcvenegas]              | |
-| 2019-07-29 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-08-05 |                     | [grahamwhaley]               | [GabyCT]                 | |
-| 2019-08-12 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
-| 2019-08-19 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-08-26 | [caoruidong]        |                              | [jcvenegas]              | |
-| 2019-09-02 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-09-09 |                     | [~grahamwhaley~]               | [GabyCT]                 | |
-| 2019-09-16 | [bergwolf]          |                              | [amshinde] [~gnbeyer~]     | |
-| 2019-09-23 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-09-30 | [caoruidong]        |                              | [jcvenegas]              | |
-| 2019-10-07 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-10-14 |                     | [~grahamwhaley~]               | [GabyCT]                 | |
-| 2019-10-21 | [bergwolf]          |                              | [amshinde] [~gnbeyer~]     | |
 | 2019-10-28 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-
+| 2019-11-04 | [caoruidong]        |                              | [jcvenegas]              | |
+| 2019-11-11 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
+| 2019-11-18 |                     | [grahamwhaley]               | [GabyCT]                 | |
+| 2019-11-25 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
+| 2019-12-02 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
+| 2019-12-09 | [caoruidong]        |                              | [jcvenegas]              | |
+| 2019-12-16 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
+| 2019-12-23 |                     | [grahamwhaley]               | [GabyCT]                 | |
+| 2019-12-30 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
