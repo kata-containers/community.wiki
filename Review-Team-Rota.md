@@ -46,12 +46,12 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | YYYY-MM-DD |      APAC           |              EMEA            |          AMER            | Notes
 | ---------- | --------------------| ---------------------------- | ------------------------ |--------
 | 2019-10-28 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-11-04 | [caoruidong]        |                              | [jcvenegas]              | |
+| 2019-11-04 |                     |                              | [jcvenegas]              | |
 | 2019-11-11 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
 | 2019-11-18 |                     | [grahamwhaley]               | [GabyCT]                 | |
 | 2019-11-25 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
 | 2019-12-02 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-12-09 | [caoruidong]        |                              | [jcvenegas]              | |
+| 2019-12-09 |                     |                              | [jcvenegas]              | |
 | 2019-12-16 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
 | 2019-12-23 |                     | [grahamwhaley]               | [GabyCT]                 | |
 | 2019-12-30 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
