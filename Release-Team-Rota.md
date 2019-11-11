@@ -13,18 +13,20 @@ The Rota is divided into three main regions of the world, the aim being to try a
 <!--
  TIP: a single [username] is enough!
 -->
-| YYYY-MM-DD |      Owner          | Notes
-| ---------- | --------------------| -------------  
-| 2019-04-03 |  [jcvenegas], [egernst]  | stable release 1.5.3, 1.6.1; pre-release 1.7-alpha0
-| 2019-04-17 |    [egernst], tbd | stable release 1.5.4 [jcvenegas], 1.6.2[gmmaha]; pre-release 1.7-alpha1
-| 2019-05-01 |   [bergwolf], tbd   | stable release 1.5.5[jcvenegas], 1.6.3 [gmmaha]; pre-release 1.7-rc0 
-| 2019-05-15 |  [jcvenegas], tbd   | release of 1.7.0; stable release 1.6.4
-| 2019-05-29 |   [egernst]       | stable release 1.7.1, 1.6.5; pre-release 1.8-alpha0
-| 2019-06-19 |   [bergwolf]       | stable release 1.7.2, 1.6.6; pre-release 1.8-alpha1
-| 2019-07-03 |   [jcvenegas]       | stable release 1.7.3, 1.6.7; pre-release 1.8-rc0 
-| 2019-07-17 |   [egernst]       | release of 1.8
 
-
+| YYYY-MM-DD | Owner       | Notes                                                  |
+|------------|-------------|--------------------------------------------------------|
+| 11/13/2019 | [amshinde]  | stable release 1.9.2, 1.8.5;  pre-release 1.10-alpha1  |
+| 12/4/2019  | [bergwolf]  | stable release 1.9.3, 1.8.6;  pre-release 1.10-rc0     |
+| 12/11/2019 | [jcvenegas] | release 1.10.0;  stable release 1.9.4                  |
+| 1/8/2020   | [egernst]   | stable release 1.10.1, 1.9.5;  pre-release 1.11-alpha0 |
+| 1/29/2020  | [fuentess]  | stable release 1.10.2, 1.9.6;  pre-release 1.11-alpha1 |
+| 2/19/2020  | TBD         | stable release 1.10.3, 1.9.7;  pre-release 1.11-rc0    |
+| 2/26/2020  | TBD         | release 1.11.0;  stable release 1.10.4                 |
+| 3/18/2020  | TBD         | TBD                                                    |
+| 4/8/2020   | TBD         | TBD                                                    |
+| 4/29/2020  | TBD         | TBD                                                    |
+| 5/20/2020  | TBD         | TBD                                                    |
 
 
 
@@ -41,3 +43,4 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [sboeuf]: https://github.com/sboeuf
 [ydjainopensource]: https://github.com/ydjainopensource
 [gmmaha]: https://github.com/ganeshmaharaj
+[fuentess]: https://github.com/chavafg
