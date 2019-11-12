@@ -44,6 +44,7 @@ Current specific triggers are:
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/(re)test-power` | (re)-trigger POWER architecture jobs |
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
+| `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
 
 ### Known CI issues
 
