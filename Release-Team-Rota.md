@@ -1,4 +1,4 @@
-# Kata Review Team Rota page
+# Kata Release Team Rota page
 
 This Kata Containers project runs a rolling rota of members and volunteers who donate some of their time to make releases of the Kata Containers project. 
 
