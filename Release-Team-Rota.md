@@ -4,11 +4,11 @@ This Kata Containers project runs a rolling rota of members and volunteers who d
 
 If you wish to help out and want to be added to the below rota, please notify the Kata team via the kata developers mailing list. 
 
-> **Note** Do not edit the dates of other members review slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
+> **Note** Do not edit the dates of other members slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
 
 ## The Rota
 
-The Rota is divided into three main regions of the world, the aim being to try and spread the reviewers availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with reviewers from different timezones than yourself.
+The Rota is divided into three main regions of the world, the aim being to try and spread the teams availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with members from different timezones than yourself.
 
 <!--
  TIP: a single [username] is enough!
