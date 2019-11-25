@@ -49,12 +49,12 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2019-11-04 |                     |                              | [jcvenegas]              | |
 | 2019-11-11 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
 | 2019-11-18 |                     | [grahamwhaley]               | [GabyCT]                 | |
-| 2019-11-25 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
+| 2019-11-25 | [bergwolf]          |                              | [amshinde]               | |
 | 2019-12-02 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
 | 2019-12-09 |                     |                              | [jcvenegas]              | |
 | 2019-12-16 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
 | 2019-12-23 |                     | [grahamwhaley]               | [GabyCT]                 | |
-| 2019-12-30 | [bergwolf]          |                              | [amshinde] [gnbeyer]     | |
+| 2019-12-30 | [bergwolf]          |                              | [amshinde]               | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
@@ -64,7 +64,6 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [egernst]: https://github.com/egernst
 [GabyCT]: https://github.com/GabyCT
 [ganeshmaharaj]: https://github.com/ganeshmaharaj
-[gnbeyer]: https://github.com/gabibeyer
 [grahamwhaley]: https://github.com/grahamwhaley
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
