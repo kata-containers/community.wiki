@@ -53,7 +53,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2019-12-02 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
 | 2019-12-09 |                     |                              | [jcvenegas] [tedyu]      | |
 | 2019-12-16 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-12-23 |                     | [grahamwhaley]               | [GabyCT]                 | |
+| 2019-12-23 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
 | 2019-12-30 | [bergwolf]          |                              | [amshinde]               | |
 
 [amshinde]: https://github.com/amshinde
@@ -72,3 +72,4 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [sboeuf]: https://github.com/sboeuf
 [tedyu]: https://github.com/tedyu
 [ydjainopensource]: https://github.com/ydjainopensource
+[pennyzct]: https://github.com/Pennyzct
