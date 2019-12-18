@@ -45,6 +45,9 @@ Current specific triggers are:
 | `/(re)test-power` | (re)-trigger POWER architecture jobs |
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
 | `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
+| `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
+|`/AzurePipelines run`| (re)-trigger OBS CI (packaging repo only)|
+|`/test-ch`| (re)-trigger Cloud Hypervisor job|
 
 ### Known CI issues
 
