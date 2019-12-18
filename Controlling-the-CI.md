@@ -38,7 +38,7 @@ Current specific triggers are:
 
 | Phrase | Triggers |
 | ------ | -------- |
-| `/AzurePipelines run` | (re)-trigger OBS CI (packaging repo only)|
+| `/AzurePipelines run` | (re)-trigger OBS CI ([packaging](https://github.com/kata-containers/packaging) repo only)|
 | `/(re)test-arm` | (re)-trigger ARM architecture jobs |
 | `/test-ch` | (re)-trigger Cloud Hypervisor job|
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
