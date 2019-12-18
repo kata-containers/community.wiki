@@ -38,16 +38,15 @@ Current specific triggers are:
 
 | Phrase | Triggers |
 | ------ | -------- |
+| `/AzurePipelines run` | (re)-trigger OBS CI (packaging repo only)|
 | `/(re)test-arm` | (re)-trigger ARM architecture jobs |
+| `/test-ch` | (re)-trigger Cloud Hypervisor job|
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
 | `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
-| `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/(re)test-power` | (re)-trigger POWER architecture jobs |
+| `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
-| `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
-| `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
-|`/AzurePipelines run`| (re)-trigger OBS CI (packaging repo only)|
-|`/test-ch`| (re)-trigger Cloud Hypervisor job|
+| `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 
 ### Known CI issues
 
