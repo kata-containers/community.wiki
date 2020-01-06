@@ -45,16 +45,17 @@ The Rota is divided into three main regions of the world, the aim being to try a
 -->
 | YYYY-MM-DD |      APAC           |              EMEA            |          AMER            | Notes
 | ---------- | --------------------| ---------------------------- | ------------------------ |--------
-| 2019-10-28 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-11-04 |                     |                              | [jcvenegas]              | |
-| 2019-11-11 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-11-18 |                     | [grahamwhaley]               | [GabyCT]                 | |
-| 2019-11-25 | [bergwolf]          |                              | [amshinde]               | |
-| 2019-12-02 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-12-09 |                     |                              | [jcvenegas] [tedyu]      | |
-| 2019-12-16 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-12-23 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
-| 2019-12-30 | [bergwolf]          |                              | [amshinde]               | |
+| 2019-01-06 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
+| 2019-01-13 |                     |                              | [jcvenegas] [tedyu]      | |
+| 2019-01-20 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
+| 2019-01-27 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
+| 2019-02-03 | [bergwolf]          |                              | [amshinde]               | |
+| 2019-02-10 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
+| 2019-02-17 |                     |                              | [jcvenegas] [tedyu]      | |
+| 2019-02-24 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
+| 2019-03-02 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
+| 2019-03-09 | [bergwolf]          |                              | [amshinde]               | |
+
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
@@ -68,8 +69,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
 [marcov]: https://github.com/marcov
+[pennyzct]: https://github.com/Pennyzct
 [raravena80]: https://github.com/raravena80
 [sboeuf]: https://github.com/sboeuf
 [tedyu]: https://github.com/tedyu
-[ydjainopensource]: https://github.com/ydjainopensource
-[pennyzct]: https://github.com/Pennyzct
