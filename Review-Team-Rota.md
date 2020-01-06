@@ -45,16 +45,16 @@ The Rota is divided into three main regions of the world, the aim being to try a
 -->
 | YYYY-MM-DD |      APAC           |              EMEA            |          AMER            | Notes
 | ---------- | --------------------| ---------------------------- | ------------------------ |--------
-| 2019-01-06 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-01-13 |                     |                              | [jcvenegas] [tedyu]      | |
-| 2019-01-20 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-01-27 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
-| 2019-02-03 | [bergwolf]          |                              | [amshinde]               | |
-| 2019-02-10 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2019-02-17 |                     |                              | [jcvenegas] [tedyu]      | |
-| 2019-02-24 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2019-03-02 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
-| 2019-03-09 | [bergwolf]          |                              | [amshinde]               | |
+| 20-01-06 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
+| 2020-01-13 |                     |                              | [jcvenegas] [tedyu]      | |
+| 2020-01-20 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
+| 2020-01-27 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
+| 2020-02-03 | [bergwolf]          |                              | [amshinde]               | |
+| 2020-02-10 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
+| 2020-02-17 |                     |                              | [jcvenegas] [tedyu]      | |
+| 2020-02-24 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
+| 2020-03-02 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
+| 2020-03-09 | [bergwolf]          |                              | [amshinde]               | |
 
 
 [amshinde]: https://github.com/amshinde
