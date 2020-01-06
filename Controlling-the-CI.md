@@ -41,6 +41,7 @@ Current specific triggers are:
 | `/AzurePipelines run` | (re)-trigger OBS CI ([packaging](https://github.com/kata-containers/packaging) repo only).<br/><br/>**Note:** Only works if you are a member of the `packaging` team *and* the phrase is the **only** text in the comment! |
 | `/(re)test-arm` | (re)-trigger ARM architecture jobs |
 | `/test-ch` | (re)-trigger Cloud Hypervisor job|
+| `/test-fc` | (re)-trigger Firecracker job|
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
 | `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
 | `/(re)test-power` | (re)-trigger POWER architecture jobs |
