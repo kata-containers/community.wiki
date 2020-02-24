@@ -45,17 +45,24 @@ The Rota is divided into three main regions of the world, the aim being to try a
 -->
 | YYYY-MM-DD |      APAC           |              EMEA            |          AMER            | Notes
 | ---------- | --------------------| ---------------------------- | ------------------------ |--------
-| 2020-01-06 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2020-01-13 |                     |                              | [jcvenegas] [tedyu]      | |
-| 2020-01-20 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
-| 2020-01-27 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
-| 2020-02-03 | [bergwolf]          |                              | [amshinde]               | |
-| 2020-02-10 |                     |                              | [egernst] [chavafg] [ganeshmaharaj] | |
-| 2020-02-17 |                     |                              | [jcvenegas] [tedyu]      | |
 | 2020-02-24 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
 | 2020-03-02 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
 | 2020-03-09 | [bergwolf]          |                              | [amshinde]               | |
-
+| 2020-03-16 |                     |                              | [egernst] [chavafg]      | |
+| 2020-03-23 |                     |                              | [jcvenegas] [tedyu]      | |
+| 2020-03-30 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
+| 2020-04-06 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
+| 2020-04-13 | [bergwolf]          |                              | [amshinde]               | |
+| 2020-04-20 |                     |                              | [egernst] [chavafg]      | |
+| 2020-04-27 |                     |                              | [jcvenegas] [tedyu]      | |
+| 2020-05-04 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
+| 2020-05-11 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
+| 2020-05-18 | [bergwolf]          |                              | [amshinde]               | |
+| 2020-05-25 |                     |                              | [egernst] [chavafg]      | |
+| 2020-06-01 |                     |                              | [jcvenegas] [tedyu]      | |
+| 2020-06-08 |                     | [jodh-intel]                 | [raravena80] [devimc]    | |
+| 2020-06-15 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                 | |
+| 2020-06-22 | [bergwolf]          |                              | [amshinde]               | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
