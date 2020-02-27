@@ -1,14 +1,31 @@
-Kata currently uses two Continuous Integration (CI) systems:
+Kata currently uses four Continuous Integration (CI) systems:
 
 - [TravisCI](https://travis-ci.org/kata-containers)
 
+- Azure
+
 - [Jenkins](http://jenkins.katacontainers.io)
+
+- [Zuul](https://zuul.opendev.org/t/kata-containers/builds)
 
 # Operation
 
 ## Travis 
 
 Travis is triggered automatically when a user raises a PR. The behaviour is controlled by a `.travis.yml` file in the top-level directory of every repository (for example the runtime's is [here](https://github.com/kata-containers/runtime/blob/master/.travis.yml)).
+
+## Azure
+
+The Azure CI/CD is only used for the [packaging repo](https://github.com/kata-containers/packaging), and is used to test that packaging builds work (OBS builds).
+
+Azure CI results can be seen in the github 'Checks' tabs on the associated PR.
+
+### Triggering Azure
+
+Azure CI/CD triggers when a "magic comment" is added to a PR, as defined in
+[the Azure Pipeline documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops&tabs=yaml#comment-triggers). Sadly it appears they keywords cannot be changed or over-ridden.
+
+See the [specific job triggers section](#specific-job-triggers) for more details.
 
 ## Jenkins
 
@@ -48,6 +65,18 @@ Current specific triggers are:
 | `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
+| `/zuul-recheck` | trigger Zuul Signed-off-by check |
+
+## Zuul
+
+The Zuul CI is used to
+[check for 'Signed-off-by' lines](https://github.com/kata-containers/community/wiki/The-SoB-check)
+in PR commits, and to
+[check for WIP and DNM keywords and labels](https://github.com/kata-containers/community/wiki/The-WIP-check).
+
+Trigger phrases are detailed on the above referenced pages, and also in the
+[specific job triggers section](#specific-job-triggers) above. Note, the WIP check cannot be (re)triggered
+by a key phrase - it is triggered by PR edits or PR label changes.
 
 ### Known CI issues
 
