@@ -1,4 +1,4 @@
-Kata currently uses four Continuous Integration (CI) systems:
+Kata currently uses a number of Continuous Integration (CI) systems:
 
 - [TravisCI](https://travis-ci.org/kata-containers)
 
@@ -7,6 +7,8 @@ Kata currently uses four Continuous Integration (CI) systems:
 - [Jenkins](http://jenkins.katacontainers.io)
 
 - [Zuul](https://zuul.opendev.org/t/kata-containers/builds)
+
+- [GitHub Actions](https://github.com/kata-containers/packaging/actions)
 
 # Operation
 
@@ -66,6 +68,7 @@ Current specific triggers are:
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/zuul-recheck` | trigger Zuul Signed-off-by check |
+| `/test kata-deploy` | trigger a GitHub Action `kata-deploy` test |
 
 ## Zuul
 
@@ -78,6 +81,32 @@ Trigger phrases are detailed on the above referenced pages, and also in the
 [specific job triggers section](#specific-job-triggers) above. Note, the WIP check cannot be (re)triggered
 by a key phrase - it is triggered by PR edits or PR label changes.
 
-### Known CI issues
+## GitHub Actions
+
+Kata uses GitHub Actions in the
+[packaging](https://github.com/kata-containers/packaging) and
+[kata-containers](https://github.com/kata-containers/kata-containers) repos.
+
+### Packaging Actions
+
+The packaging repo uses the actions defined in
+[this file](https://github.com/kata-containers/packaging/blob/master/.github/workflows/kata-deploy-test.yaml)
+to test [kata-deploy](https://github.com/kata-containers/packaging/tree/master/kata-deploy).
+
+The actions uses the Action code from
+[the `slash-command-action` repo](https://github.com/kata-containers/slash-command-action)
+to look for trigger phrases.
+
+The trigger phrase is `/test kata-deploy`.
+
+### Kata-Containers actions
+
+The packaging repo uses the actions defined in
+[this file](https://github.com/kata-containers/kata-containers/blob/master/.github/workflows/main.yaml)
+to build and upload the release artifacts (that is, to 'make a release' onto the GitHub runtime repo Releases tab).
+
+This action is triggered by the pushing of a new tag to the repo. There are no trigger phrases to invoke this action.
+
+## Known CI issues
 
 See the [Jenkins status page](http://jenkins.katacontainers.io/view/CI%20Status).
