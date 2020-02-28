@@ -10,6 +10,8 @@ Kata currently uses a number of Continuous Integration (CI) systems:
 
 - [GitHub Actions](https://github.com/kata-containers/packaging/actions)
 
+- [CodeCov](https://codecov.io/gh/kata-containers)
+
 # Operation
 
 ## Travis 
@@ -106,6 +108,13 @@ The packaging repo uses the actions defined in
 to build and upload the release artifacts (that is, to 'make a release' onto the GitHub runtime repo Releases tab).
 
 This action is triggered by the pushing of a new tag to the repo. There are no trigger phrases to invoke this action.
+
+## CodeCov
+
+Kata Containers runs [CodeCov](https://codecov.io/gh/kata-containers) on PRs across a number of the repos.
+CodeCov is run as one of the final actions of the [Jenkins CI runs](https://github.com/kata-containers/tests/blob/master/.ci/jenkins_job_build.sh).
+
+There is no separate trigger phrase to invoke CodeCov on PRs for Kata.
 
 ## Known CI issues
 
