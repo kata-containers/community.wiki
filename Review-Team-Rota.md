@@ -61,7 +61,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2020-05-25 |                     |                              | [egernst] [chavafg]            | |
 | 2020-06-01 |                     |                              | [jcvenegas] [tedyu]            | |
 | 2020-06-08 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
-| 2020-06-15 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                       | |
+| 2020-06-15 | [pennyzct]          |                              | [GabyCT]                       | |
 | 2020-06-22 | [bergwolf]          |                              | [amshinde]                     | |
 
 [amshinde]: https://github.com/amshinde
