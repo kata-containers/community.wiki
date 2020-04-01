@@ -83,6 +83,9 @@ Trigger phrases are detailed on the above referenced pages, and also in the
 [specific job triggers section](#specific-job-triggers) above. Note, the WIP check cannot be (re)triggered
 by a key phrase - it is triggered by PR edits or PR label changes.
 
+For reference, the Kata Zuul instance configuration files can be found in
+the [opendev.org repos](https://opendev.org/kata-containers/zuul-config)
+
 ## GitHub Actions
 
 Kata uses GitHub Actions in the
