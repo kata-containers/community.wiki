@@ -86,6 +86,8 @@ by a key phrase - it is triggered by PR edits or PR label changes.
 For reference, the Kata Zuul instance configuration files can be found in
 the [opendev.org repos](https://opendev.org/kata-containers/zuul-config)
 
+For more information on how to make changes to the Kata Zuul setup, see the [[HowToChangeZuul|HowToChangeZuul]] page.
+
 ## GitHub Actions
 
 Kata uses GitHub Actions in the
