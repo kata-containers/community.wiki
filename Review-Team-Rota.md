@@ -48,17 +48,17 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2020-02-24 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
 | 2020-03-02 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                       | |
 | 2020-03-09 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-03-16 |                     |                              | [egernst] [chavafg]            | |
+| 2020-03-16 |                     | [fidencio]                   | [egernst] [chavafg]            | |
 | 2020-03-23 |                     |                              | [jcvenegas] [tedyu]            | |
 | 2020-03-30 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
 | 2020-04-06 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                       | |
 | 2020-04-13 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-04-20 |                     |                              | [egernst] [chavafg]            | |
+| 2020-04-20 |                     | [fidencio]                   | [egernst] [chavafg]            | |
 | 2020-04-27 |                     |                              | [jcvenegas] [tedyu]            | |
 | 2020-05-04 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
 | 2020-05-11 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                       | |
 | 2020-05-18 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-05-25 |                     |                              | [egernst] [chavafg]            | |
+| 2020-05-25 |                     | [fidencio]                   | [egernst] [chavafg]            | |
 | 2020-06-01 |                     |                              | [jcvenegas] [tedyu]            | |
 | 2020-06-08 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
 | 2020-06-15 | [pennyzct]          |                              | [GabyCT]                       | |
@@ -81,3 +81,4 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [sboeuf]: https://github.com/sboeuf
 [tedyu]: https://github.com/tedyu
 [cmaf]: https://github.com/cmaf
+[fidencio]: https://github.com/fidencio
