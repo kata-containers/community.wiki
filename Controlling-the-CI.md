@@ -64,6 +64,7 @@ Current specific triggers are:
 | `/test-ch` | (re)-trigger Cloud Hypervisor job|
 | `/test-fc` | (re)-trigger Firecracker job|
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
+| `/(re)test-vfio` | (re)-trigger VFIO job |
 | `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
 | `/(re)test-power` | (re)-trigger POWER architecture jobs |
 | `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
