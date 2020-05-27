@@ -61,15 +61,22 @@ Current specific triggers are:
 | ------ | -------- |
 | `/AzurePipelines run` | (re)-trigger OBS CI ([packaging](https://github.com/kata-containers/packaging) repo only).<br/><br/>**Note:** Only works if you are a member of the `packaging` team *and* the phrase is the **only** text in the comment! |
 | `/(re)test-arm` | (re)-trigger ARM architecture jobs |
+| `/(re)test-centos` | (re)-trigger CentOS distro jobs |
 | `/test-ch` | (re)-trigger Cloud Hypervisor job|
-| `/test-fc` | (re)-trigger Firecracker job|
+| `/(re)test-debian` | (re)-trigger Debian distro jobs |
+| `/(re)test-fc` | (re)-trigger Firecracker job|
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
-| `/(re)test-vfio` | (re)-trigger VFIO job |
+| `/(re)test-fedora-vsocks` | (re)-trigger Fedora VSOCKS jobs |
+| `/(re)test-firecracker` | (re)-trigger Firecracker job|
 | `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
+| `/(re)test-opensuse` | (re)-trigger OpenSUSE distro jobs |
+| `/(re)test-podman` | (re)-trigger podman container manager jobs |
 | `/(re)test-power` | (re)-trigger POWER architecture jobs |
 | `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
+| `/(re)test-sles` | (re)-trigger SUSE SLES distro jobs |
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
+| `/(re)test-virtiofs` | (re)-trigger VIRTIOFS job |
 | `/zuul-recheck` | trigger Zuul Signed-off-by check |
 | `/test kata-deploy` | trigger a GitHub Action `kata-deploy` test |
 
