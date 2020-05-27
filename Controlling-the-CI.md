@@ -72,6 +72,7 @@ Current specific triggers are:
 | `/(re)test-opensuse` | (re)-trigger OpenSUSE distro jobs |
 | `/(re)test-podman` | (re)-trigger podman container manager jobs |
 | `/(re)test-power` | (re)-trigger POWER architecture jobs |
+| `/(re)test-rhel` | (re)-trigger RHEL distro jobs |
 | `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
 | `/(re)test-sles` | (re)-trigger SUSE SLES distro jobs |
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
