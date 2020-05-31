@@ -35,7 +35,7 @@ Feel free to update! :smile:
 | [markdryan][markdryan] | qemu, hypervisors | https://github.com/intel/govmm |
 | [mcastelino][mcastelino] | networking, storage | |
 | [mltullis][mltullis] | documentation | |
-| [nitkon][nitkon] | PPC64le | |
+| [bpradipt][bpradipt] | PPC64le | |
 | [Pennyzct][Pennyzct] | ARM64 | |
 | [rbradford][rbradford] | qemu, hypervisors | https://github.com/intel/govmm |
 | [sboeuf][sboeuf] | all, agent, CRIO | |
