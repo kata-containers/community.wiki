@@ -113,6 +113,7 @@ The table below lists users who are a good "point of contact" (first person to a
 [tuan-hoang1]: https://github.com/tuan-hoang1
 [WeiZhang555]: https://github.com/WeiZhang555
 [ydjainopensource]: https://github.com/ydjainopensource
+[bpradipt]: https://github.com/bpradipt
 
 # Resource owners
 
@@ -123,7 +124,7 @@ The table below lists users who are a good "point of contact" (first person to a
 | Jenkins Azure slaves | [chavafg] | [egernst]  | |
 | Zuul CI configuration | [grahamwhaley] [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | |
 | Packet.net metrics CI slaves | [grahamwhaley]  | | https://github.com/kata-containers/ci/issues/6 |
-| IBM Power8 CI slaves | [nitkon] | [grahamwhaley] | https://github.com/kata-containers/tests/issues/1043 |
+| IBM Power8 CI slaves | [bpradipt] | [grahamwhaley] | https://github.com/kata-containers/tests/issues/1043 |
 | ARM AArch64 CI slaves | [Pennyzct] | [ justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
 | IBM S390 CI slaves | [alicefr], [jschintag], [tuan-hoang1] | [chavafg] | **Add other IBM folks to the list **  https://github.com/kata-containers/kata-containers/issues/33 |
 | Github management | [kata-containers/architecture-committee] [chavafg] [grahamwhaley] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
