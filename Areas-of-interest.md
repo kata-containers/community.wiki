@@ -19,12 +19,12 @@ Feel free to update! :smile:
 |--|--|--|
 | [amshinde][amshinde] | networking, storage, agent | |
 | [bergwolf][bergwolf] | all, agent | |
+| [bpradipt][bpradipt] | PPC64le | |
 | [chavafg][chavafg] | tests, CI, K8s |
 | [devimc][devimc] | cpu, memory constraints, hotplug, storage | |
 | [egernst][egernst] | middleware integration / orchestration (K8s, etc) | |
-| [GabyCT][GabyCT] | tests, CI |
+| [GabyCT][GabyCT] | tests, CI, PnP ("Power and Performance"), metrics | |
 | [gnawux][gnawux] | all | |
-| [grahamwhaley][grahamwhaley] | PnP ("Power and Performance"), metrics, CI |
 | [intelkevinputnam][intelkevinputnam] | documentation | |
 | [jcvenegas][jcvenegas] | all, memory hotplug, kernel, containerd, guest os,packaging | |
 | [jodh-intel][jodh-intel] | all, logging, tracing, static analysis, process, documentation | |
@@ -52,10 +52,10 @@ The table below lists users who are a good "point of contact" (first person to a
 
 | Repo | Main points of contact | Notes |
 |-|-|-|
-| [ci] | [chavafg], [grahamwhaley] | |
-| [community] | [jodh-intel], [grahamwhaley], [annabellebertooch] | |
-| [documentation] | [jodh-intel], [egernst], [grahamwhaley] | |
-| [kata] | [jodh-intel], [grahamwhaley], [gnawux] | |
+| [ci] | [chavafg] | |
+| [community] | [jodh-intel], [annabellebertooch] | |
+| [documentation] | [jodh-intel], [egernst] | |
+| [kata] | [jodh-intel], [gnawux] | |
 | [kata-agent] | [bergwolf], [sboeuf], [jodh-intel], [amshinde] | |
 | [kata-ksm-throttler] | [jcvenegas], [sboeuf], [jodh-intel] | |
 | [kata-proxy] | [bergwolf], [sboeuf], [jodh-intel] | |
@@ -64,6 +64,34 @@ The table below lists users who are a good "point of contact" (first person to a
 | [osbuilder] | [bergwolf], [jcvenegas], [jodh-intel] | |
 | [tests] | [chavafg], [GabyCT], [devimc], [jodh-intel] | |
 | [packaging] | [jcvenegas], [devimc], [jodh-intel], [nitkon] | |
+
+# Resource owners
+
+| What | Primary Owner | Others | Notes |
+| ---- | ------------- | ------- | ------ |
+| [Jenkins Master](http://jenkins.katacontainers.io) | [chavafg] | [GabyCT] | VM hosted on Vexxhost |
+| Jenkins vexxhost slaves | [chavafg]  | [GabyCT] | |
+| Jenkins Azure slaves | [chavafg] | [egernst]  | |
+| Zuul CI configuration | [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | |
+| Packet.net metrics CI slaves | [GabyCT]  | | https://github.com/kata-containers/ci/issues/6 |
+| IBM Power8 CI slaves | [bpradipt] | [GabyCT] | https://github.com/kata-containers/tests/issues/1043 |
+| ARM AArch64 CI slaves | [Pennyzct] | [ justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
+| IBM S390 CI slaves | [alicefr], [jschintag], [tuan-hoang1] | [chavafg] | **Add other IBM folks to the list **  https://github.com/kata-containers/kata-containers/issues/33 |
+| Github management | [kata-containers/architecture-committee] [chavafg] [GabyCT] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
+| [Travis CI](https://travis-ci.org/kata-containers) | [jodh-intel] | | https://github.com/kata-containers/kata-containers/issues/22 |
+| [CodeCov](https://codecov.io/gh/kata-containers) | [jodh-intel] | | |
+| Zoom meetings | [ClaireMassey] | | |
+| Slack channels | [sameo] [ClaireMassey] | | |
+| freenode IRC channels | [jbryce] + [OpenDev IRC ops](https://git.openstack.org/cgit/openstack-infra/project-config/tree/accessbot/channels.yaml#n83) | | |
+| Etherpad docs | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) |  | |
+| [Website](https://katacontainers.io) | [ClaireMassey] | | |
+| [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] | | |
+| [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] | | |
+| [OBS](https://build.opensuse.org/project/show/home:katacontainers) | [marcov] | [jcvenegas] | http://download.opensuse.org/repositories/home:/katacontainers:/ |
+| github [katabot](https://github.com/katacontainersbot) | [chavafg] | [GabyCT]  | |
+| Kata docker hub | [egernst] | [mcastelino] [chavafg]  | https://hub.docker.com/u/katadocker |
+| Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] | | Run by Bitergia |
+| packagecloud | [jcvenegas] [marcov] | [ttx] | |
 
 [kata-agent]: https://github.com/kata-containers/agent
 [kata-ksm-throttler]: https://github.com/kata-containers/ksm-throttler
@@ -82,13 +110,13 @@ The table below lists users who are a good "point of contact" (first person to a
 [alicefr]: https://github.com/alicefr
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
+[bpradipt]: https://github.com/bpradipt
 [chavafg]: https://github.com/chavafg
 [devimc]: https://github.com/devimc
 [egernst]: https://github.com/egernst
 [GabyCT]: https://github.com/GabyCT
 [ClaireMassey]: https://github.com/ClaireMassey
 [gnawux]: https://github.com/gnawux
-[grahamwhaley]: https://github.com/grahamwhaley
 [intelkevinputnam]: https://github.com/intelkevinputnam
 [jbryce]: https://github.com/jbryce
 [jcvenegas]: https://github.com/jcvenegas
@@ -113,32 +141,3 @@ The table below lists users who are a good "point of contact" (first person to a
 [tuan-hoang1]: https://github.com/tuan-hoang1
 [WeiZhang555]: https://github.com/WeiZhang555
 [ydjainopensource]: https://github.com/ydjainopensource
-[bpradipt]: https://github.com/bpradipt
-
-# Resource owners
-
-| What | Primary Owner | Others | Notes |
-| ---- | ------------- | ------- | ------ |
-| [Jenkins Master](http://jenkins.katacontainers.io) | [chavafg] | [GabyCT] [grahamwhaley] | VM hosted on Vexxhost |
-| Jenkins vexxhost slaves | [chavafg]  | [GabyCT] | |
-| Jenkins Azure slaves | [chavafg] | [egernst]  | |
-| Zuul CI configuration | [grahamwhaley] [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | |
-| Packet.net metrics CI slaves | [grahamwhaley]  | | https://github.com/kata-containers/ci/issues/6 |
-| IBM Power8 CI slaves | [bpradipt] | [grahamwhaley] | https://github.com/kata-containers/tests/issues/1043 |
-| ARM AArch64 CI slaves | [Pennyzct] | [ justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
-| IBM S390 CI slaves | [alicefr], [jschintag], [tuan-hoang1] | [chavafg] | **Add other IBM folks to the list **  https://github.com/kata-containers/kata-containers/issues/33 |
-| Github management | [kata-containers/architecture-committee] [chavafg] [grahamwhaley] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
-| [Travis CI](https://travis-ci.org/kata-containers) | [jodh-intel] | | https://github.com/kata-containers/kata-containers/issues/22 |
-| [CodeCov](https://codecov.io/gh/kata-containers) | [jodh-intel] | | |
-| Zoom meetings | [ClaireMassey] | | |
-| Slack channels | [sameo] [ClaireMassey] | | |
-| freenode IRC channels | [jbryce] + [OpenDev IRC ops](https://git.openstack.org/cgit/openstack-infra/project-config/tree/accessbot/channels.yaml#n83) | | |
-| Etherpad docs | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) |  | |
-| [Website](https://katacontainers.io) | [ClaireMassey] | | |
-| [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] | | |
-| [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] | | |
-| [OBS](https://build.opensuse.org/project/show/home:katacontainers) | [marcov] | [jcvenegas] | http://download.opensuse.org/repositories/home:/katacontainers:/ |
-| github [katabot](https://github.com/katacontainersbot) | [chavafg] | [grahamwhaley]  | |
-| Kata docker hub | [egernst] | [mcastelino] [chavafg]  | https://hub.docker.com/u/katadocker |
-| Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] | | Run by Bitergia |
-| packagecloud | [jcvenegas] [marcov] | [ttx] | |
