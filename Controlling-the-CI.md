@@ -78,8 +78,8 @@ Current specific triggers are:
 | `/(re)test-sles` | (re)-trigger SUSE SLES distro jobs |
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
-| `/(re)test-virtiofs` | (re)-trigger VIRTIOFS job |
 | `/(re)test-vfio` | (re)-trigger VFIO job |
+| `/(re)test-virtiofs` | (re)-trigger VIRTIOFS job |
 | `/zuul-recheck` | trigger Zuul Signed-off-by check |
 | `/test kata-deploy` | trigger a GitHub Action `kata-deploy` test |
 
