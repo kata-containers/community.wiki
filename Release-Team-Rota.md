@@ -23,16 +23,20 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2020-03-16 | [bergwolf]  | stable release 1.10.2, 1.9.6;  pre-release 1.11-alpha1 |
 | 2020-04-14 | [fuentess]  | stable release 1.10.3, 1.9.7;  pre-release 1.11-rc0    |
 | 2020-05-05 | [jcvenegas] | release 1.11.0;  stable release 1.10.4                 |
-| 2020-06-01 | [amshinde]  | release 1.11.1;  stable release 1.10.5                                                    |
-| 2020-06-22 | [egernst]   | TBD                                                    |
-| TBD        | TBD         | TBD                                                    |
-| TBD        | TBD         | TBD                                                    |
+| 2020-06-10 | [amshinde]  | release 1.11.1;  stable release 1.10.5                 |
+| 2020-06-29 | [bergwolf]  | stable release 1.10.6, 1.11.2; pre-release 1.12-alpha0 |
+| 2020-07-20 | [egernst]   | stable release 1.10.7, 1.11.3; pre-release 1.12-alpha1 |
+| 2020-08-10 | [fuentess]  | stable release 1.10.8, 1.11.4; pre-release 1.12-rc0    |
+| 2020-08-31 | [jcvenegas] | release 1.12.0;  stable release 1.11.5                 |
+| 2020-09-21 | [amshinde]  | TBD                                                    |
+| 2020-10-12 | [egernst]   | TBD                                                    |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
 [caoruidong]: https://github.com/caoruidong
 [devimc]: https://github.com/devimc
 [egernst]: https://github.com/egernst
+[gabyct]: https://github.com/gabyct
 [grahamwhaley]: https://github.com/grahamwhaley
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
