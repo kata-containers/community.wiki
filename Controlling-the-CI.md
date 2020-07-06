@@ -69,6 +69,7 @@ Current specific triggers are:
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
 | `/(re)test-fedora-vsocks` | (re)-trigger Fedora VSOCKS jobs |
 | `/(re)test-firecracker` | (re)-trigger Firecracker job|
+| `/(re)test-qemu-metrics` | (re)-trigger QEMU metrics job |
 | `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
 | `/(re)test-opensuse` | (re)-trigger OpenSUSE distro jobs |
 | `/(re)test-podman` | (re)-trigger podman container manager jobs |
