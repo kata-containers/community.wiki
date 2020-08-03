@@ -1,10 +1,21 @@
 # Kata Review Team Rota page
 
+* [Kata Review Team Rota page](#kata-review-team-rota-page)
+    * [Pull Requests (PRs)](#pull-requests-prs)
+        * [Finding the open PRs](#finding-the-open-prs)
+    * [Issues](#issues)
+        * [Issue backlog](#issue-backlog)
+        * [Finding new issues](#finding-new-issues)
+    * [Check or add CI stability issues](#check-or-add-ci-stability-issues)
+    * [The Rota](#the-rota)
+
 This Kata Containers project runs a rolling rota of members and volunteers who donate some of their time to try and assess, review and generally push along and reduce any PR backlog across the repos.
 
 For full details of what this team does and who can join, see [the Kata Rota Process documentation](https://github.com/kata-containers/community/blob/master/Rota-Process.md).
 
-## Finding the open PRs
+## Pull Requests (PRs)
+
+### Finding the open PRs
 
 - [PRs that are ready for review](https://github.com/pulls?page=1&q=is%3Aopen+is%3Apr+org%3Akata-containers+-label%3Ado-not-merge+-label%3Awip&utf8=%E2%9C%93)
 
@@ -25,7 +36,13 @@ The view is sortable. Some useful sort orders are:
 
 It can also be a good idea to review any high priority PRs that may be open. You can find those by searching on the labels [P1](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen+label%3AP1) and [P2](https://github.com/search?q=org%3Akata-containers+is%3Apr+is%3Aopen+label%3AP2) for instance.
 
-## Finding new issues
+## Issues
+
+### Issue backlog
+
+- https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Akata-containers+
+
+### Finding new issues
 
 - [Issues that have not been reviewed](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+org%3Akata-containers+label%3Aneeds-review)
 
