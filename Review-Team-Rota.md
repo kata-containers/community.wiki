@@ -74,7 +74,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2020-07-20 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
 | 2020-07-27 | [pennyzct]          |                              | [GabyCT]                       | |
 | 2020-08-03 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-08-10 |                     | [fidencio]                   | [egernst] [chavafg]            | |
+| 2020-08-10 |                     | [fidencio][c3d]              | [egernst] [chavafg]            | |
 | 2020-08-17 |                     |                              | [jcvenegas] [tedyu]            | |
 | 2020-08-24 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
 | 2020-08-31 | [pennyzct]          |                              | [GabyCT]                       | |
@@ -84,6 +84,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [bergwolf]: https://github.com/bergwolf
 [caoruidong]: https://github.com/caoruidong
 [chavafg]: https://github.com/chavafg
+[c3d]: https://github.com/c3d
 [devimc]: https://github.com/devimc
 [egernst]: https://github.com/egernst
 [GabyCT]: https://github.com/GabyCT
