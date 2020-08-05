@@ -62,23 +62,18 @@ The Rota is divided into three main regions of the world, the aim being to try a
 -->
 | YYYY-MM-DD |      APAC           |              EMEA            |          AMER                  | Notes
 | ---------- | --------------------| ---------------------------- | ------------------------------ |--------
-| 2020-05-11 | [pennyzct]          | [grahamwhaley]               | [GabyCT]                       | |
-| 2020-05-18 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-05-25 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2020-06-01 |                     |                              | [jcvenegas] [tedyu]            | |
-| 2020-06-08 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
-| 2020-06-15 | [pennyzct]          |                              | [GabyCT]                       | |
-| 2020-06-22 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-06-29 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2020-07-13 |                     |                              | [jcvenegas] [tedyu]            | |
-| 2020-07-20 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
-| 2020-07-27 | [pennyzct]          |                              | [GabyCT]                       | |
 | 2020-08-03 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-08-10 |                     | [fidencio][c3d]              | [egernst] [chavafg]            | |
+| 2020-08-10 |                     | [fidencio] [c3d]             | [egernst] [chavafg]            | |
 | 2020-08-17 |                     |                              | [jcvenegas] [tedyu]            | |
 | 2020-08-24 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
-| 2020-08-31 | [pennyzct]          |                              | [GabyCT]                       | |
+| 2020-08-31 | [jongwu]            |                              | [GabyCT]                       | |
 | 2020-09-07 | [bergwolf]          |                              | [amshinde]                     | |
+| 2020-09-14 |                     | [fidencio] [c3d]             | [egernst] [chavafg]            | |
+| 2020-09-21 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2020-09-28 |                     | [jodh-intel]                 | [raravena80] [devimc] [cmaf]   | |
+| 2020-10-05 |                     |                              | [GabyCT]                       | |
+| 2020-10-12 | [bergwolf]          |                              | [amshinde]                     | |
+| 2020-10-19 | [jongwu]            | [fidencio] [c3d]             | [egernst] [chavafg]            | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
@@ -91,6 +86,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [ganeshmaharaj]: https://github.com/ganeshmaharaj
 [grahamwhaley]: https://github.com/grahamwhaley
 [jcvenegas]: https://github.com/jcvenegas
+[jongwu]: https://github.com/jongwu
 [jodh-intel]: https://github.com/jodh-intel
 [marcov]: https://github.com/marcov
 [pennyzct]: https://github.com/Pennyzct
