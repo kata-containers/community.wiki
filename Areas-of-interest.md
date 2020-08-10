@@ -32,12 +32,13 @@ Feel free to update! :smile:
 | networking | [amshinde] [jon] [mcastelino] [WeiZhang555] | | 
 | storage | [amshinde] [devimc] [WeiZhang555] | |
 | tracing | [jodh-intel] | |
+| VFIO | [devimc] | |
 
 ## Hypervisors 
 
 | Area | Users | Notes |
 |--|--|--|
-| [ACRN] | [devimc] [jcvenegas] | |
+| [ACRN] | [vijaydhanraj] [devimc] [jcvenegas] | |
 | [CLH] (Cloud Hypervisor) | [sboeuf] | |
 | [FC] (Firecracker) | [lifupan] [mcastelino] | |
 | [QEMU] | [devimc] [jcvenegas] | |
