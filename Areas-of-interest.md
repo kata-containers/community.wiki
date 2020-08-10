@@ -33,6 +33,7 @@ Feel free to update! :smile:
 | storage | [amshinde] [devimc] [WeiZhang555] | |
 | tracing | [jodh-intel] | |
 | VFIO | [devimc] | |
+| Cgroups | [devimc] | |
 
 ## Hypervisors 
 
@@ -80,7 +81,7 @@ Middleware, integration, orchestration, *etc*.
 | [bergwolf][bergwolf] | all, agent | |
 | [bpradipt][bpradipt] | PPC64le | |
 | [chavafg][chavafg] | tests, CI, K8s |
-| [devimc][devimc] | cpu, memory constraints, hotplug, storage | |
+| [devimc][devimc] | cpu, memory constraints, hotplug, storage, VFIO, Cgroups, namespaces, SGX, PMEM, QEMU | |
 | [egernst][egernst] | middleware integration / orchestration (K8s, etc) | |
 | [GabyCT][GabyCT] | tests, CI, PnP ("Power and Performance"), metrics | |
 | [gnawux][gnawux] | all | |
