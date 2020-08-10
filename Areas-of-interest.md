@@ -207,5 +207,6 @@ repositories in question.
 [sboeuf]: https://github.com/sboeuf
 [ttx]: https://github.com/ttx
 [tuan-hoang1]: https://github.com/tuan-hoang1
+[vijaydhanraj]: https://github.com/vijaydhanraj
 [WeiZhang555]: https://github.com/WeiZhang555
 [ydjainopensource]: https://github.com/ydjainopensource
