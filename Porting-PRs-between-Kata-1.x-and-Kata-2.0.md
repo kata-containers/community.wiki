@@ -1,5 +1,3 @@
-# Porting PRs between Kata 1.x and Kata 2.0
-
 ___
 * [Background](#background)
 * [Components in multiple repositories](#components-in-multiple-repositories)
