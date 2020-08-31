@@ -84,17 +84,22 @@ $ git push
 
 ### Create the 2.0 PR
 
+First, fork https://github.com/kata-containers/kata-containers to create your own clone.  Then:
+
 ```bash
-$ git clone https://github.com/kata-containers/kata-containers
+$ git clone <your_fork_URL> # e.g. https://github.com/<your_github_account_name>/kata-containers
 $ cd kata-containers
 $ repo="runtime"
 $ branch="my-awesome-fix"
-$ git co -b "$branch"
-$ (cd $GOPATH/src/github.com/kata-containers/$repo && git co "$branch" && git format-patch --stdout master..) | git am --patch-format=stgit --directory=src/$repo
+$ git checkout -b "$branch"
+# some ${repo}s are in tools/, not src/, in which case you'll need --directory=tools/$repo in the following command line
+$ (cd $GOPATH/src/github.com/kata-containers/$repo && git checkout "$branch" && git format-patch --stdout master..) | git am --patch-format=stgit --directory=src/$repo
 $ git rebase -i 2.0-dev
 << Rework the commit message(s) to reference the 2.0 issue number in the "Fixes:" comment, etc >>
 $ git push
 ```
+
+Then create a pull request using the URL indicated by git push output.
 
 > **Notes:**
 >
