@@ -87,7 +87,7 @@ $ git push
 First, fork https://github.com/kata-containers/kata-containers to create your own clone.  Then:
 
 ```bash
-$ git clone <your_fork_URL> # e.g. https://github.com/<your_github_account_name>/kata-containers
+$ git clone <your_fork_URL> # e.g. https://github.com/<your_github_account_name>/kata-containers/kata-containers
 $ cd kata-containers
 $ repo="runtime"
 $ branch="my-awesome-fix"
