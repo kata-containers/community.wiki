@@ -106,6 +106,7 @@ Then create a pull request using the URL indicated by git push output.
 > - The 1.x runtime code is stored at the top-level of the `runtime` repository in the `master` branch.
 > - The 2.0 runtime code is stored in the `src/runtime/` sub-directory of the `kata-containers` repository in the `2.0-dev` branch.
 > - The `--directory=` option to `git am` ensures the patch applies to the correct sub-directory of the 2.0 repo.
+> - This example assumes the code will actually apply. If it doesn't `git checkout -f` in the destination branch / repository to reset it to a pristine state. Then you could use `git format-patch` to export the PR patch set from the source branch / repository and then apply each patch in sequence to the destination repository, fixing up problems as you go, and finally creating a PR from the new patch set in the destination branch / repository. Please always ensure you reference the source issue number and ideally also the source PR URL in your new PR in the destination branch / repository. If the new PR is in a different repository, you will need a new issue for the `Fixes: ###` comment, and in that scenario reference the source issue **URL** in one of your commits.
 
 ## See also
 
