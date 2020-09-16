@@ -42,6 +42,8 @@ It can also be a good idea to review any high priority PRs that may be open. You
 
 - https://github.com/issues?q=is%3Aissue+is%3Aopen+org%3Akata-containers+
 
+- [Issue backlog for whole project](https://github.com/orgs/kata-containers/projects/23)
+
 ### Finding new issues
 
 - [Issues that have not been reviewed](https://github.com/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+org%3Akata-containers+label%3Aneeds-review)
