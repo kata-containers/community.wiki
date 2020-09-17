@@ -37,7 +37,7 @@ The Jenkins configuration and most documentation is kept in the [CI repository](
 
 ### Triggering Jenkins
 
-Jenkins is setup to trigger a CI run on all the slaves/nodes when a "magic comment" is added to a PR.
+Jenkins is setup to trigger a CI run on all the slaves/nodes when a "magic comment" is added to a PR. These magic comments are defined in the Jenkins `config.xml` files in the `<triggerPhrase>` XML element in the [CI repo](https://github.com/kata-containers/ci/tree/master/jenkins/jobs).
 
 To trigger an initial CI run, add the text below as a comment:
 
