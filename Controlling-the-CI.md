@@ -39,6 +39,18 @@ The Jenkins configuration and most documentation is kept in the [CI repository](
 
 Jenkins is setup to trigger a CI run on all the slaves/nodes when a "magic comment" is added to a PR. These magic comments are defined in the Jenkins `config.xml` files in the `<triggerPhrase>` XML element in the [CI repo](https://github.com/kata-containers/ci/tree/master/jenkins/jobs).
 
+> **Note:**
+>
+> The names of individual Jenkins GitHub checks (shown at the end of a PR) are specified *inside* one of the various `config.xml` files in the `<commitStatusContext>` XML element. For example:
+>
+> ```sh
+> $ grep commitStatusContext kata-containers-2.0-tests-ubuntu-PR-clh-containerd-k8s-minimal/config.xml
+>          <commitStatusContext>jenkins-ci-ubuntu-1804-clh-containerd-k8s-e2e-minimal</commitStatusContext>
+> ```
+>
+> This shows that although the directory for this job is called `kata-containers-2.0-tests-ubuntu-PR-clh-containerd-k8s-minimal`, the GitHub check is called `jenkins-ci-ubuntu-1804-clh-containerd-k8s-e2e-minimal`.
+
+
 To trigger an initial CI run, add the text below as a comment:
 
 ```
