@@ -71,7 +71,7 @@ Current specific triggers are:
 
 | Phrase | Triggers |
 | ------ | -------- |
-| `/AzurePipelines run` | (re)-trigger OBS CI ([packaging](https://github.com/kata-containers/packaging) repo only).<br/><br/>**Note:** Only works if you are a member of the `packaging` team *and* the phrase is the **only** text in the comment! |
+| `/AzurePipelines run` | (re)-trigger OBS CI called `obs-packaging-ci` ([packaging](https://github.com/kata-containers/packaging) repo only).<br/><br/>**Note:** Only works if you are a member of the `packaging` team *and* the phrase is the **only** text in the comment! |
 | `/(re)test-arm` | (re)-trigger ARM architecture jobs |
 | `/(re)test-centos` | (re)-trigger CentOS distro jobs |
 | `/(re)test-clh` | (re)-trigger Cloud Hypervisor and Podman Cloud Hypervisor jobs|
