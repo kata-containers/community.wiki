@@ -83,7 +83,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2020-11-23 |                     |                              | [egernst] [chavafg]            | |
 | 2020-11-30 |                     | [fidencio]                   | [jcvenegas] [tedyu]            | |
 | 2020-12-07 |                     | [jodh-intel] [c3d]           | [raravena80] [devimc] [cmaf]   | |
-| 2020-12-14 | [jongwu]            |                              | [GabyCT]                       | |
+| 2020-12-14 | [jongwu]            | [c3d]                        | [GabyCT]                       | |
 | 2020-12-21 | [bergwolf]          |                              | [amshinde]                     | |
 | 2020-12-28 | ?                   | ?                            | ?                              | |
 
