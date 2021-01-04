@@ -62,30 +62,29 @@ The Rota is divided into three main regions of the world, the aim being to try a
 <!--
  TIP: a single [username] is enough!
 -->
+
 | YYYY-MM-DD |      APAC           |              EMEA            |          AMER                  | Notes
 | ---------- | --------------------| ---------------------------- | ------------------------------ |--------
-| 2020-08-03 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-08-10 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2020-08-17 |                     |                              | [jcvenegas] [tedyu]            | |
-| 2020-08-24 |                     | [jodh-intel] [c3d]           | [raravena80] [devimc] [cmaf]   | |
-| 2020-08-31 | [jongwu]            |                              | [GabyCT]                       | |
-| 2020-09-07 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-09-14 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2020-09-21 |                     |                              | [jcvenegas] [tedyu]            | |
-| 2020-09-28 |                     | [jodh-intel] [c3d]           | [raravena80] [devimc] [cmaf]   | |
-| 2020-10-05 | [jongwu]            |                              | [GabyCT]                       | |
-| 2020-10-12 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-10-19 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2020-10-26 |                     |                              | [jcvenegas] [tedyu]            | |
-| 2020-11-02 |                     | [jodh-intel] [c3d]           | [raravena80] [devimc] [cmaf]   | |
-| 2020-11-09 | [jongwu]            |                              | [GabyCT]                       | |
-| 2020-11-16 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-11-23 |                     |                              | [egernst] [chavafg]            | |
-| 2020-11-30 |                     | [fidencio]                   | [jcvenegas] [tedyu]            | |
-| 2020-12-07 |                     | [jodh-intel] [c3d]           | [raravena80] [devimc] [cmaf]   | |
-| 2020-12-14 | [jongwu]            | [c3d]                        | [GabyCT]                       | |
-| 2020-12-21 | [bergwolf]          |                              | [amshinde]                     | |
-| 2020-12-28 | ?                   | ?                            | ?                              | |
+| 2021-01-04 |                     | [fidencio]                   | [egernst] [chavafg]            | |
+| 2021-01-11 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-01-18 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
+| 2021-01-25 | [jongwu]            | [c3d]                        | [GabyCT]                       | |
+| 2021-02-01 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
+| 2021-02-08 |                     | [fidencio]                   | [egernst] [chavafg]            | |
+| 2021-02-15 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-02-22 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
+| 2021-03-01 | [jongwu]            | [c3d]                        | [GabyCT]                       | |
+| 2021-03-08 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
+| 2021-03-15 |                     | [fidencio]                   | [egernst] [chavafg]            | |
+| 2021-03-22 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-03-29 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
+| 2021-04-05 | [jongwu]            | [c3d]                        | [GabyCT]                       | |
+| 2021-04-12 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
+| 2021-04-19 |                     | [fidencio]                   | [egernst] [chavafg]            | |
+| 2021-04-26 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-05-03 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
+
+
 
 
 [amshinde]: https://github.com/amshinde
