@@ -28,8 +28,8 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2020-07-20 | [egernst]   | stable release 1.10.7, 1.11.3; pre-release 1.12-alpha1 |
 | 2020-10-26 | [jcvenegas] | stable release 1.10.8, 1.11.4; pre-release 1.12-rc0    |
 | 2020-11-02 | [amshinde]  | release 1.12.0;  stable release 1.11.5                 |
-| 2020-09-21 | [egernst]   | TBD                                                    |
-| 2020-10-12 | [fuentess]  | TBD                                                    |
+| 2021-01-12 | [egernst]   | release 1.12.1; release 2.0.1, pre-release 1.13-alpha0 |
+
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
