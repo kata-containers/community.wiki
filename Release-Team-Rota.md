@@ -29,7 +29,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2020-10-26 | [jcvenegas] | stable release [1.10.8](https://github.com/kata-containers/runtime/releases/tag/1.10.8), [1.11.4](https://github.com/kata-containers/runtime/releases/tag/1.11.4); pre-release [1.12.0-rc0](https://github.com/kata-containers/runtime/releases/tag/1.12.0-rc0)    |
 | 2020-11-02 | [amshinde]  | release [1.12.0](https://github.com/kata-containers/runtime/releases/tag/1.12.0);  stable release [1.11.5](https://github.com/kata-containers/runtime/releases/tag/1.11.5)                 |
 | 2021-01-12 | [egernst]   | release [1.12.1](https://github.com/kata-containers/runtime/releases/tag/1.12.1); release [2.0.1](https://github.com/kata-containers/kata-containers/releases/tag/2.0.1), pre-release [1.13.0-alpha0](https://github.com/kata-containers/runtime/releases/tag/1.13.0-alpha0) |
-| 2021-01-12 | [bergwolf]   | release [1.12.2](https://github.com/kata-containers/runtime/releases/tag/1.12.2); release [2.0.2](https://github.com/kata-containers/kata-containers/releases/tag/2.0.2), pre-release [1.13.0-alpha1](https://github.com/kata-containers/runtime/releases/tag/1.13.0-alpha1) |
+| 2021-02-19 | [bergwolf]   | release [1.12.2](https://github.com/kata-containers/runtime/releases/tag/1.12.2); release [2.0.2](https://github.com/kata-containers/kata-containers/releases/tag/2.0.2), pre-release [1.13.0-alpha1](https://github.com/kata-containers/runtime/releases/tag/1.13.0-alpha1) |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
