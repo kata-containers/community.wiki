@@ -67,22 +67,22 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | ---------- | --------------------| ---------------------------- | ------------------------------ |--------
 | 2021-01-04 |                     | [fidencio]                   | [egernst] [chavafg]            | |
 | 2021-01-11 |                     |                              | [jcvenegas] [tedyu]            | |
-| 2021-01-18 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
+| 2021-01-18 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2021-01-25 | [jongwu]            | [c3d]                        | [GabyCT]                       | |
 | 2021-02-01 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 | 2021-02-08 |                     | [fidencio]                   | [egernst] [chavafg]            | |
 | 2021-02-15 |                     |                              | [jcvenegas] [tedyu]            | |
-| 2021-02-22 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
+| 2021-02-22 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2021-03-01 | [jongwu]            | [c3d]                        | [GabyCT]                       | |
 | 2021-03-08 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 | 2021-03-15 |                     | [fidencio]                   | [egernst] [chavafg]            | |
 | 2021-03-22 |                     |                              | [jcvenegas] [tedyu]            | |
-| 2021-03-29 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
+| 2021-03-29 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2021-04-05 | [jongwu]            | [c3d]                        | [GabyCT]                       | |
 | 2021-04-12 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 | 2021-04-19 |                     | [fidencio]                   | [egernst] [chavafg]            | |
 | 2021-04-26 |                     |                              | [jcvenegas] [tedyu]            | |
-| 2021-05-03 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
+| 2021-05-03 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
@@ -100,6 +100,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [jodh-intel]: https://github.com/jodh-intel
 [jongwu]: https://github.com/jongwu
 [marcov]: https://github.com/marcov
+[pmores]: https://github.com/pmores
 [pennyzct]: https://github.com/Pennyzct
 [raravena80]: https://github.com/raravena80
 [sboeuf]: https://github.com/sboeuf
