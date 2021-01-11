@@ -84,26 +84,23 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-04-26 |                     |                              | [jcvenegas] [tedyu]            | |
 | 2021-05-03 |                     | [jodh-intel]                 | [raravena80] [devimc]          | |
 
-
-
-
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
+[c3d]: https://github.com/c3d
 [caoruidong]: https://github.com/caoruidong
 [chavafg]: https://github.com/chavafg
-[c3d]: https://github.com/c3d
+[cmaf]: https://github.com/cmaf
 [devimc]: https://github.com/devimc
 [egernst]: https://github.com/egernst
+[fidencio]: https://github.com/fidencio
 [GabyCT]: https://github.com/GabyCT
 [ganeshmaharaj]: https://github.com/ganeshmaharaj
 [grahamwhaley]: https://github.com/grahamwhaley
 [jcvenegas]: https://github.com/jcvenegas
-[jongwu]: https://github.com/jongwu
 [jodh-intel]: https://github.com/jodh-intel
+[jongwu]: https://github.com/jongwu
 [marcov]: https://github.com/marcov
 [pennyzct]: https://github.com/Pennyzct
 [raravena80]: https://github.com/raravena80
 [sboeuf]: https://github.com/sboeuf
 [tedyu]: https://github.com/tedyu
-[cmaf]: https://github.com/cmaf
-[fidencio]: https://github.com/fidencio
