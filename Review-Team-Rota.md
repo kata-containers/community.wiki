@@ -83,6 +83,18 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-04-19 |                     | [fidencio]                   | [egernst] [chavafg]            | |
 | 2021-04-26 |                     |                              | [jcvenegas] [tedyu]            | |
 | 2021-05-03 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
+| 2021-05-10 | [jongwu]            | [c3d] [snir911]              | [GabyCT]                       | |
+| 2021-05-17 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
+| 2021-05-24 |                     | [fidencio]                   | [egernst] [chavafg]            | |
+| 2021-05-31 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-06-07 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
+| 2021-06-14 | [jongwu]            | [c3d] [snir911]              | [GabyCT]                       | |
+| 2021-06-21 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
+| 2021-06-28 |                     | [fidencio]                   | [egernst] [chavafg]            | |
+| 2021-07-05 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-07-12 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
+| 2021-07-19 | [jongwu]            | [c3d] [snir911]              | [GabyCT]                       | |
+| 2021-07-26 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
