@@ -30,12 +30,20 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2020-11-02 | [amshinde]  | release [1.12.0](https://github.com/kata-containers/runtime/releases/tag/1.12.0);  stable release [1.11.5](https://github.com/kata-containers/runtime/releases/tag/1.11.5)                 |
 | 2021-01-12 | [egernst]   | release [1.12.1](https://github.com/kata-containers/runtime/releases/tag/1.12.1); release [2.0.1](https://github.com/kata-containers/kata-containers/releases/tag/2.0.1), pre-release [1.13.0-alpha0](https://github.com/kata-containers/runtime/releases/tag/1.13.0-alpha0) |
 | 2021-02-19 | [bergwolf]   | release [1.12.2](https://github.com/kata-containers/runtime/releases/tag/1.12.2); release [2.0.2](https://github.com/kata-containers/kata-containers/releases/tag/2.0.2), pre-release [1.13.0-alpha1](https://github.com/kata-containers/runtime/releases/tag/1.13.0-alpha1) |
+| 2021-04-09 | [fidencio] | release [2.0.3](https://github.com/kata-containers/kata-containers/releases/tag/2.0.3); pre-release [2.1.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0-alpha2) |
+| 2021-04-30 | [fidencio] | pre-release [2.1.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0-rc0) |
+| 2021-05-14 | [fidencio] | release [2.1.0](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0); release [2.0.4](https://github.com/kata-containers/kata-containers/releases/tag/2.0.4) |
+| 2021-06-11 | VOLUNTEER NEEDED | release [2.1.1](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0); pre-release [2.2.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-alpha0) | 
+| 2021-07-09 | VOLUNTEER NEEDED | release [2.1.2](https://github.com/kata-containers/kata-containers/releases/tag/2.1.2); pre-release [2.2.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-alpha1) |
+| 2021-07-23 | VOLUNTEER NEEDED | pre-release [2.2.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-rc0) |
+| 2021-08-06 | VOLUNTEER NEEDED | release [2.2.0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0); release [2.1.3](https://github.com/kata-containers/kata-containers/releases/tag/2.1.3)
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
 [caoruidong]: https://github.com/caoruidong
 [devimc]: https://github.com/devimc
 [egernst]: https://github.com/egernst
+[fidencio]: https://github.com/fidencio
 [gabyct]: https://github.com/gabyct
 [grahamwhaley]: https://github.com/grahamwhaley
 [jcvenegas]: https://github.com/jcvenegas
