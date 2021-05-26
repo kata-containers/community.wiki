@@ -53,7 +53,6 @@ Current specific triggers are:
 | `/(re)test-fc` | (re)-trigger Firecracker jobs |
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
 | `/(re)test-ubuntu-metrics` | (re)-trigger metrics jobs |
-| `/(re)test-snap` | (re)-trigger snap job |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/(re)test-vfio` | (re)-trigger VFIO job |
 | `/(re)test-clh-k8s-containerd` | (re)-trigger clh VIRTIOFS job |
