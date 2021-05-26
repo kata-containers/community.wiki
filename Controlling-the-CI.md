@@ -1,35 +1,11 @@
 Kata currently uses a number of Continuous Integration (CI) systems:
 
-- [TravisCI](https://travis-ci.org/kata-containers)
-
-- Azure
-
 - [Jenkins](http://jenkins.katacontainers.io)
-
-- [Zuul](https://zuul.opendev.org/t/kata-containers/builds)
 
 - [GitHub Actions](https://github.com/kata-containers/packaging/actions)
 
-- [CodeCov](https://codecov.io/gh/kata-containers)
 
 # Operation
-
-## Travis 
-
-Travis is triggered automatically when a user raises a PR. The behaviour is controlled by a `.travis.yml` file in the top-level directory of every repository (for example the runtime's is [here](https://github.com/kata-containers/runtime/blob/master/.travis.yml)).
-
-## Azure
-
-The Azure CI/CD is only used for the [packaging repo](https://github.com/kata-containers/packaging), and is used to test that packaging builds work (OBS builds).
-
-Azure CI results can be seen in the github 'Checks' tabs on the associated PR.
-
-### Triggering Azure
-
-Azure CI/CD triggers when a "magic comment" is added to a PR, as defined in
-[the Azure Pipeline documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/repos/github?view=azure-devops&tabs=yaml#comment-triggers). Sadly it appears they keywords cannot be changed or over-ridden.
-
-See the [specific job triggers section](#specific-job-triggers) for more details.
 
 ## Jenkins
 
@@ -74,44 +50,16 @@ Current specific triggers are:
 | `/AzurePipelines run` | (re)-trigger OBS CI called `obs-packaging-ci` ([packaging](https://github.com/kata-containers/packaging) repo only).<br/><br/>**Note:** Only works if you are a member of the `packaging` team *and* the phrase is the **only** text in the comment! |
 | `/(re)test-arm` | (re)-trigger ARM architecture jobs |
 | `/(re)test-centos` | (re)-trigger CentOS distro jobs |
-| `/(re)test-clh` | (re)-trigger Cloud Hypervisor and Podman Cloud Hypervisor jobs|
-| `/(re)test-clh-podman` | (re)-trigger Podman Cloud Hypervisor job|
 | `/(re)test-debian` | (re)-trigger Debian distro jobs |
 | `/(re)test-fc` | (re)-trigger Firecracker job|
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
-| `/(re)test-fedora-vsocks` | (re)-trigger Fedora VSOCKS jobs |
-| `/(re)test-firecracker` | (re)-trigger Firecracker job|
-| `/(re)test-ubuntu-qemu-metrics` | (re)-trigger QEMU metrics job in Kata 1.x repos |
 | `/(re)test-ubuntu-metrics` | (re)-trigger metrics job in Kata 2.x repos |
-| `/(re)test-nemu` | (re)-trigger NEMU hypervisor jobs |
-| `/(re)test-opensuse` | (re)-trigger OpenSUSE distro jobs |
-| `/(re)test-podman` | (re)-trigger podman container manager jobs |
-| `/(re)test-power` | (re)-trigger POWER architecture jobs |
-| `/(re)test-rhel` | (re)-trigger RHEL distro jobs |
 | `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
-| `/(re)test-sles` | (re)-trigger SUSE SLES distro jobs |
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/(re)test-vfio` | (re)-trigger VFIO job |
-| `/(re)test-virtiofs` | (re)-trigger VIRTIOFS job |
-| `/zuul-recheck` | trigger Zuul Signed-off-by check |
+| `/(re)test-clh-k8s-containerd` | (re)-trigger clh VIRTIOFS job |
 | `/test kata-deploy` | trigger a GitHub Action `kata-deploy` test |
-
-## Zuul
-
-The Zuul CI is used to
-[check for 'Signed-off-by' lines](https://github.com/kata-containers/community/wiki/The-SoB-check)
-in PR commits, and to
-[check for WIP and DNM keywords and labels](https://github.com/kata-containers/community/wiki/The-WIP-check).
-
-Trigger phrases are detailed on the above referenced pages, and also in the
-[specific job triggers section](#specific-job-triggers) above. Note, the WIP check cannot be (re)triggered
-by a key phrase - it is triggered by PR edits or PR label changes.
-
-For reference, the Kata Zuul instance configuration files can be found in
-the [opendev.org repos](https://opendev.org/kata-containers/zuul-config)
-
-For more information on how to make changes to the Kata Zuul setup, see the [[HowToChangeZuul|HowToChangeZuul]] page.
 
 ## GitHub Actions
 
@@ -138,13 +86,6 @@ The packaging repo uses the actions defined in
 to build and upload the release artifacts (that is, to 'make a release' onto the GitHub runtime repo Releases tab).
 
 This action is triggered by the pushing of a new tag to the repo. There are no trigger phrases to invoke this action.
-
-## CodeCov
-
-Kata Containers runs [CodeCov](https://codecov.io/gh/kata-containers) on PRs across a number of the repos.
-CodeCov is run as one of the final actions of the [Jenkins CI runs](https://github.com/kata-containers/tests/blob/master/.ci/jenkins_job_build.sh).
-
-There is no separate trigger phrase to invoke CodeCov on PRs for Kata.
 
 ## Known CI issues
 
