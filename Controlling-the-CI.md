@@ -54,7 +54,6 @@ Current specific triggers are:
 | `/(re)test-fc` | (re)-trigger Firecracker job|
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
 | `/(re)test-ubuntu-metrics` | (re)-trigger metrics job in Kata 2.x repos |
-| `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
 | `/(re)test-snap` | (re)-trigger snap job (packaging repo only) |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/(re)test-vfio` | (re)-trigger VFIO job |
