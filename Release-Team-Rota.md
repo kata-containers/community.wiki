@@ -33,18 +33,22 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-04-09 | [fidencio] | release [2.0.3](https://github.com/kata-containers/kata-containers/releases/tag/2.0.3); pre-release [2.1.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0-alpha2) |
 | 2021-04-30 | [fidencio] | pre-release [2.1.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0-rc0) |
 | 2021-05-14 | [fidencio] | release [2.1.0](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0); release [2.0.4](https://github.com/kata-containers/kata-containers/releases/tag/2.0.4) |
-| 2021-06-11 | VOLUNTEER NEEDED | release [2.1.1](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0); pre-release [2.2.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-alpha0) | 
+| 2021-06-11 | [bpradipt] | release [2.1.1](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0); pre-release [2.2.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-alpha0) | 
 | 2021-07-09 | VOLUNTEER NEEDED | release [2.1.2](https://github.com/kata-containers/kata-containers/releases/tag/2.1.2); pre-release [2.2.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-alpha1) |
 | 2021-07-23 | VOLUNTEER NEEDED | pre-release [2.2.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-rc0) |
 | 2021-08-06 | VOLUNTEER NEEDED | release [2.2.0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0); release [2.1.3](https://github.com/kata-containers/kata-containers/releases/tag/2.1.3)
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
+[bpradipt]: https://github.com/bpradipt
+[c3d]: https://github.com/c3d
 [caoruidong]: https://github.com/caoruidong
 [devimc]: https://github.com/devimc
 [egernst]: https://github.com/egernst
 [fidencio]: https://github.com/fidencio
+[fuentess]: https://github.com/chavafg
 [gabyct]: https://github.com/gabyct
+[gmmaha]: https://github.com/ganeshmaharaj
 [grahamwhaley]: https://github.com/grahamwhaley
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
@@ -52,6 +56,3 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [raravena80]: https://github.com/raravena80
 [sboeuf]: https://github.com/sboeuf
 [ydjainopensource]: https://github.com/ydjainopensource
-[gmmaha]: https://github.com/ganeshmaharaj
-[fuentess]: https://github.com/chavafg
-[c3d]: https://github.com/c3d
