@@ -33,8 +33,8 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-04-09 | [fidencio] | release [2.0.3](https://github.com/kata-containers/kata-containers/releases/tag/2.0.3); pre-release [2.1.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0-alpha2) |
 | 2021-04-30 | [fidencio] | pre-release [2.1.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0-rc0) |
 | 2021-05-14 | [fidencio] | release [2.1.0](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0); release [2.0.4](https://github.com/kata-containers/kata-containers/releases/tag/2.0.4) |
-| 2021-06-11 | [bpradipt] | release [2.1.1](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0); pre-release [2.2.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-alpha0) | 
-| 2021-07-09 | VOLUNTEER NEEDED | release [2.1.2](https://github.com/kata-containers/kata-containers/releases/tag/2.1.2); pre-release [2.2.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-alpha1) |
+| 2021-06-11 | [bpradipt],[fidencio] | release [2.1.1](https://github.com/kata-containers/kata-containers/releases/tag/2.1.0); pre-release [2.2.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-alpha0) | 
+| 2021-07-09 | [bpradipt] | release [2.1.2](https://github.com/kata-containers/kata-containers/releases/tag/2.1.2); pre-release [2.2.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-alpha1) |
 | 2021-07-23 | VOLUNTEER NEEDED | pre-release [2.2.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-rc0) |
 | 2021-08-06 | VOLUNTEER NEEDED | release [2.2.0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0); release [2.1.3](https://github.com/kata-containers/kata-containers/releases/tag/2.1.3)
 
