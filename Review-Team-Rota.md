@@ -102,6 +102,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [caoruidong]: https://github.com/caoruidong
 [chavafg]: https://github.com/chavafg
 [cmaf]: https://github.com/cmaf
+[dborquez]: https://github.com/dborquez
 [devimc]: https://github.com/devimc
 [egernst]: https://github.com/egernst
 [fidencio]: https://github.com/fidencio
