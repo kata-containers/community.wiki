@@ -69,32 +69,32 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-07-19 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
 | 2021-07-26 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 | 2021-08-02 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2021-08-09 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-08-09 |                     | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 | 2021-08-16 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2021-08-23 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
 | 2021-08-30 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 | 2021-09-06 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2021-09-13 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-09-13 |                     | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 | 2021-09-20 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2021-09-27 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
 | 2021-10-04 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 | 2021-10-11 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2021-10-18 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-10-18 |                     | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 | 2021-10-25 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2021-11-01 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
 | 2021-11-08 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 | 2021-11-15 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2021-11-22 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-11-22 |                     | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 | 2021-11-29 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2021-12-06 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
 | 2021-12-13 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 | 2021-12-20 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2021-12-27 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2021-12-27 |                     | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 | 2022-01-03 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2022-01-10 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
 | 2022-01-17 | [bergwolf]          |                              | [amshinde] [cmaf]              | |
 | 2022-01-24 |                     | [fidencio]                   | [egernst] [chavafg]            | |
-| 2022-01-31 |                     |                              | [jcvenegas] [tedyu]            | |
+| 2022-01-31 |                     | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
@@ -112,6 +112,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
 [jongwu]: https://github.com/jongwu
+[marcel-apf]: https://github.com/marcel-apf
 [marcov]: https://github.com/marcov
 [pmores]: https://github.com/pmores
 [pennyzct]: https://github.com/Pennyzct
