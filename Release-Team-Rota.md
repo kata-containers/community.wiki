@@ -43,6 +43,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-10-01 | VOLUNTEER NEEDED | pre-release [2.3.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0-alpha1) |
 | 2021-10-15 | VOLUNTEER NEEDED | pre-release [2.3.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0-rc0) |
 | 2021-10-29 | VOLUNTEER NEEDED | release [2.3.0](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0) |
+
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
 [bpradipt]: https://github.com/bpradipt
