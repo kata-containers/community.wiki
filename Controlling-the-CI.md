@@ -52,6 +52,7 @@ Current specific triggers are:
 | `/(re)test-debian` | (re)-trigger Debian distro jobs |
 | `/(re)test-fc` | (re)-trigger Firecracker jobs |
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
+| `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
 | `/(re)test-ubuntu-metrics` | (re)-trigger metrics jobs |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/(re)test-vfio` | (re)-trigger VFIO job |
