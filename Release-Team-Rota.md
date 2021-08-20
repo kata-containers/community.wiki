@@ -38,7 +38,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-08-21 | [fidencio] | pre-release [2.2.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0-rc0) |
 | 2021-08-31 | [fidencio] | release [2.2.0](https://github.com/kata-containers/kata-containers/releases/tag/2.2.0) |
 | 2021-08-?? | VOLUNTEER NEEDED | release [2.1.2](https://github.com/kata-containers/kata-containers/releases/tag/2.1.2) |
-| 2021-08-31 | VOLUNTEER NEEDED | pre-release [2.3.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0-alpha0) |
+| 2021-08-31 | [fidencio] | pre-release [2.3.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0-alpha0) |
 | 2021-09-24 | VOLUNTEER NEEDED | pre-release [2.3.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0-alpha1) |
 | 2021-10-15 | VOLUNTEER NEEDED | pre-release [2.3.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0-alpha2) |
 | 2021-11-05 | VOLUNTEER NEEDED | pre-release [2.3.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0-rc0) |
