@@ -29,13 +29,13 @@ Feel free to update! :smile:
 | kernel | [jcvenegas] | |
 | logging | [jodh-intel] | |
 | memory constraints | [devimc] | |
-| networking | [amshinde] [jon] [mcastelino] [WeiZhang555] | | 
+| networking | [amshinde] [jon] [mcastelino] [WeiZhang555] | |
 | storage | [amshinde] [devimc] [WeiZhang555] | |
 | tracing | [jodh-intel] | |
 | VFIO | [devimc] | |
 | Cgroups | [devimc] | |
 
-## Hypervisors 
+## Hypervisors
 
 | Area | Users | Notes |
 |--|--|--|
@@ -49,8 +49,8 @@ Feel free to update! :smile:
 | Architecture | Contacts | Notes |
 |-|-|-|
 | ARM64 / AARCH64 | [jongwu] [justin-he] | |
-| os390x / zSeries | [jschintag] [ydjainopensource] | | 
 | PPC64le | [bpradipt] | |
+| s390x | [Jakob-Naucke] | |
 | x86_64 | [amshinde] | |
 
 ## Project
@@ -63,7 +63,7 @@ Topics relating to the overall project.
 | PRs | [amshinde] [jodh-intel] | |
 | process | [egernst] [jodh-intel] | |
 
-## Third party projects 
+## Third party projects
 
 Middleware, integration, orchestration, *etc*.
 
@@ -86,6 +86,7 @@ Middleware, integration, orchestration, *etc*.
 | [GabyCT][GabyCT] | tests, CI, PnP ("Power and Performance"), metrics | |
 | [gnawux][gnawux] | all | |
 | [intelkevinputnam][intelkevinputnam] | documentation | |
+| [Jakob-Naucke] | s390x (IBM Z & LinuxONE) | |
 | [jcvenegas][jcvenegas] | all, memory hotplug, kernel, containerd, guest os,packaging | |
 | [jodh-intel][jodh-intel] | all, logging, tracing, static analysis, process, documentation | |
 | [jon][jon] | hypervisors, production lifecycle, networking | |
@@ -102,7 +103,6 @@ Middleware, integration, orchestration, *etc*.
 | [ttx][ttx] | overall project | |
 | [raravena80][raravena80] | K8s, CI, Integrations, documentations |
 | [WeiZhang555][WeiZhang555] | all, hotplug, networking, storage | |
-| [ydjainopensource][ydjainopensource] | zSeries | |
 
 ## Repositories
 
@@ -123,7 +123,7 @@ repositories in question.
 | [proxy] | n/a | [bergwolf] [sboeuf] [jodh-intel] | |
 | [runtime] | [kata-containers] | [bergwolf] [sboeuf] [jodh-intel] [amshinde] | |
 | [shim] | n/a | [bergwolf] [sboeuf] [jodh-intel] [amshinde] | |
-| [tests] | [tests] | [chavafg] [GabyCT] [devimc] [jodh-intel] | Conformance, functional, integration, metrics, stress, and PnP ("Power and Performance") tests | 
+| [tests] | [tests] | [chavafg] [GabyCT] [devimc] [jodh-intel] | Conformance, functional, integration, metrics, stress, and PnP ("Power and Performance") tests |
 
 ## Project resource owners
 
@@ -136,7 +136,7 @@ repositories in question.
 | Packet.net metrics CI slaves | [GabyCT]  | | https://github.com/kata-containers/ci/issues/6 |
 | IBM Power8 CI slaves | [bpradipt] | [GabyCT] | https://github.com/kata-containers/tests/issues/1043 |
 | ARM AArch64 CI slaves | [Pennyzct] | [justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
-| IBM S390 CI slaves | [alicefr], [jschintag], [tuan-hoang1] | [chavafg] | **Add other IBM folks to the list **  https://github.com/kata-containers/kata-containers/issues/33 |
+| IBM s390x CI slaves | [Jakob-Naucke] | [chavafg] | |
 | Github management | [kata-containers/architecture-committee] [chavafg] [GabyCT] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
 | [Travis CI](https://travis-ci.org/kata-containers) | [jodh-intel] | | https://github.com/kata-containers/kata-containers/issues/22 |
 | [CodeCov](https://codecov.io/gh/kata-containers) | [jodh-intel] | | |
@@ -171,7 +171,6 @@ repositories in question.
 [FC]: https://github.com/firecracker-microvm/firecracker
 [QEMU]: https://www.qemu.org/
 
-[alicefr]: https://github.com/alicefr
 [ariel-adam]: https://github.com/ariel-adam
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
@@ -183,12 +182,12 @@ repositories in question.
 [GabyCT]: https://github.com/GabyCT
 [gnawux]: https://github.com/gnawux
 [intelkevinputnam]: https://github.com/intelkevinputnam
+[Jakob-Naucke]: https://github.com/Jakob-Naucke
 [jbryce]: https://github.com/jbryce
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
 [jongwu]: https://github.com/jongwu
 [jon]: https://github.com/jon
-[jschintag]: https://github.com/jschintag
 [justin-he]: https://github.com/justin-he
 [kata-containers/architecture-committee]: https://github.com/kata-containers/architecture-committee
 [klynnrif]: https://github.com/klynnrif
@@ -206,7 +205,5 @@ repositories in question.
 [sameo]: https://github.com/sameo
 [sboeuf]: https://github.com/sboeuf
 [ttx]: https://github.com/ttx
-[tuan-hoang1]: https://github.com/tuan-hoang1
 [vijaydhanraj]: https://github.com/vijaydhanraj
 [WeiZhang555]: https://github.com/WeiZhang555
-[ydjainopensource]: https://github.com/ydjainopensource
