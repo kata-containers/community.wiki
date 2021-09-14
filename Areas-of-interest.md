@@ -134,8 +134,8 @@ repositories in question.
 | Jenkins vexxhost slaves | [chavafg]  | [GabyCT] | |
 | Jenkins Azure slaves | [chavafg] | [egernst]  | |
 | Zuul CI configuration | [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | |
-| Packet.net metrics CI slaves | []  | | https://github.com/kata-containers/ci/issues/6 |
-| IBM Power8 CI slaves | [bpradipt] | [] | https://github.com/kata-containers/tests/issues/1043 |
+| Packet.net metrics CI slaves |   | | https://github.com/kata-containers/ci/issues/6 |
+| IBM Power8 CI slaves | [bpradipt] |  | https://github.com/kata-containers/tests/issues/1043 |
 | ARM AArch64 CI slaves | [Pennyzct] | [justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
 | IBM s390x CI slaves | [Jakob-Naucke] | [chavafg] | |
 | Github management | [kata-containers/architecture-committee] [chavafg] [GabyCT] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
