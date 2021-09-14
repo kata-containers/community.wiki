@@ -31,7 +31,7 @@ Feel free to update! :smile:
 | memory constraints | [devimc] | |
 | networking | [amshinde] [jon] [mcastelino] [WeiZhang555] | |
 | storage | [amshinde] [devimc] [WeiZhang555] | |
-| tracing | [jodh-intel] | |
+| tracing | [jodh-intel] [cmaf] | |
 | VFIO | [devimc] | |
 | Cgroups | [devimc] | |
 
@@ -81,6 +81,7 @@ Middleware, integration, orchestration, *etc*.
 | [bergwolf][bergwolf] | all, agent | |
 | [bpradipt][bpradipt] | PPC64le | |
 | [chavafg][chavafg] | tests, CI, K8s |
+| [cmaf][cmaf] | tracing, runtime | |
 | [devimc][devimc] | cpu, memory constraints, hotplug, storage, VFIO, Cgroups, namespaces, SGX, PMEM, QEMU | |
 | [egernst][egernst] | middleware integration / orchestration (K8s, etc) | |
 | [GabyCT][GabyCT] | tests, CI, PnP ("Power and Performance"), metrics | |
@@ -177,6 +178,7 @@ repositories in question.
 [bpradipt]: https://github.com/bpradipt
 [chavafg]: https://github.com/chavafg
 [ClaireMassey]: https://github.com/ClaireMassey
+[cmaf]: https://github.com/cmaf
 [devimc]: https://github.com/devimc
 [egernst]: https://github.com/egernst
 [GabyCT]: https://github.com/GabyCT
