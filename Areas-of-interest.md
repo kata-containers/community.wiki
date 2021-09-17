@@ -40,7 +40,7 @@ Feel free to update! :smile:
 | Area | Users | Notes |
 |--|--|--|
 | [ACRN] | [vijaydhanraj] [devimc] [jcvenegas] | |
-| [CLH] (Cloud Hypervisor) | [sboeuf] | |
+| [CLH] (Cloud Hypervisor) | [jcvenegas] [likebreath] | |
 | [FC] (Firecracker) | [lifupan] [mcastelino] | |
 | [QEMU] | [devimc] [jcvenegas] | |
 
@@ -69,9 +69,9 @@ Middleware, integration, orchestration, *etc*.
 
 | Project | Contacts | Notes |
 |-|-|-|
-| Containerd | [chavafg] [egernst] [jcvenegas] | |
-| CRIO | [chavafg] [egernst] | |
-| Kubernetes / K8S | [chavafg] [egernst] | |
+| Containerd | [egernst] [jcvenegas] | |
+| CRIO | [egernst] | |
+| Kubernetes / K8S | [egernst] | |
 
 ## User interests
 
@@ -83,6 +83,7 @@ Middleware, integration, orchestration, *etc*.
 | [chavafg][chavafg] | tests, CI, K8s |
 | [cmaf][cmaf] | tracing, runtime | |
 | [devimc][devimc] | cpu, memory constraints, hotplug, storage, VFIO, Cgroups, namespaces, SGX, PMEM, QEMU | |
+|[dborquez][dborquez]| metrics CI ||
 | [egernst][egernst] | middleware integration / orchestration (K8s, etc) | |
 | [GabyCT][GabyCT] | tests, CI, PnP ("Power and Performance"), metrics | |
 | [gnawux][gnawux] | all | |
@@ -94,13 +95,12 @@ Middleware, integration, orchestration, *etc*.
 | [jongwu][jongwu] | ARM64 | |
 | [justin-he][justin-he] | ARM64 | |
 | [klynnrif][klynnrif] | documentation | |
+| [likebreath]| Cloud-Hypervisor||
 | [markdryan][markdryan] | qemu, hypervisors | https://github.com/intel/govmm |
 | [mcastelino][mcastelino] | networking, storage | |
 | [mltullis][mltullis] | documentation | |
 | [bpradipt][bpradipt] | PPC64le | |
 | [Pennyzct][Pennyzct] | ARM64 | |
-| [rbradford][rbradford] | qemu, hypervisors | https://github.com/intel/govmm |
-| [sboeuf][sboeuf] | all, agent, CRIO | |
 | [ttx][ttx] | overall project | |
 | [raravena80][raravena80] | K8s, CI, Integrations, documentations |
 | [WeiZhang555][WeiZhang555] | all, hotplug, networking, storage | |
@@ -137,7 +137,7 @@ repositories in question.
 | Packet.net metrics CI slaves |   | | https://github.com/kata-containers/ci/issues/6 |
 | IBM Power8 CI slaves | [bpradipt] |  | https://github.com/kata-containers/tests/issues/1043 |
 | ARM AArch64 CI slaves | [Pennyzct] | [justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
-| IBM s390x CI slaves | [Jakob-Naucke] | [chavafg] | |
+| IBM s390x CI slaves | [Jakob-Naucke] |  | |
 | Github management | [kata-containers/architecture-committee] [chavafg] [GabyCT] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
 | [Travis CI](https://travis-ci.org/kata-containers) | [jodh-intel] | | https://github.com/kata-containers/kata-containers/issues/22 |
 | [CodeCov](https://codecov.io/gh/kata-containers) | [jodh-intel] | | |
@@ -180,6 +180,7 @@ repositories in question.
 [ClaireMassey]: https://github.com/ClaireMassey
 [cmaf]: https://github.com/cmaf
 [devimc]: https://github.com/devimc
+[dborquez]: https://github.com/dborquez
 [egernst]: https://github.com/egernst
 [GabyCT]: https://github.com/GabyCT
 [gnawux]: https://github.com/gnawux
@@ -194,6 +195,7 @@ repositories in question.
 [kata-containers/architecture-committee]: https://github.com/kata-containers/architecture-committee
 [klynnrif]: https://github.com/klynnrif
 [lifupan]: https://github.com/lifupan
+[likebreath]: https://github.com/likebreath
 [liubin]: https://github.com/
 [marcov]: https://github.com/marcov
 [markdryan]: https://github.com/markdryan
@@ -203,9 +205,7 @@ repositories in question.
 [nitkon]: https://github.com/nitkon
 [Pennyzct]: https://github.com/Pennyzct
 [raravena80]: https://github.com/raravena80
-[rbradford]: https://github.com/rbradford
 [sameo]: https://github.com/sameo
-[sboeuf]: https://github.com/sboeuf
 [ttx]: https://github.com/ttx
 [vijaydhanraj]: https://github.com/vijaydhanraj
 [WeiZhang555]: https://github.com/WeiZhang555
