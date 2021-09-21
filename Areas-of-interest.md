@@ -85,7 +85,7 @@ Middleware, integration, orchestration, *etc*.
 | [devimc][devimc] | cpu, memory constraints, hotplug, storage, VFIO, Cgroups, namespaces, SGX, PMEM, QEMU | |
 |[dborquez][dborquez]| metrics CI ||
 | [egernst][egernst] | middleware integration / orchestration (K8s, etc) | |
-| [GabyCT][GabyCT] | tests, CI, PnP ("Power and Performance"), metrics | |
+| [GabyCT][GabyCT] | tests, CI, metrics | |
 | [gnawux][gnawux] | all | |
 | [intelkevinputnam][intelkevinputnam] | documentation | |
 | [Jakob-Naucke] | s390x (IBM Z & LinuxONE) | |
