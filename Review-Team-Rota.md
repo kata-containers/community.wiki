@@ -68,17 +68,17 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-11-01 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
 | 2021-11-08 | [bergwolf]          | [Jakob-Naucke]               | [amshinde] [cmaf]              | |
 | 2021-11-15 | [liubin]            | [fidencio] [gkurz]           | [egernst] [chavafg]            | |
-| 2021-11-22 |                     | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
+| 2021-11-22 | [fupan]             | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 | 2021-11-29 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2021-12-06 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
 | 2021-12-13 | [bergwolf]          | [Jakob-Naucke]               | [amshinde] [cmaf]              | |
 | 2021-12-20 | [liubin]            | [fidencio] [gkurz]           | [egernst] [chavafg]            | |
-| 2021-12-27 |                     | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
+| 2021-12-27 | [fupan]             | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 | 2022-01-03 |                     | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
 | 2022-01-10 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
 | 2022-01-17 | [bergwolf]          | [Jakob-Naucke]               | [amshinde] [cmaf]              | |
 | 2022-01-24 | [liubin]            | [fidencio] [gkurz]           | [egernst] [chavafg]            | |
-| 2022-01-31 |                     | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
+| 2022-01-31 | [fupan]             | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
