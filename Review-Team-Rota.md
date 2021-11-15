@@ -107,3 +107,4 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [snir911]: https://github.com/snir911
 [tedyu]: https://github.com/tedyu
 [liubin]: https://github.com/liubin
+[fupan]: https://github.com/lifupan
