@@ -70,15 +70,15 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-11-15 | [liubin]            | [fidencio] [gkurz]           | [egernst] [chavafg]            | |
 | 2021-11-22 | [fupan]             | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
 | 2021-11-29 | [Bevisy]            | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
-| 2021-12-06 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
-| 2021-12-13 | [bergwolf]          | [Jakob-Naucke]               | [amshinde] [cmaf]              | |
-| 2021-12-20 | [liubin]            | [fidencio] [gkurz]           | [egernst] [chavafg]            | |
-| 2021-12-27 | [fupan]             | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
-| 2022-01-03 | [Bevisy]            | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
-| 2022-01-10 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
-| 2022-01-17 | [bergwolf]          | [Jakob-Naucke]               | [amshinde] [cmaf]              | |
-| 2022-01-24 | [liubin]            | [fidencio] [gkurz]           | [egernst] [chavafg]            | |
-| 2022-01-31 | [fupan]             | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
+| 2021-12-06 | [jongwu]            | [c3d] [snir911]              | [dborquez]                     | |
+| 2021-12-13 | [bergwolf]          | [Jakob-Naucke]               | [amshinde]                     | |
+| 2021-12-20 | [liubin]            | [fidencio] [gkurz]           | [egernst]                      | |
+| 2021-12-27 | [fupan]             |                              | [jcvenegas] [tedyu]            | |
+| 2022-01-03 | [Bevisy]            | [jodh-intel]                 |                                | |
+| 2022-01-10 | [jongwu]            | [c3d] [snir911]              | [dborquez]                     | |
+| 2022-01-17 | [bergwolf]          | [Jakob-Naucke]               |                                | |
+| 2022-01-24 | [liubin]            | [fidencio] [gkurz]           | [egernst]                      | |
+| 2022-01-31 | [fupan]             |                              | [jcvenegas] [tedyu]            | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
