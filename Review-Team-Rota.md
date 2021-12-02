@@ -63,22 +63,23 @@ The Rota is divided into three main regions of the world, the aim being to try a
  TIP: a single [username] is enough!
 -->
 
-| YYYY-MM-DD |      APAC           |              EMEA            |          AMER                  | Notes
-| ---------- | --------------------| ---------------------------- | ------------------------------ |--------
-| 2021-11-01 | [jongwu]            | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
-| 2021-11-08 | [bergwolf]          | [Jakob-Naucke]               | [amshinde] [cmaf]              | |
-| 2021-11-15 | [liubin]            | [fidencio] [gkurz]           | [egernst] [chavafg]            | |
-| 2021-11-22 | [fupan]             | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
-| 2021-11-29 | [Bevisy]            | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
-| 2021-12-06 | [jongwu]            | [c3d] [snir911]              | [dborquez]                     | |
-| 2021-12-13 | [bergwolf]          | [Jakob-Naucke]               | [amshinde]                     | |
-| 2021-12-20 | [liubin]            | [fidencio] [gkurz]           | [egernst]                      | |
-| 2021-12-27 | [fupan]             |                              | [jcvenegas] [tedyu]            | |
-| 2022-01-03 | [Bevisy]            | [jodh-intel]                 |                                | |
-| 2022-01-10 | [jongwu]            | [c3d] [snir911]              | [dborquez]                     | |
-| 2022-01-17 | [bergwolf]          | [Jakob-Naucke]               |                                | |
-| 2022-01-24 | [liubin]            | [fidencio] [gkurz]           | [egernst]                      | |
-| 2022-01-31 | [fupan]             |                              | [jcvenegas] [tedyu]            | |
+| YYYY-MM-DD |      APAC            |              EMEA            |          AMER                  | Notes
+| ---------- | -------------------- | ---------------------------- | ------------------------------ |--------
+| 2021-11-01 | [jongwu]             | [c3d] [snir911]              | [GabyCT] [dborquez]            | |
+| 2021-11-08 | [bergwolf]           | [Jakob-Naucke]               | [amshinde] [cmaf]              | |
+| 2021-11-15 | [liubin]             | [fidencio] [gkurz]           | [egernst] [chavafg]            | |
+| 2021-11-22 | [fupan]              | [marcel-apf]                 | [jcvenegas] [tedyu]            | |
+| 2021-11-29 | [Bevisy]             | [jodh-intel] [pmores]        | [raravena80] [devimc]          | |
+| 2021-12-06 | [jongwu]             | [snir911]                    | [dborquez]                     | |
+| 2021-12-13 | [bergwolf] [amshinde]| [Jakob-Naucke]               |                                | |
+| 2021-12-20 | [liubin]             | [fidencio] [gkurz]           | [egernst]                      | |
+| 2021-12-27 |                      |                              |                                | Christmas and New Year's holidays |
+| 2022-01-03 | [fupan]              | [c3d]                        | [jcvenegas]                    | |
+| 2022-01-10 | [Bevisy]             | [jodh-intel]                 |                                | |
+| 2022-01-17 | [jongwu]             | [snir911]                    | [dborquez]                     | |
+| 2022-01-24 | [bergwolf] [amshinde]| [Jakob-Naucke]               |                                | |
+| 2022-01-31 | [liubin]             | [fidencio] [gkurz]           | [egernst]                      | |
+| 2022-02-06 | [fupan]              | [c3d]                        | [jcvenegas]                    | |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
