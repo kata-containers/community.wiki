@@ -42,6 +42,10 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2021-11-05 | [bergwolf] | release [2.2.3](https://github.com/kata-containers/kata-containers/releases/tag/2.2.3); pre-release [2.3.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0-rc0) |
 | 2021-11-11 | [fidencio] | pre-release [2.3.0-rc1](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0-rc1) |
 | 2021-11-29 | [fidencio] | release [2.3.0](https://github.com/kata-containers/kata-containers/releases/tag/2.3.0); pre-release [2.4.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0-alpha0) |
+| 2022-01-03 | VOLUNTEER NEEDED | release [2.3.1](https://github.com/kata-containers/kata-containers/releases/tag/2.3.1); pre-release [2.4.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0-alpha1) |
+| 2022-01-31 | VOLUNTEER NEEDED | release [2.3.2](https://github.com/kata-containers/kata-containers/releases/tag/2.3.2); pre-release [2.4.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0-alpha2) |
+| 2022-02-28 | VOLUNTEER NEEDED | release [2.3.3](https://github.com/kata-containers/kata-containers/releases/tag/2.3.3); pre-release [2.4.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0-rc0) |
+| 2022-03-28 | VOLUNTEER NEEDED | release [2.3.4](https://github.com/kata-containers/kata-containers/releases/tag/2.3.3); release [2.4.0](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0); pre-release [2.5.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0-alpha0) |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
