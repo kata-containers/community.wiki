@@ -5,6 +5,8 @@
 * [Hypervisors](#hypervisors)
 * [Architectures](#architectures)
 * [Distributions](#distributions)
+* [Hardware](#hardware)
+  * [GPU](#gpu)
 * [Project](#project)
 * [Third party projects](#third-party-projects)
 * [User interests](#user-interests)
@@ -66,6 +68,15 @@ Feel free to update! :smile:
 | Gentoo | | |
 | SUSE | | |
 | Ubuntu | | |
+
+## Hardware
+
+### GPU
+
+| GPU manufacturer | Contacts | Notes |
+|-|-|-|
+| Intel | [mythi] [eadamsintel] | |
+| Nvidia | [Jimmy-Xu] [flx42] | |
 
 ## Project
 
@@ -195,11 +206,14 @@ repositories in question.
 [cmaf]: https://github.com/cmaf
 [devimc]: https://github.com/devimc
 [dborquez]: https://github.com/dborquez
+[eadamsintel]: https://github.com/eadamsintel
 [egernst]: https://github.com/egernst
+[flx42]: https://github.com/flx42
 [GabyCT]: https://github.com/GabyCT
 [gnawux]: https://github.com/gnawux
 [intelkevinputnam]: https://github.com/intelkevinputnam
 [Jakob-Naucke]: https://github.com/Jakob-Naucke
+[Jimmy-Xu]: https://github.com/Jimmy-Xu
 [jbryce]: https://github.com/jbryce
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
@@ -216,6 +230,7 @@ repositories in question.
 [mcastelino]: https://github.com/mcastelino
 [mltullis]: https://github.com/mltullis
 [mvincerx]: https://github.com/mvincerx
+[mythi]: https://github.com/mythi
 [nitkon]: https://github.com/nitkon
 [Pennyzct]: https://github.com/Pennyzct
 [raravena80]: https://github.com/raravena80
