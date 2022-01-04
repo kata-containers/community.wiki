@@ -4,6 +4,7 @@
 * [Technical areas / subsystems](#technical-areas--subsystems)
 * [Hypervisors](#hypervisors)
 * [Architectures](#architectures)
+* [Distributions](#distributions)
 * [Project](#project)
 * [Third party projects](#third-party-projects)
 * [User interests](#user-interests)
@@ -51,7 +52,20 @@ Feel free to update! :smile:
 | ARM64 / AARCH64 | [jongwu] [justin-he] | |
 | PPC64le | [bpradipt] | |
 | s390x | [Jakob-Naucke] | |
-| x86_64 | [amshinde] | |
+| x86_64 | [amshinde], [jodh-intel] | |
+
+## Distributions
+
+| Distro | Contacts | Notes |
+|-|-|-|
+| Alpine | | |
+| CentOS (stream) | | |
+| [Clear Linux](https://github.com/clearlinux) | Intel Team | |
+| Debian | [zhaojizhuang] | |
+| Fedora | | |
+| Gentoo | | |
+| SUSE | | |
+| Ubuntu | | |
 
 ## Project
 
@@ -209,3 +223,4 @@ repositories in question.
 [ttx]: https://github.com/ttx
 [vijaydhanraj]: https://github.com/vijaydhanraj
 [WeiZhang555]: https://github.com/WeiZhang555
+[zhaojizhuang]: https://github.com/zhaojizhuang
