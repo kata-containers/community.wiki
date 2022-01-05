@@ -49,7 +49,6 @@ Current specific triggers are:
 | ------ | -------- |
 | `/(re)test-arm` | (re)-trigger ARM architecture jobs |
 | `/(re)test-centos` | (re)-trigger CentOS distro jobs |
-| `/(re)test-debian` | (re)-trigger Debian distro jobs |
 | `/(re)test-fc` | (re)-trigger Firecracker jobs |
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
 | `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
