@@ -15,7 +15,7 @@
 ---
 
 This page provides pointers to help you find contacts for various parts of the
-porject. It could be used, for example, to:
+project. It could be used, for example, to:
 
 - Get help on a particular subject.
 - To decide which users to add as explicit reviewers on a particular type of PR.
