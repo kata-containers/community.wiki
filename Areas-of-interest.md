@@ -52,7 +52,7 @@ Feel free to update! :smile:
 | Architecture | Contacts | Notes |
 |-|-|-|
 | ARM64 / AARCH64 | [jongwu] [justin-he] | |
-| PPC64le | [bpradipt] | |
+| PPC64le | [Amulyam24] [bpradipt] | |
 | s390x | [Jakob-Naucke] | |
 | x86_64 | [amshinde], [jodh-intel] | |
 
@@ -197,6 +197,7 @@ repositories in question.
 [FC]: https://github.com/firecracker-microvm/firecracker
 [QEMU]: https://www.qemu.org/
 
+[Amulyam24]: https://github.com/Amulyam24
 [ariel-adam]: https://github.com/ariel-adam
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
