@@ -170,7 +170,7 @@ repositories in question.
 | Slack channels | [sameo] [ClaireMassey] | | |
 | freenode IRC channels | [jbryce] + [OpenDev IRC ops](https://git.openstack.org/cgit/openstack-infra/project-config/tree/accessbot/channels.yaml#n83) | | |
 | Etherpad docs | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) |  | |
-| [Website](https://katacontainers.io) | [ClaireMassey] | | |
+| [Website](https://katacontainers.io) | [jimmytipit] [ClaireMassey] | | |
 | [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] | | |
 | [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] | | |
 | [OBS](https://build.opensuse.org/project/show/home:katacontainers) | [marcov] | [jcvenegas] | http://download.opensuse.org/repositories/home:/katacontainers:/ |
@@ -217,6 +217,7 @@ repositories in question.
 [Jimmy-Xu]: https://github.com/Jimmy-Xu
 [jbryce]: https://github.com/jbryce
 [jcvenegas]: https://github.com/jcvenegas
+[jimmytipit]: https://github.com/jimmytipit
 [jodh-intel]: https://github.com/jodh-intel
 [jongwu]: https://github.com/jongwu
 [jon]: https://github.com/jon
