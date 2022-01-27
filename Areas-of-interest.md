@@ -43,7 +43,7 @@ Feel free to update! :smile:
 | Area | Users | Notes |
 |--|--|--|
 | [ACRN] | [vijaydhanraj] [devimc] [jcvenegas] | |
-| [CLH] (Cloud Hypervisor) | [jcvenegas] [likebreath] | |
+| [CLH] (Cloud Hypervisor) | [sboeuf] [likebreath] [jcvenegas] | |
 | [FC] (Firecracker) | [lifupan] [mcastelino] | |
 | [QEMU] | [devimc] [jcvenegas] | |
 
@@ -237,6 +237,7 @@ repositories in question.
 [oif]: https://openinfra.dev
 [Pennyzct]: https://github.com/Pennyzct
 [raravena80]: https://github.com/raravena80
+[rbradford]: https://github.com/rbradford
 [sameo]: https://github.com/sameo
 [ttx]: https://github.com/ttx
 [vijaydhanraj]: https://github.com/vijaydhanraj
