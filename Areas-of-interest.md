@@ -102,33 +102,33 @@ Middleware, integration, orchestration, *etc*.
 
 | User | Interests | Notes |
 |--|--|--|
-| [amshinde][amshinde] | networking, storage, agent | |
-| [bergwolf][bergwolf] | all, agent | |
-| [bpradipt][bpradipt] | PPC64le | |
-| [chavafg][chavafg] | tests, CI, K8s |
-| [cmaf][cmaf] | tracing, runtime | |
-| [devimc][devimc] | cpu, memory constraints, hotplug, storage, VFIO, Cgroups, namespaces, SGX, PMEM, QEMU | |
-|[dborquez][dborquez]| metrics CI ||
-| [egernst][egernst] | middleware integration / orchestration (K8s, etc) | |
-| [GabyCT][GabyCT] | tests, CI, metrics | |
-| [gnawux][gnawux] | all | |
-| [intelkevinputnam][intelkevinputnam] | documentation | |
+| [amshinde] | networking, storage, agent | |
+| [bergwolf] | all, agent | |
+| [bpradipt] | PPC64le | |
+| [chavafg] | tests, CI, K8s |
+| [cmaf] | tracing, runtime | |
+| [devimc] | cpu, memory constraints, hotplug, storage, VFIO, Cgroups, namespaces, SGX, PMEM, QEMU | |
+|[dborquez]| metrics CI ||
+| [egernst] | middleware integration / orchestration (K8s, etc) | |
+| [GabyCT] | tests, CI, metrics | |
+| [gnawux] | all | |
+| [intelkevinputnam] | documentation | |
 | [Jakob-Naucke] | s390x (IBM Z & LinuxONE) | |
-| [jcvenegas][jcvenegas] | all, memory hotplug, kernel, containerd, guest os,packaging | |
-| [jodh-intel][jodh-intel] | all, logging, tracing, static analysis, process, documentation | |
-| [jon][jon] | hypervisors, production lifecycle, networking | |
-| [jongwu][jongwu] | ARM64 | |
-| [justin-he][justin-he] | ARM64 | |
-| [klynnrif][klynnrif] | documentation | |
-| [likebreath]| Cloud-Hypervisor||
-| [markdryan][markdryan] | qemu, hypervisors | https://github.com/intel/govmm |
-| [mcastelino][mcastelino] | networking, storage | |
-| [mltullis][mltullis] | documentation | |
-| [bpradipt][bpradipt] | PPC64le | |
-| [Pennyzct][Pennyzct] | ARM64 | |
-| [ttx][ttx] | overall project | |
-| [raravena80][raravena80] | K8s, CI, Integrations, documentations |
-| [WeiZhang555][WeiZhang555] | all, hotplug, networking, storage | |
+| [jcvenegas] | all, memory hotplug, kernel, containerd, guest os,packaging | |
+| [jodh-intel] | all, logging, tracing, static analysis, process, documentation | |
+| [jon] | hypervisors, production lifecycle, networking | |
+| [jongwu] | ARM64 | |
+| [justin-he] | ARM64 | |
+| [klynnrif] | documentation | |
+| [likebreath] | Cloud-Hypervisor||
+| [markdryan] | qemu, hypervisors | https://github.com/intel/govmm |
+| [mcastelino]  | networking, storage | |
+| [mltullis] | documentation | |
+| [bpradipt] | PPC64le | |
+| [Pennyzct] | ARM64 | |
+| [ttx] ([oif]) | overall project | |
+| [raravena80] | K8s, CI, Integrations, documentations |
+| [WeiZhang555] | all, hotplug, networking, storage | |
 
 ## Repositories
 
@@ -158,7 +158,7 @@ repositories in question.
 | [Jenkins Master](http://jenkins.katacontainers.io) | [chavafg] | [GabyCT] | VM hosted on Vexxhost |
 | Jenkins vexxhost slaves | [chavafg]  | [GabyCT] | |
 | Jenkins Azure slaves | [chavafg] | [egernst]  | |
-| Zuul CI configuration | [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | |
+| Zuul CI configuration | [ttx] ([oif])| [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | |
 | Packet.net metrics CI slaves |   | | https://github.com/kata-containers/ci/issues/6 |
 | IBM Power8 CI slaves | [bpradipt] |  | https://github.com/kata-containers/tests/issues/1043 |
 | ARM AArch64 CI slaves | [Pennyzct] | [justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
@@ -166,17 +166,17 @@ repositories in question.
 | Github management | [kata-containers/architecture-committee] [chavafg] [GabyCT] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
 | [Travis CI](https://travis-ci.org/kata-containers) | [jodh-intel] | | https://github.com/kata-containers/kata-containers/issues/22 |
 | [CodeCov](https://codecov.io/gh/kata-containers) | [jodh-intel] | | |
-| Zoom meetings | [ClaireMassey] | | |
-| Slack channels | [sameo] [ClaireMassey] | | |
+| Zoom meetings | [ClaireMassey] ([oif]) | | |
+| Slack channels | [sameo] [ClaireMassey] ([oif]) | | |
 | freenode IRC channels | [jbryce] + [OpenDev IRC ops](https://git.openstack.org/cgit/openstack-infra/project-config/tree/accessbot/channels.yaml#n83) | | |
 | Etherpad docs | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) |  | |
-| [Website](https://katacontainers.io) | [jimmytipit] [ClaireMassey] | | |
-| [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] | | |
-| [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] | | |
+| [Website](https://katacontainers.io) | [jimmytipit] and [ClaireMassey] ([oif]) | | |
+| [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] ([oif]) | | |
+| [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] ([oif]) | | |
 | [OBS](https://build.opensuse.org/project/show/home:katacontainers) | [marcov] | [jcvenegas] | http://download.opensuse.org/repositories/home:/katacontainers:/ |
 | github [katabot](https://github.com/katacontainersbot) | [chavafg] | [GabyCT]  | |
 | Kata docker hub | [egernst] | [mcastelino] [chavafg]  | https://hub.docker.com/u/katadocker |
-| Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] | | Run by Bitergia |
+| Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] ([oif]) | | Run by Bitergia |
 | packagecloud | [jcvenegas] [marcov] | [ttx] | |
 
 [agent]: https://github.com/kata-containers/agent
@@ -234,6 +234,7 @@ repositories in question.
 [mvincerx]: https://github.com/mvincerx
 [mythi]: https://github.com/mythi
 [nitkon]: https://github.com/nitkon
+[oif]: https://openinfra.dev
 [Pennyzct]: https://github.com/Pennyzct
 [raravena80]: https://github.com/raravena80
 [sameo]: https://github.com/sameo
