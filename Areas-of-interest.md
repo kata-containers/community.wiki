@@ -43,7 +43,7 @@ Feel free to update! :smile:
 | Area | Users | Notes |
 |--|--|--|
 | [ACRN] | [vijaydhanraj] [devimc] [jcvenegas] | |
-| [CLH] (Cloud Hypervisor) | [sboeuf] [likebreath] [jcvenegas] | |
+| [CLH] (Cloud Hypervisor) | [sboeuf] [rbradford] [likebreath] [jcvenegas] | |
 | [FC] (Firecracker) | [lifupan] [mcastelino] | |
 | [QEMU] | [devimc] [jcvenegas] | |
 
