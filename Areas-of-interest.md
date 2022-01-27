@@ -177,7 +177,7 @@ repositories in question.
 | github [katabot](https://github.com/katacontainersbot) | [chavafg] | [GabyCT]  | |
 | Kata docker hub | [egernst] | [mcastelino] [chavafg]  | https://hub.docker.com/u/katadocker |
 | Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] ([oif]) | | Run by Bitergia |
-| packagecloud | [jcvenegas] [marcov] | [ttx] | |
+| packagecloud | [jcvenegas] [marcov] | [ttx] ([oif]) | |
 
 [agent]: https://github.com/kata-containers/agent
 [ci]: https://github.com/kata-containers/ci
@@ -242,3 +242,4 @@ repositories in question.
 [vijaydhanraj]: https://github.com/vijaydhanraj
 [WeiZhang555]: https://github.com/WeiZhang555
 [zhaojizhuang]: https://github.com/zhaojizhuang
+[sboeuf]: https://github.com/sboeuf
