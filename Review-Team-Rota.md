@@ -79,7 +79,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2022-01-17 | [jongwu]             | [snir911]                    | [dborquez]                     | |
 | 2022-01-24 | [bergwolf] [amshinde]| [Jakob-Naucke]               |                                | |
 | 2022-01-31 | [liubin]             | [fidencio] [gkurz]           | [egernst]                      | |
-| 2022-02-07 | [fupan]              | [c3d]                        | [jcvenegas]                    | |
+| 2022-02-07 | [fupan]              | [c3d]                        | [jcvenegas]                    | Chinese New Year (2022-02-01) |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
