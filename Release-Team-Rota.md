@@ -22,17 +22,16 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2022-01-03 | [snir911] | release [2.3.1](https://github.com/kata-containers/kata-containers/releases/tag/2.3.1); pre-release [2.4.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0-alpha1) |
 | 2022-01-31 | [snir911] | release [2.3.2](https://github.com/kata-containers/kata-containers/releases/tag/2.3.2); pre-release [2.4.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0-alpha2) |
 | 2022-02-28 | [egernst] | release [2.3.3](https://github.com/kata-containers/kata-containers/releases/tag/2.3.3); pre-release [2.4.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0-rc0) |
-| 2022-03-28 | VOLUNTEER NEEDED | release [2.4.0](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0); pre-release [2.5.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0-alpha0) |
-| 2022-04-25 | VOLUNTEER NEEDED | release [2.4.1](https://github.com/kata-containers/kata-containers/releases/tag/2.4.1); pre-release [2.5.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0-alpha1) |
-| 2022-05-30 | VOLUNTEER NEEDED | release [2.4.2](https://github.com/kata-containers/kata-containers/releases/tag/2.4.2); pre-release [2.5.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0-alpha2) |
-| 2022-06-27 | VOLUNTEER NEEDED | release [2.4.3](https://github.com/kata-containers/kata-containers/releases/tag/2.4.3); pre-release [2.5.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0-rc0) |
-| 2022-07-25 | VOLUNTEER NEEDED | release [2.5.0](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0); pre-release [2.6.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0-alpha0) |
-| 2022-08-29 | VOLUNTEER NEEDED | release [2.5.1](https://github.com/kata-containers/kata-containers/releases/tag/2.5.1); pre-release [2.6.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0-alpha1) |
-| 2022-09-26 | VOLUNTEER NEEDED | release [2.5.2](https://github.com/kata-containers/kata-containers/releases/tag/2.5.2); pre-release [2.6.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0-alpha2) |
-| 2022-10-31 | VOLUNTEER NEEDED | release [2.5.3](https://github.com/kata-containers/kata-containers/releases/tag/2.5.3); pre-release [2.6.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0-rc0) |
-
-| 2022-11-28 | VOLUNTEER NEEDED | release [2.6.0](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0); pre-release [2.7.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.7.0-alpha0) |
-| 2023-01-09 | VOLUNTEER NEEDED | release [2.6.1](https://github.com/kata-containers/kata-containers/releases/tag/2.6.1); pre-release [2.7.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.7.0-alpha1) |
+| 2022-03-28 | [bergwolf] | release [2.4.0](https://github.com/kata-containers/kata-containers/releases/tag/2.4.0); pre-release [2.5.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0-alpha0) |
+| 2022-04-25 | [jcvenegas] | release [2.4.1](https://github.com/kata-containers/kata-containers/releases/tag/2.4.1); pre-release [2.5.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0-alpha1) |
+| 2022-05-30 | [snir911] | release [2.4.2](https://github.com/kata-containers/kata-containers/releases/tag/2.4.2); pre-release [2.5.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0-alpha2) |
+| 2022-06-27 | [sameo] | release [2.4.3](https://github.com/kata-containers/kata-containers/releases/tag/2.4.3); pre-release [2.5.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0-rc0) |
+| 2022-07-25 | [bergwolf] | release [2.5.0](https://github.com/kata-containers/kata-containers/releases/tag/2.5.0); pre-release [2.6.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0-alpha0) |
+| 2022-08-29 | [fidencio] | release [2.5.1](https://github.com/kata-containers/kata-containers/releases/tag/2.5.1); pre-release [2.6.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0-alpha1) |
+| 2022-09-26 | [snir911] | release [2.5.2](https://github.com/kata-containers/kata-containers/releases/tag/2.5.2); pre-release [2.6.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0-alpha2) |
+| 2022-10-31 | [egernst] | release [2.5.3](https://github.com/kata-containers/kata-containers/releases/tag/2.5.3); pre-release [2.6.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0-rc0) |
+| 2022-11-28 | [bergwolf] | release [2.6.0](https://github.com/kata-containers/kata-containers/releases/tag/2.6.0); pre-release [2.7.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/2.7.0-alpha0) |
+| 2023-01-09 | [amshinde] | release [2.6.1](https://github.com/kata-containers/kata-containers/releases/tag/2.6.1); pre-release [2.7.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/2.7.0-alpha1) |
 
 
 [amshinde]: https://github.com/amshinde
@@ -52,5 +51,6 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [marcov]: https://github.com/marcov
 [raravena80]: https://github.com/raravena80
 [sboeuf]: https://github.com/sboeuf
+[sameo]: https://github.com/sameo
 [ydjainopensource]: https://github.com/ydjainopensource
 [snir911]: https://github.com/snir911
