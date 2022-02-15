@@ -55,6 +55,7 @@ Current specific triggers are:
 | `/(re)test-ubuntu-metrics` | (re)-trigger metrics jobs |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/(re)test-vfio` | (re)-trigger VFIO job |
+| `/(re)test-power` | (re)-trigger Power architecture jobs |
 | `/(re)test-clh-k8s-containerd` | (re)-trigger clh VIRTIOFS job |
 | `/test_kata_deploy` | trigger a GitHub Action `kata-deploy` test |
 
