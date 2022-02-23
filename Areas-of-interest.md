@@ -76,7 +76,7 @@ Feel free to update! :smile:
 | GPU manufacturer | Contacts | Notes |
 |-|-|-|
 | Intel | [mythi] [eadamsintel] | |
-| Nvidia | [Jimmy-Xu] [flx42] | |
+| Nvidia | [zvonkok] [Jimmy-Xu] [flx42] | |
 
 ## Project
 
@@ -244,3 +244,4 @@ repositories in question.
 [WeiZhang555]: https://github.com/WeiZhang555
 [zhaojizhuang]: https://github.com/zhaojizhuang
 [sboeuf]: https://github.com/sboeuf
+[zvonkok]: https://github.com/zvonkok
