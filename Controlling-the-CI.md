@@ -58,6 +58,8 @@ Current specific triggers are:
 | `/(re)test-power` | (re)-trigger Power architecture jobs |
 | `/(re)test-clh-k8s-containerd` | (re)-trigger clh VIRTIOFS job |
 | `/test_kata_deploy` | trigger a GitHub Action `kata-deploy` test |
+| `/(re)test-alibaba` | (re)-trigger jobs for `runtime-rs` branch on AlibabaCloud|
+
 
 ## GitHub Actions
 
