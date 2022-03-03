@@ -69,7 +69,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2022-02-14 | [Bevisy]             | [jodh-intel]                 |                                | |
 | 2022-02-21 | [jongwu]             | [snir911]                    | [dborquez]                     | |
 | 2022-02-28 | [bergwolf] [amshinde]| [Jakob-Naucke]               |                                | |
-| 2022-03-07 | [liubin]             | [[gkurz]                     | [egernst]                      | |
+| 2022-03-07 | [liubin]             | [gkurz]                      | [egernst]                      | |
 | 2022-03-14 | [fupan]              | [c3d]                        | [jcvenegas]                    | |
 | 2022-03-21 | [Bevisy]             | [jodh-intel]                 | [cmaf]                         | |
 | 2022-03-28 | [jongwu]             | [snir911]                    | [dborquez]                     | |
