@@ -65,17 +65,17 @@ The Rota is divided into three main regions of the world, the aim being to try a
 
 | YYYY-MM-DD |      APAC            |              EMEA            |          AMER                  | Notes
 | ---------- | -------------------- | ---------------------------- | ------------------------------ |--------
-| 2022-02-07 | [fupan]              | [c3d]                        | [jcvenegas]                    | Chinese New Year (2022-02-01) |
+| 2022-02-07 | [fupan]              | [c3d]                        |                                | Chinese New Year (2022-02-01) |
 | 2022-02-14 | [Bevisy]             | [jodh-intel]                 |                                | |
 | 2022-02-21 | [jongwu]             | [snir911]                    | [dborquez]                     | |
 | 2022-02-28 | [bergwolf] [amshinde]| [Jakob-Naucke]               |                                | |
 | 2022-03-07 | [liubin]             | [gkurz]                      | [egernst]                      | |
-| 2022-03-14 | [fupan]              | [c3d]                        | [jcvenegas]                    | |
+| 2022-03-14 | [fupan]              | [c3d]                        |                                | |
 | 2022-03-21 | [Bevisy]             | [jodh-intel]                 | [cmaf]                         | |
 | 2022-03-28 | [jongwu]             | [snir911]                    | [dborquez]                     | |
 | 2022-04-04 | [bergwolf] [amshinde]|                              |                                | |
 | 2022-04-11 | [liubin]             | [gkurz]                      | [egernst]                      | |
-| 2022-04-18 | [fupan]              | [c3d]                        | [jcvenegas]                    | |
+| 2022-04-18 | [fupan]              | [c3d]                        |                                | |
 | 2022-04-25 | [Bevisy]             | [jodh-intel]                 | [cmaf]                         | |
 | 2022-05-02 | [jongwu]             | [snir911]                    | [dborquez]                     | |
 | 2022-05-09 | [bergwolf] [amshinde]|                              |                                | |
