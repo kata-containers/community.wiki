@@ -126,7 +126,7 @@ Middleware, integration, orchestration, *etc*.
 | [mltullis] | documentation | |
 | [bpradipt] | PPC64le | |
 | [Pennyzct] | ARM64 | |
-| [ttx] ([oif]) | overall project | |
+| [ttx] | overall project | [OIF]. |
 | [raravena80] | K8s, CI, Integrations, documentations |
 | [WeiZhang555] | all, hotplug, networking, storage | |
 
@@ -158,7 +158,7 @@ repositories in question.
 | [Jenkins Master](http://jenkins.katacontainers.io) | [chavafg] | [GabyCT] | VM hosted on Vexxhost |
 | Jenkins vexxhost slaves | [chavafg]  | [GabyCT] | |
 | Jenkins Azure slaves | [chavafg] | [egernst]  | |
-| Zuul CI configuration | [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | Managed by [oif]. |
+| Zuul CI configuration | [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | Managed by [OIF]. |
 | Packet.net metrics CI slaves |   | | https://github.com/kata-containers/ci/issues/6 |
 | IBM Power8 CI slaves | [bpradipt] |  | https://github.com/kata-containers/tests/issues/1043 |
 | ARM AArch64 CI slaves | [Pennyzct] | [justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
@@ -166,18 +166,18 @@ repositories in question.
 | Github management | [kata-containers/architecture-committee] [chavafg] [GabyCT] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
 | [Travis CI](https://travis-ci.org/kata-containers) | [jodh-intel] | | https://github.com/kata-containers/kata-containers/issues/22 |
 | [CodeCov](https://codecov.io/gh/kata-containers) | [jodh-intel] | | |
-| Zoom meetings | [ClaireMassey] | | Managed by [oif]. |
-| Slack channels | [sameo] [ClaireMassey] | | Managed by [oif]. |
+| Zoom meetings | [ClaireMassey] | | Managed by [OIF]. |
+| Slack channels | [sameo] [ClaireMassey] | | Managed by [OIF]. |
 | freenode IRC channels | [jbryce] + [OpenDev IRC ops](https://git.openstack.org/cgit/openstack-infra/project-config/tree/accessbot/channels.yaml#n83) | | |
 | Etherpad docs | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) |  | |
-| [katacontainers.io website](https://katacontainers.io) and its [sources](https://github.com/kata-containers/www.katacontainers.io) | [jimmytipit], [iamweswilson], [SunnyCai1], [ClaireMassey] | | Managed by [oif]. |
-| [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] | | Managed by [oif]. |
-| [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] | | Managed by [oif].|
+| [katacontainers.io website](https://katacontainers.io) and its [sources](https://github.com/kata-containers/www.katacontainers.io) | [jimmytipit], [iamweswilson], [SunnyCai1], [ClaireMassey] | | Managed by [OIF]. |
+| [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] | | Managed by [OIF]. |
+| [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] | | Managed by [OIF].|
 | [OBS](https://build.opensuse.org/project/show/home:katacontainers) | [marcov] | [jcvenegas] | http://download.opensuse.org/repositories/home:/katacontainers:/ |
 | github [katabot](https://github.com/katacontainersbot) | [chavafg] | [GabyCT]  | |
 | Kata docker hub | [egernst] | [mcastelino] [chavafg]  | https://hub.docker.com/u/katadocker |
-| Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] ([oif]) | | Bitergia setup managed by [oif]. |
-| packagecloud | [jcvenegas] [marcov] | [ttx] | Managed by [oif]. |
+| Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] ([OIF]) | | Bitergia setup managed by [OIF]. |
+| packagecloud | [jcvenegas] [marcov] | [ttx] | Managed by [OIF]. |
 
 [agent]: https://github.com/kata-containers/agent
 [ci]: https://github.com/kata-containers/ci
@@ -235,7 +235,7 @@ repositories in question.
 [mvincerx]: https://github.com/mvincerx
 [mythi]: https://github.com/mythi
 [nitkon]: https://github.com/nitkon
-[oif]: https://openinfra.dev
+[OIF]: https://openinfra.dev
 [Pennyzct]: https://github.com/Pennyzct
 [raravena80]: https://github.com/raravena80
 [rbradford]: https://github.com/rbradford
