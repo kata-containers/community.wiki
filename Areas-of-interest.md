@@ -158,7 +158,7 @@ repositories in question.
 | [Jenkins Master](http://jenkins.katacontainers.io) | [chavafg] | [GabyCT] | VM hosted on Vexxhost |
 | Jenkins vexxhost slaves | [chavafg]  | [GabyCT] | |
 | Jenkins Azure slaves | [chavafg] | [egernst]  | |
-| Zuul CI configuration | [ttx] ([oif])| [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | |
+| Zuul CI configuration | [ttx] | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) | Managed by [oif]. |
 | Packet.net metrics CI slaves |   | | https://github.com/kata-containers/ci/issues/6 |
 | IBM Power8 CI slaves | [bpradipt] |  | https://github.com/kata-containers/tests/issues/1043 |
 | ARM AArch64 CI slaves | [Pennyzct] | [justin-he] [jongwu] | https://github.com/kata-containers/ci/issues/30 |
@@ -166,18 +166,18 @@ repositories in question.
 | Github management | [kata-containers/architecture-committee] [chavafg] [GabyCT] [jodh-intel]  | | Quite a few members of the Kata org have github 'power' if necessary |
 | [Travis CI](https://travis-ci.org/kata-containers) | [jodh-intel] | | https://github.com/kata-containers/kata-containers/issues/22 |
 | [CodeCov](https://codecov.io/gh/kata-containers) | [jodh-intel] | | |
-| Zoom meetings | [ClaireMassey] ([oif]) | | |
-| Slack channels | [sameo] [ClaireMassey] ([oif]) | | |
+| Zoom meetings | [ClaireMassey] | | Managed by [oif]. |
+| Slack channels | [sameo] [ClaireMassey] | | Managed by [oif]. |
 | freenode IRC channels | [jbryce] + [OpenDev IRC ops](https://git.openstack.org/cgit/openstack-infra/project-config/tree/accessbot/channels.yaml#n83) | | |
 | Etherpad docs | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) |  | |
-| [katacontainers.io website](https://katacontainers.io) and its [sources](https://github.com/kata-containers/www.katacontainers.io) | [jimmytipit], [iamweswilson], [SunnyCai1], [ClaireMassey] ([oif]) | | |
-| [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] ([oif]) | | |
-| [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] ([oif]) | | |
+| [katacontainers.io website](https://katacontainers.io) and its [sources](https://github.com/kata-containers/www.katacontainers.io) | [jimmytipit], [iamweswilson], [SunnyCai1], [ClaireMassey] | | Managed by [oif]. |
+| [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] | | Managed by [oif]. |
+| [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] | | Managed by [oif].|
 | [OBS](https://build.opensuse.org/project/show/home:katacontainers) | [marcov] | [jcvenegas] | http://download.opensuse.org/repositories/home:/katacontainers:/ |
 | github [katabot](https://github.com/katacontainersbot) | [chavafg] | [GabyCT]  | |
 | Kata docker hub | [egernst] | [mcastelino] [chavafg]  | https://hub.docker.com/u/katadocker |
-| Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] ([oif]) | | Run by Bitergia |
-| packagecloud | [jcvenegas] [marcov] | [ttx] ([oif]) | |
+| Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] ([oif]) | | Bitergia setup managed by [oif]. |
+| packagecloud | [jcvenegas] [marcov] | [ttx] | Managed by [oif]. |
 
 [agent]: https://github.com/kata-containers/agent
 [ci]: https://github.com/kata-containers/ci
