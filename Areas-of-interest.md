@@ -170,7 +170,7 @@ repositories in question.
 | Slack channels | [sameo] [ClaireMassey] ([oif]) | | |
 | freenode IRC channels | [jbryce] + [OpenDev IRC ops](https://git.openstack.org/cgit/openstack-infra/project-config/tree/accessbot/channels.yaml#n83) | | |
 | Etherpad docs | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) |  | |
-| [Website](https://katacontainers.io) | [jimmytipit] and [ClaireMassey] ([oif]) | | |
+| [katacontainers.io website](https://katacontainers.io) and its [sources](https://github.com/kata-containers/www.katacontainers.io) | [jimmytipit], [iamweswilson], [SunnyCai1], [ClaireMassey] ([oif]) | | |
 | [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] ([oif]) | | |
 | [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] ([oif]) | | |
 | [OBS](https://build.opensuse.org/project/show/home:katacontainers) | [marcov] | [jcvenegas] | http://download.opensuse.org/repositories/home:/katacontainers:/ |
@@ -212,6 +212,7 @@ repositories in question.
 [flx42]: https://github.com/flx42
 [GabyCT]: https://github.com/GabyCT
 [gnawux]: https://github.com/gnawux
+[iamweswilson]: https://github.com/iamweswilson
 [intelkevinputnam]: https://github.com/intelkevinputnam
 [Jakob-Naucke]: https://github.com/Jakob-Naucke
 [Jimmy-Xu]: https://github.com/Jimmy-Xu
@@ -239,6 +240,7 @@ repositories in question.
 [raravena80]: https://github.com/raravena80
 [rbradford]: https://github.com/rbradford
 [sameo]: https://github.com/sameo
+[SunnyCai1]: https://github.com/SunnyCai1
 [ttx]: https://github.com/ttx
 [vijaydhanraj]: https://github.com/vijaydhanraj
 [WeiZhang555]: https://github.com/WeiZhang555
