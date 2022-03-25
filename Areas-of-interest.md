@@ -53,7 +53,7 @@ Feel free to update! :smile:
 |-|-|-|
 | ARM64 / AARCH64 | [jongwu] [justin-he] | |
 | PPC64le | [Amulyam24] [bpradipt] | |
-| s390x | [Jakob-Naucke] | |
+| s390x | [Jakob-Naucke] [BbolroC] | |
 | x86_64 | [amshinde], [jodh-intel] | |
 
 ## Distributions
@@ -200,6 +200,7 @@ repositories in question.
 [Amulyam24]: https://github.com/Amulyam24
 [ariel-adam]: https://github.com/ariel-adam
 [amshinde]: https://github.com/amshinde
+[BbolroC]: https://github.com/BbolroC
 [bergwolf]: https://github.com/bergwolf
 [bpradipt]: https://github.com/bpradipt
 [chavafg]: https://github.com/chavafg
