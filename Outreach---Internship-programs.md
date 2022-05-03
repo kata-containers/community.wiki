@@ -1,7 +1,7 @@
 Program | Duration | Number of students | Hours of dedication (students) |
 -|-|-|-|
-[NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May | 4-6 Students in their last year of university | 4-6 hours a week/student |
-[KTH Royal Institute of Technology](https://www.kth.se/en) | 3-20 May | 2 | |
+[NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2022 | 4-6 Students in their last year of university | 4-6 hours a week/student |
+[KTH Royal Institute of Technology](https://www.kth.se/en) | 3-20 May 2022 | 2 | |
 [Boston University Fundamentals of Cloud Computing Class](https://www.bu.edu/academics/eng/courses/eng-ec-528/) | September- December | 4-6 Students | 4-6 hours a week/student |
 [Outreachy](https://www.outreachy.org/) | 1st Rotation, May - August; 2nd Rotation, December - March | 1 Intern | 40 hours a week |
 [Google Summer of Code](https://summerofcode.withgoogle.com/) | April - August | 1-4 Interns | 40 hours a week |
