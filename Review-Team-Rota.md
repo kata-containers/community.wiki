@@ -63,23 +63,34 @@ The Rota is divided into three main regions of the world, the aim being to try a
  TIP: a single [username] is enough!
 -->
 
-| YYYY-MM-DD |      APAC            |              EMEA            |          AMER                  | Notes
-| ---------- | -------------------- | ---------------------------- | ------------------------------ |--------
-| 2022-02-07 | [fupan]              | [c3d]                        |                                | Chinese New Year (2022-02-01) |
-| 2022-02-14 | [Bevisy]             | [jodh-intel]                 |                                | |
-| 2022-02-21 | [jongwu]             | [snir911]                    | [dborquez]                     | |
-| 2022-02-28 | [bergwolf] [amshinde]| [Jakob-Naucke]               |                                | |
-| 2022-03-07 | [liubin]             | [gkurz]                      | [egernst]                      | |
-| 2022-03-14 | [fupan]              | [c3d]                        |                                | |
-| 2022-03-21 | [Bevisy]             | [jodh-intel]                 | [cmaf]                         | |
-| 2022-03-28 | [jongwu]             | [snir911]                    | [dborquez]                     | |
-| 2022-04-04 | [bergwolf] [amshinde]|                              |                                | |
-| 2022-04-11 | [liubin]             | [gkurz]                      | [egernst]                      | |
-| 2022-04-18 | [fupan]              | [c3d]                        |                                | |
-| 2022-04-25 | [Bevisy]             | [jodh-intel]                 | [cmaf]                         | |
-| 2022-05-02 | [jongwu]             | [snir911]                    | [dborquez]                     | |
-| 2022-05-09 | [bergwolf] [amshinde]|                              |                                | |
-| 2022-05-16 | [liubin]             |  [gkurz]                     | [egernst]                      | |
+| YYYY-MM-DD |      APAC               |              EMEA               |          AMER                     | Notes
+| ---------- | ----------------------- | ------------------------------- | --------------------------------- |--------
+| 2022-05-09 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2022-05-16 | [liubin]                |  [gkurz]                        | [egernst]                         |   |
+| 2022-05-23 | [fupan]                 | [c3d]                           |                                   |   |
+| 2022-05-30 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2022-06-06 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2022-06-13 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2022-06-20 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2022-06-27 | [fupan]                 | [c3d]                           |                                   |   |
+| 2022-07-04 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2022-07-11 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2022-07-18 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2022-07-25 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2022-08-01 | [fupan]                 | [c3d]                           |                                   |   |
+| 2022-08-08 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2022-08-15 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2022-08-22 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2022-08-29 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2022-09-05 | [fupan]                 | [c3d]                           |                                   |   |
+| 2022-09-12 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2022-09-19 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2022-09-26 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2022-10-03 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2022-10-10 | [fupan]                 | [c3d]                           |                                   |   |
+| 2022-10-17 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2022-10-24 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2022-10-31 | [bergwolf] [amshinde]   |                                 |                                   |   |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
@@ -95,7 +106,6 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [GabyCT]: https://github.com/GabyCT
 [ganeshmaharaj]: https://github.com/ganeshmaharaj
 [gkurz]: https://github.com/gkurz
-[grahamwhaley]: https://github.com/grahamwhaley
 [Jakob-Naucke]: https://github.com/Jakob-Naucke
 [jcvenegas]: https://github.com/jcvenegas
 [jodh-intel]: https://github.com/jodh-intel
