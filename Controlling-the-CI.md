@@ -47,15 +47,15 @@ Current specific triggers are:
 
 | Phrase | Triggers |
 | ------ | -------- |
-| `/(re)test-arm` | (re)-trigger ARM architecture jobs |
+| `/(re)test-arm` | (re)-trigger ARM (`aarch64` / "`arm64`") architecture jobs |
 | `/(re)test-centos` | (re)-trigger CentOS distro jobs |
 | `/(re)test-fc` | (re)-trigger Firecracker jobs |
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
-| `/(re)test-s390x` | (re)-trigger s390x architecture jobs |
+| `/(re)test-s390x` | (re)-trigger `s390x` architecture jobs |
 | `/(re)test-ubuntu-metrics` | (re)-trigger metrics jobs |
 | `/(re)test-ubuntu` | (re)-trigger Ubuntu distro jobs |
 | `/(re)test-vfio` | (re)-trigger VFIO job |
-| `/(re)test-power` | (re)-trigger Power architecture jobs |
+| `/(re)test-power` | (re)-trigger Power (`ppc64le`) architecture jobs |
 | `/(re)test-clh-k8s-containerd` | (re)-trigger clh VIRTIOFS job |
 | `/test_kata_deploy` | trigger a GitHub Action `kata-deploy` test |
 | `/(re)test-alibaba` | (re)-trigger jobs for `runtime-rs` branch on AlibabaCloud|
