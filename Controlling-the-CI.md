@@ -59,7 +59,9 @@ Current specific triggers are:
 | `/(re)test-clh-k8s-containerd` | (re)-trigger clh VIRTIOFS job |
 | `/test_kata_deploy` | trigger a GitHub Action `kata-deploy` test |
 | `/(re)test-alibaba` | (re)-trigger jobs for `runtime-rs` branch on AlibabaCloud|
-
+| `/(re)test-devmapper-clh` | (re)-trigger devmapper specific job using Cloud Hypervisor|
+| `/(re)test-devmapper-qemu` | (re)-trigger devmapper specific job using QEMU|
+| `/(re)test-devmapper` | (re)-trigger devmapper specific job for both Cloud Hypervisor and QEMU|
 
 ## GitHub Actions
 
