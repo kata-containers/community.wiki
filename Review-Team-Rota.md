@@ -82,12 +82,12 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2022-08-15 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
 | 2022-08-22 | [bergwolf] [amshinde]   |                                 |                                   |   |
 | 2022-08-29 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2022-09-05 | [fupan]                 | [c3d]                           |                                   |   |
+| 2022-09-05 | [fupan]                 | [c3d]                           | [fengwang666]                     |   |
 | 2022-09-12 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
 | 2022-09-19 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
 | 2022-09-26 | [bergwolf] [amshinde]   |                                 |                                   |   |
 | 2022-10-03 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2022-10-10 | [fupan]                 | [c3d]                           |                                   |   |
+| 2022-10-10 | [fupan]                 | [c3d]                           | [fengwang666]                     |   |
 | 2022-10-17 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
 | 2022-10-24 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
 | 2022-10-31 | [bergwolf] [amshinde]   |                                 |                                   |   |
@@ -102,6 +102,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [dborquez]: https://github.com/dborquez
 [devimc]: https://github.com/devimc
 [egernst]: https://github.com/egernst
+[fengwang666]: https://github.com/fengwang666
 [fidencio]: https://github.com/fidencio
 [GabyCT]: https://github.com/GabyCT
 [ganeshmaharaj]: https://github.com/ganeshmaharaj
