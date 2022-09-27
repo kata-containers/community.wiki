@@ -30,8 +30,8 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2022-08-29 | [amshinde] | release [2.5.1](https://github.com/kata-containers/kata-containers/releases/tag/2.5.1); pre-release [3.0.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/3.0.0-alpha1) |
 | 2022-09-12 | [bergwolf] | pre-release [3.0.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/3.0.0-rc0)|
 | 2022-09-26 | [snir911] | release [2.5.2](https://github.com/kata-containers/kata-containers/releases/tag/2.5.2); pre-release [3.0.0-rc1](https://github.com/kata-containers/kata-containers/releases/tag/3.0.0-rc1) |
-| 2022-10-10 | [egernst] | release [3.0.0](https://github.com/kata-containers/kata-containers/releases/tag/3.0.0); pre-release [3.1.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/3.1.0-alpha0) |
-| 2022-11-28 | [bergwolf] | release [3.0.1](https://github.com/kata-containers/kata-containers/releases/tag/3.0.1); pre-release [3.1.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/3.1.0-alpha1) |
+| 2022-10-10 | [bergwolf] | release [3.0.0](https://github.com/kata-containers/kata-containers/releases/tag/3.0.0); pre-release [3.1.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/3.1.0-alpha0) |
+| 2022-11-28 | [egernst] | release [3.0.1](https://github.com/kata-containers/kata-containers/releases/tag/3.0.1); pre-release [3.1.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/3.1.0-alpha1) |
 | 2023-01-09 | [amshinde] | release [3.0.2](https://github.com/kata-containers/kata-containers/releases/tag/3.0.1); pre-release [3.1.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/3.1.0-rc0) |
 
 
