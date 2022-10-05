@@ -20,17 +20,21 @@ Mentors: [fidencio] [jodh-intel]
 
 Students:
 
-- [alexlee-23]
-- [DabinJang96]
-- [junyitang2-cyber]
-- [tzy15368]
-- [Wu-Zhenhuan]
+| Name | GitHub ID | Slack ID |
+|-|-|-|
+| Alex Lee | [alexlee-23] | `@Alex Lee` |
+| Dabin Jang | [DabinJang96] | `@Dabin Jang` |
+| | [junyitang2-cyber] | | 
+| | [tzy15368] | |
+| | [Wu-Zhenhuan] | `@Zhenhuan Wu` |
 
 Mentors:
 
-- [jodh-intel]
-- [studychao]
-- [Tim-0731-Hzt]
+| Name | GitHub ID | Slack ID |
+|-|-|-|
+| Chao Wu | [studychao] | `@Chao Wu` |
+| James Hunt | [jodh-intel] | `@jodh` |
+| Tim Zhang | [Tim-0731-Hzt] | `@Tim Zhang` |
 
 [alexlee-23]: https://github.com/alexlee-23
 [bradenrayhorn]: https://github.com/bradenrayhorn
