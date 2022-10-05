@@ -21,6 +21,7 @@ Mentors: [fidencio] [jodh-intel]
 Students:
 
 - [alexlee-23]
+- [DabinJang96]
 - [junyitang2-cyber]
 - [tzy15368]
 - [Wu-Zhenhuan]
@@ -33,6 +34,7 @@ Mentors:
 
 [alexlee-23]: https://github.com/alexlee-23
 [bradenrayhorn]: https://github.com/bradenrayhorn
+[DabinJang96]: https://github.com/DabinJang96
 [fidencio]: https://github.com/fidencio
 [garrettmahin]: https://github.com/garrettmahin
 [glyphek]: https://github.com/glyphek
