@@ -1,7 +1,7 @@
 Program | Duration | Number of students | Hours of dedication (students) |
 -|-|-|-|
 [NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2022 | 4-6 Students in their last year of university | 4-6 hours a week/student |
-[Boston University Fundamentals of Cloud Computing Class](https://www.bu.edu/academics/eng/courses/eng-ec-528/) | September- December | 4-6 Students | 4-6 hours a week/student |
+[Boston University Fundamentals of Cloud Computing Class](https://www.bu.edu/academics/eng/courses/eng-ec-528/) | September - December | 4-6 Students | 4-6 hours a week/student |
 [Outreachy](https://www.outreachy.org/) | 1st Rotation, May - August; 2nd Rotation, December - March | 1 Intern | 40 hours a week |
 [Google Summer of Code](https://summerofcode.withgoogle.com/) | April - August | 1-4 Interns | 40 hours a week |
 [Google Season of Docs](https://developers.google.com/season-of-docs) | April - November | 1 Intern | 5-30 hours a week |
@@ -16,9 +16,30 @@ Students: [bradenrayhorn] [garrettmahin] [glyphek] [Shensd]
 
 Mentors: [fidencio] [jodh-intel]
 
+# Boston University 2022
+
+Students:
+
+- [alexlee-23]
+- [junyitang2-cyber]
+- [tzy15368]
+- [Wu-Zhenhuan]
+
+Mentors:
+
+- [jodh-intel]
+- [studychao]
+- [Tim-0731-Hzt]
+
+[alexlee-23]: https://github.com/alexlee-23
 [bradenrayhorn]: https://github.com/bradenrayhorn
 [fidencio]: https://github.com/fidencio
 [garrettmahin]: https://github.com/garrettmahin
 [glyphek]: https://github.com/glyphek
 [jodh-intel]: https://github.com/jodh-intel
+[junyitang2-cyber]: https://github.com/junyitang2-cyber
 [Shensd]: https://github.com/Shensd
+[studychao]: https://github.com/studychao
+[Tim-0731-Hzt]: https://github.com/Tim-0731-Hzt
+[tzy15368]: https://github.com/tzy15368
+[Wu-Zhenhuan]: https://github.com/Wu-Zhenhuan
