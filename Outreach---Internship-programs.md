@@ -18,6 +18,8 @@ Mentors: [fidencio] [jodh-intel]
 
 # Boston University 2022
 
+Coordinator: Treva N. Williams <treva@openinfra.dev> (Slack: `@trilliams`).
+
 Students:
 
 | Name | GitHub ID | Slack ID |
@@ -35,6 +37,7 @@ Mentors:
 | Chao Wu | [studychao] | `@Chao Wu` |
 | James Hunt | [jodh-intel] | `@jodh` |
 | Tim Zhang | [Tim-0731-Hzt] | `@Tim Zhang` |
+
 
 [alexlee-23]: https://github.com/alexlee-23
 [bradenrayhorn]: https://github.com/bradenrayhorn
