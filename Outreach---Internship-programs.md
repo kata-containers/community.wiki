@@ -28,7 +28,7 @@ Students:
 | Dabin Jang | [DabinJang96] | `@Dabin Jang` |
 | | [junyitang2-cyber] | | 
 | Tingzhou Yuan | [tzy15368] | `@Tingzhou Yuan` |
-| | [Wu-Zhenhuan] | `@Zhenhuan Wu` |
+| Zhenhuan Wu | [Wu-Zhenhuan] | `@Zhenhuan Wu` |
 
 Mentors:
 
