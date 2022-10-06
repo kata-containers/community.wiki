@@ -18,7 +18,7 @@ Mentors: [fidencio] [jodh-intel]
 
 # Boston University 2022
 
-Coordinator: Treva N. Williams <treva@openinfra.dev> (Slack: `@trilliams`).
+Coordinator: Treva N. Williams <treva@openinfra.dev> (GitHub: [OGtrilliams], Slack: `@trilliams`).
 
 Students:
 
@@ -47,6 +47,7 @@ Mentors:
 [glyphek]: https://github.com/glyphek
 [jodh-intel]: https://github.com/jodh-intel
 [junyitang2-cyber]: https://github.com/junyitang2-cyber
+[OGtrilliams]: https://github.com/OGtrilliams
 [Shensd]: https://github.com/Shensd
 [studychao]: https://github.com/studychao
 [Tim-0731-Hzt]: https://github.com/Tim-0731-Hzt
