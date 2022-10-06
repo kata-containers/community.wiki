@@ -26,7 +26,7 @@ Students:
 |-|-|-|
 | Alex Lee | [alexlee-23] | `@Alex Lee` |
 | Dabin Jang | [DabinJang96] | `@Dabin Jang` |
-| | [junyitang2-cyber] | | 
+| Junyi Tang | [junyitang2-cyber] | | 
 | Tingzhou Yuan | [tzy15368] | `@Tingzhou Yuan` |
 | Zhenhuan Wu | [Wu-Zhenhuan] | `@Zhenhuan Wu` |
 
