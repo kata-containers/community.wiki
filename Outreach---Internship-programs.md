@@ -20,7 +20,9 @@ Mentors: [fidencio] [jodh-intel]
 
 Coordinator: Treva N. Williams <treva@openinfra.dev> (GitHub: [OGtrilliams], Slack: `@trilliams`).
 
-Students:
+Etherpad: https://etherpad.opendev.org/p/BU22-kata-containers
+
+## Students
 
 | Name | GitHub ID | Slack ID |
 |-|-|-|
@@ -30,7 +32,7 @@ Students:
 | Tingzhou Yuan | [tzy15368] | `@Tingzhou Yuan` |
 | Zhenhuan Wu | [Wu-Zhenhuan] | `@Zhenhuan Wu` |
 
-Mentors:
+## Mentors
 
 | Name | GitHub ID | Slack ID |
 |-|-|-|
