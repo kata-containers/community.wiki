@@ -22,6 +22,8 @@ Coordinator: Treva N. Williams <treva@openinfra.dev> (GitHub: [OGtrilliams], Sla
 
 Etherpad: https://etherpad.opendev.org/p/BU22-kata-containers
 
+GitHub project: https://github.com/orgs/kata-containers/projects/35
+
 ## Students
 
 | Name | GitHub ID | Slack ID |
