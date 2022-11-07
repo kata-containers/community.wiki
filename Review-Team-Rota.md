@@ -65,32 +65,30 @@ The Rota is divided into three main regions of the world, the aim being to try a
 
 | YYYY-MM-DD |      APAC               |              EMEA               |          AMER                     | Notes
 | ---------- | ----------------------- | ------------------------------- | --------------------------------- |--------
-| 2022-05-09 | [bergwolf] [amshinde]   |                                 |                                   |   |
-| 2022-05-16 | [liubin]                |  [gkurz]                        | [egernst]                         |   |
-| 2022-05-23 | [fupan]                 | [c3d]                           |                                   |   |
-| 2022-05-30 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
-| 2022-06-06 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
-| 2022-06-13 | [bergwolf] [amshinde]   |                                 |                                   |   |
-| 2022-06-20 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2022-06-27 | [fupan]                 | [c3d]                           |                                   |   |
-| 2022-07-04 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
-| 2022-07-11 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
-| 2022-07-18 | [bergwolf] [amshinde]   |                                 |                                   |   |
-| 2022-07-25 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2022-08-01 | [fupan]                 | [c3d]                           |                                   |   |
-| 2022-08-08 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
-| 2022-08-15 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
-| 2022-08-22 | [bergwolf] [amshinde]   |                                 |                                   |   |
-| 2022-08-29 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2022-09-05 | [fupan]                 | [c3d]                           | [fengwang666]                     |   |
-| 2022-09-12 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
-| 2022-09-19 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
-| 2022-09-26 | [bergwolf] [amshinde]   |                                 |                                   |   |
-| 2022-10-03 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2022-10-10 | [fupan]                 | [c3d]                           | [fengwang666]                     |   |
-| 2022-10-17 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
-| 2022-10-24 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
-| 2022-10-31 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2022-11-07 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2022-11-14 | [fupan]                 | [c3d]                           |                                   |   |
+| 2022-11-21 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2022-11-28 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2022-12-05 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2022-12-12 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2022-12-19 | [fupan]                 | [c3d]                           |                                   |   |
+| 2022-12-26 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2023-01-02 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2023-01-09 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2023-01-16 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2023-01-23 | [fupan]                 | [c3d]                           |                                   |   |
+| 2023-01-30 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2023-02-06 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2023-02-13 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2023-02-20 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2023-02-27 | [fupan]                 | [c3d]                           |                                   |   |
+| 2023-03-06 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2023-03-13 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2023-03-20 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2023-03-27 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2023-04-03 | [fupan]                 | [c3d]                           |                                   |   |
+| 2023-04-10 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2023-04-17 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
