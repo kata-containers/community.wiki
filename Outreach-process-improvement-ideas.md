@@ -1,0 +1,39 @@
+## Overview
+
+This page is designed to capture feedback on ways to improve the [Kata Containers Outreach process](Outreach---Internship-programs).
+
+## Ideas
+
+| Idea | Detail |
+|-|-|
+| Put students into groups of 2-3 | Helps students break the problem down and work collaboratively to solve it. |
+| Use planning poker to size and scope out work items | Extremely powerful method to shake out problems, misunderstandings and make "SMART" plans. |
+| Always start by making each group raise a "one line" PR | A trivial change helps students undestand process and community. |
+| Have two meetings per week rather than one | Ensures process stays on track. |
+
+## Assumptions
+
+Students have familiarity with:
+
+- Linux and are comfortable working on the command line / in a terminal environment.
+- An editor for coding (such as vim, emacs, VS).
+- The Git version control system.
+
+## Approximate timescales
+
+| Task | Approximate **minimum** time required |
+|-|-|
+| Learn rust | **Atleast** 4 weeks |
+| Size each teams task | 1 hour (aka 1 meeting) |
+| Learn about Kata (application, environment, community, process and "first PR") | 2 weeks |
+| Coding time | Ideally atleast 4 weeks |
+
+The timings above suggest a _minimum_ outreach project duration of ~12 weeks / 3 months.
+
+## Other considerations
+
+- Term dates.
+- Other committments (exams, _etc_).
+- Do any public or personal holidays impact schedule?
+- Availability of / access to hardware.
+- Linux skills?
