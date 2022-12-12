@@ -19,6 +19,16 @@ Students have familiarity with:
 - An editor for coding (such as vim, emacs, VS).
 - The Git version control system.
 
+## Goals
+
+A generic list of goals:
+
+- Have fun!
+- Learn about Kata.
+- Become more proficient in programming (rust, golang, shell, _etc_).
+- Participate in the Kata community.
+- Make some direct contributions to the Kata community by raising some PRs.
+
 ## Approximate timescales
 
 | Task | Approximate **minimum** time required |
