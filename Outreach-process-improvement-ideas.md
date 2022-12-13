@@ -27,7 +27,7 @@ A generic list of goals:
 - Learn about Kata.
 - Become more proficient in programming (rust, golang, shell, _etc_).
 - Participate in the Kata community.
-- Make some direct contributions to the Kata community by raising some PRs.
+- Make some direct contributions to the Kata Containers and/or the community by raising an agreed number of PRs.
 
 ## Approximate timescales
 
