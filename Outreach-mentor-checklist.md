@@ -20,6 +20,7 @@ bound by the "mentors golden rule":
 | week 1 | team | required | Add contact details for all students to the [outreach wiki page](Outreach---Internship-programs) | GitHub user and Slack usernames only |
 | week 1 | team | required | Arrange a weekly meeting (Zoom / MS Teams) at a suitable time for all students |
 | week 1 | team | required | Talk students through the [student checklist](Outreach-student-checklist) | Identify students without required skills |
+| week 1 | team | required | Ask each student what they particularly want to get out of the project | |
 | week 2 | code | required | Ensure students have installed rust | Any problems? |
 | week 2 | code | required | Ensure students have installed Kata and created a Kata container | Any problems? |
 | week 2 | code | required | Discuss progress learning rust | Students should have _attempted_ to write some rust code by this stage |
