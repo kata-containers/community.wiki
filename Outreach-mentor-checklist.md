@@ -22,6 +22,7 @@ bound by the "mentors golden rule":
 | week 1 | team | required | Talk students through the [student checklist](Outreach-student-checklist) | Identify students without required skills |
 | week 1 | team | required | Ask each student what they particularly want to get out of the project | |
 | week 1 | team | recommended | Identify any upcoming public/personal holidays, exam weeks, end of term travel, _etc_ | |
+| week 1 | team | essential | Work with students and teacher/professors to identify [SMART task(s)](https://en.wikipedia.org/wiki/SMART_criteria) for each student or group of students | |
 | week 2 | code | required | Ensure students have installed rust | Any problems? |
 | week 2 | code | required | Ensure students have installed Kata and created a Kata container | Any problems? |
 | week 2 | code | required | Discuss progress learning rust | Students should have _attempted_ to write some rust code by this stage |
