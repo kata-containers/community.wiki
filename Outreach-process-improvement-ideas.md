@@ -6,7 +6,7 @@ This page is designed to capture feedback on ways to improve the [Kata Container
 
 | Idea | Detail |
 |-|-|
-| Put students into groups of 2-3 | Helps students break the problem down and work collaboratively to solve it. |
+| Put students into groups of 2-3 | Helps students break the problem down and work collaboratively to solve it. Also encourages communication between students. |
 | Consider using [planning poker](https://en.wikipedia.org/wiki/Planning_poker) to size and scope out work items | Extremely powerful method to shake out problems, misunderstandings and make "SMART" plans. |
 | Always start by making each group raise a "one line" PR | A trivial change helps students undestand process and community. |
 | Have two meetings per week rather than one | Ensures process stays on track. |
