@@ -1,12 +1,36 @@
 ## Overview
 
-This page lists some initial tasks that Kata Containers outreach
-students should consider performing early on in the process.
+This page lists some initial tasks that Kata Containers outreach students should consider performing early on in the process.
+
+### Advice
+
+Before we continue, let's pause for a classic quote from the cover of the Hitchhiker's Guide to the Galaxy...
+
+```
+🔴🔴🔴🔴⚪⚪  ⚪🔴🔴🔴🔴🔴⚪  🔴⚪⚪⚪⚪⚪🔴  ⚪🔴🔴🔴  🔴🔴🔴🔴🔴🔴🔴
+🔴⚪⚪⚪🔴⚪  🔴⚪⚪⚪⚪⚪🔴  🔴🔴⚪⚪⚪⚪🔴  ⚪🔴🔴🔴  ⚪⚪⚪🔴⚪⚪⚪
+🔴⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪⚪🔴  🔴⚪🔴⚪⚪⚪🔴  ⚪⚪⚪🔴  ⚪⚪⚪🔴⚪⚪⚪
+🔴⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪🔴⚪⚪🔴  ⚪⚪🔴⚪  ⚪⚪⚪🔴⚪⚪⚪
+🔴⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪⚪🔴⚪🔴  ⚪⚪⚪⚪  ⚪⚪⚪🔴⚪⚪⚪
+🔴⚪⚪⚪🔴⚪  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪🔴🔴  ⚪⚪⚪⚪  ⚪⚪⚪🔴⚪⚪⚪
+🔴🔴🔴🔴⚪⚪  ⚪🔴🔴🔴🔴🔴⚪  🔴⚪⚪⚪⚪⚪🔴  ⚪⚪⚪⚪  ⚪⚪⚪🔴⚪⚪⚪
+
+🔴🔴🔴🔴🔴🔴  ⚪⚪⚪🔴⚪⚪⚪  🔴⚪⚪⚪⚪⚪🔴  🔴🔴🔴  ⚪🔴🔴🔴🔴⚪
+🔴⚪⚪⚪⚪🔴  ⚪⚪🔴⚪🔴⚪⚪  🔴🔴⚪⚪⚪⚪🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪🔴
+🔴⚪⚪⚪⚪🔴  ⚪🔴⚪⚪⚪🔴⚪  🔴⚪🔴⚪⚪⚪🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪⚪
+🔴🔴🔴🔴🔴🔴  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪🔴⚪⚪🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪⚪
+🔴⚪⚪⚪⚪⚪  🔴🔴🔴🔴🔴🔴🔴  🔴⚪⚪⚪🔴⚪🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪⚪
+🔴⚪⚪⚪⚪⚪  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪🔴🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪🔴
+🔴⚪⚪⚪⚪⚪  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪⚪🔴  🔴🔴🔴  ⚪🔴🔴🔴🔴⚪
+```
+
+Please continue to refer to this advice whilst reading through the remainder of this document :smile:
+
+Ok? Let's do this!
 
 ### The Golden Rule
 
-By participating in a Kata Containers Outreach project you agree to be
-bound by the "golden rule":
+By participating in a Kata Containers Outreach project you agree to be bound by the "Golden Rule":
 
 > **Golden Rule:** If in doubt, ask a mentor!
 
@@ -51,26 +75,6 @@ successful outreach project.
 The table below shows a list of preparatory tasks you should consider
 attempting.
 
-Firstly, quoting from the cover of the Hitchhiker's Guide to the Galaxy...
-
-```
-🔴🔴🔴🔴⚪⚪  ⚪🔴🔴🔴🔴🔴⚪  🔴⚪⚪⚪⚪⚪🔴  ⚪🔴🔴🔴  🔴🔴🔴🔴🔴🔴🔴
-🔴⚪⚪⚪🔴⚪  🔴⚪⚪⚪⚪⚪🔴  🔴🔴⚪⚪⚪⚪🔴  ⚪🔴🔴🔴  ⚪⚪⚪🔴⚪⚪⚪
-🔴⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪⚪🔴  🔴⚪🔴⚪⚪⚪🔴  ⚪⚪⚪🔴  ⚪⚪⚪🔴⚪⚪⚪
-🔴⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪🔴⚪⚪🔴  ⚪⚪🔴⚪  ⚪⚪⚪🔴⚪⚪⚪
-🔴⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪⚪🔴⚪🔴  ⚪⚪⚪⚪  ⚪⚪⚪🔴⚪⚪⚪
-🔴⚪⚪⚪🔴⚪  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪🔴🔴  ⚪⚪⚪⚪  ⚪⚪⚪🔴⚪⚪⚪
-🔴🔴🔴🔴⚪⚪  ⚪🔴🔴🔴🔴🔴⚪  🔴⚪⚪⚪⚪⚪🔴  ⚪⚪⚪⚪  ⚪⚪⚪🔴⚪⚪⚪
-
-🔴🔴🔴🔴🔴🔴  ⚪⚪⚪🔴⚪⚪⚪  🔴⚪⚪⚪⚪⚪🔴  🔴🔴🔴  ⚪🔴🔴🔴🔴⚪
-🔴⚪⚪⚪⚪🔴  ⚪⚪🔴⚪🔴⚪⚪  🔴🔴⚪⚪⚪⚪🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪🔴
-🔴⚪⚪⚪⚪🔴  ⚪🔴⚪⚪⚪🔴⚪  🔴⚪🔴⚪⚪⚪🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪⚪
-🔴🔴🔴🔴🔴🔴  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪🔴⚪⚪🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪⚪
-🔴⚪⚪⚪⚪⚪  🔴🔴🔴🔴🔴🔴🔴  🔴⚪⚪⚪🔴⚪🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪⚪
-🔴⚪⚪⚪⚪⚪  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪🔴🔴  ⚪🔴⚪  🔴⚪⚪⚪⚪🔴
-🔴⚪⚪⚪⚪⚪  🔴⚪⚪⚪⚪⚪🔴  🔴⚪⚪⚪⚪⚪🔴  🔴🔴🔴  ⚪🔴🔴🔴🔴⚪
-```
-
 Not all these tasks are required and they certainly don't all need to
 be completed simultaneously!
 
@@ -96,3 +100,13 @@ be completed simultaneously!
 Key:
 
 - `(*)`: Day 1? Seriously? Yes! :smile:
+
+
+## Final thoughts
+
+How are you feeling?
+
+- Good: Great! :smile:
+- Not so good:
+  - goto [Advice](#advice).
+  - If that doesn't help, goto [The Golden Rule](#the-golden-rule).
