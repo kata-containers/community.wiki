@@ -18,11 +18,13 @@
 | Juaniaga (Jenny) Okugas | |
 | Maxwell Wendlandt | |
 
-## Mentors
+## Community Contacts
 
-| Name | GitHub ID | Slack ID | email |
-|-|-|-|-|
-| James Hunt | [jodh-intel] | `@jodh` | [james.o.hunt@intel.com](mailto:james.o.hunt@intel.com) |
+| Name | Role | GitHub ID | Slack ID | email |
+|-|-|-|-|-|
+| Treva N. Williams | Coordinator | [OGtrilliams] | `@trilliams` |
+| James Hunt | Mentor | [jodh-intel] | `@jodh` | [james.o.hunt@intel.com](mailto:james.o.hunt@intel.com) |
+
 
 # Boston University 2022
 
