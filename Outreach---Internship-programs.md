@@ -20,9 +20,9 @@
 
 ## Mentors
 
-| Name | GitHub ID | Slack ID |
-|-|-|-|
-| James Hunt | [jodh-intel] | `@jodh` |
+| Name | GitHub ID | Slack ID | email |
+|-|-|-|-|
+| James Hunt | [jodh-intel] | `@jodh` | [james.o.hunt@intel.com](mailto:james.o.hunt@intel.com) |
 
 # Boston University 2022
 
