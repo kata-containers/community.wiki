@@ -9,6 +9,8 @@
 
 # NDSU Capstone Class (January - May 2023)
 
+- [GitHub project](https://github.com/orgs/kata-containers/projects/36/views/1)
+
 ## Students
 
 | Name | GitHub ID | Slack ID |
