@@ -18,7 +18,7 @@
 | Alec Pemberton | | |
 | Gabriel (Gabe) Venberg | [gabevenberg] | `@Gabe Venberg` |
 | Juaniaga (Jenny) Okugas | [tg5788re] | `@Juanaiga Okugas` |
-| Maxwell Wendlandt | | |
+| Maxwell Wendlandt | [Toreseen] | `@Maxwell Wendlandt` |
 
 ## Community Contacts
 
@@ -75,6 +75,7 @@ Mentors: [fidencio] [jodh-intel]
 [junyitang2-cyber]: https://github.com/junyitang2-cyber
 [OGtrilliams]: https://github.com/OGtrilliams
 [Shensd]: https://github.com/Shensd
+[Toreseen]: https://github.com/Toreseen
 [studychao]: https://github.com/studychao
 [Tim-0731-Hzt]: https://github.com/Tim-0731-Hzt
 [tg5788re]: https://github.com/tg5788re
