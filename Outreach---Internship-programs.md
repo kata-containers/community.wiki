@@ -16,7 +16,7 @@
 | Name | GitHub ID | Slack ID |
 |-|-|-|
 | Alec Pemberton | | |
-| Gabriel Venberg | [gabevenberg] | `@Gabe Venberg` |
+| Gabriel (Gabe) Venberg | [gabevenberg] | `@Gabe Venberg` |
 | Juaniaga (Jenny) Okugas | [tg5788re] | `@Juanaiga Okugas` |
 | Maxwell Wendlandt | | |
 
