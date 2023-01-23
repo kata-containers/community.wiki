@@ -15,10 +15,10 @@
 
 | Name | GitHub ID | Slack ID |
 |-|-|-|
-| Alec Pemberton | |
-| Gabriel Venberg | |
-| Juaniaga (Jenny) Okugas | |
-| Maxwell Wendlandt | |
+| Alec Pemberton | | |
+| Gabriel Venberg | [gabevenberg] | `@Gabe Venberg` |
+| Juaniaga (Jenny) Okugas | [tg5788re] | `@Juanaiga Okugas` |
+| Maxwell Wendlandt | | |
 
 ## Community Contacts
 
@@ -69,6 +69,7 @@ Mentors: [fidencio] [jodh-intel]
 [DabinJang96]: https://github.com/DabinJang96
 [fidencio]: https://github.com/fidencio
 [garrettmahin]: https://github.com/garrettmahin
+[gabevenberg]: https://github.com/gabevenberg
 [glyphek]: https://github.com/glyphek
 [jodh-intel]: https://github.com/jodh-intel
 [junyitang2-cyber]: https://github.com/junyitang2-cyber
@@ -76,5 +77,6 @@ Mentors: [fidencio] [jodh-intel]
 [Shensd]: https://github.com/Shensd
 [studychao]: https://github.com/studychao
 [Tim-0731-Hzt]: https://github.com/Tim-0731-Hzt
+[tg5788re]: https://github.com/tg5788re
 [tzy15368]: https://github.com/tzy15368
 [Wu-Zhenhuan]: https://github.com/Wu-Zhenhuan
