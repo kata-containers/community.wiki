@@ -88,8 +88,8 @@ be completed simultaneously!
 | week 1 | environment | strongly recommended | Ensure you have a backup strategy for your development environment | This could be as simple as `git push` |
 | week 1 ideally | install | required | Learn how to [install Kata](https://github.com/kata-containers/kata-containers/blob/main/docs/install/README.md) | Create a Kata container using containerd |
 | week 1 ideally| project | recommended | Found a problem? | Please [raise a GitHub issue!](https://github.com/kata-containers/kata-containers/issues/new/choose) :smile: |
-| before raising a PR | docs | recommended | Read the Kata [contributing guide](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md) | Skim and refer back as necessary |
 | week 1 | setup | recommended | [Join the Kata community](https://github.com/kata-containers/community/tree/main#join-us) | Join all channels if possible |
+| before raising a PR | docs | recommended | Read the Kata [contributing guide](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md) | Skim and refer back as necessary |
 | first 2 weeks ideally | contribute | :warning: **very strongly recommended** :warning: | **Raise a "one liner" PR** | Even a one letter typo PR is good. This will help you ensure git is configured correctly, and give you contact with the community via the PR reviewers. Plus it will help you understand our CI systems and the checks performed on all PRs, which will save you a lot of time later. |
 | any time | familiarise | recommended | ["Lurk" in the Kata Architecture Committee meeting](https://github.com/kata-containers/community/tree/main#architecture-committee-meetings) | Just listen in, or participate |
 | any time | familiarise | recommended | Look at our [project glossary](https://github.com/kata-containers/kata-containers/wiki/Glossary) | Feel free to update as necessary |
