@@ -9,7 +9,7 @@ bound by the "mentors golden rule":
 
 > **Mentors Golden Rule:**
 >
-> Keep asking the students if they need help, and if they do help
+> Keep asking the students if they need help, and if they do, help
 > them!
 
 ### Tasks
