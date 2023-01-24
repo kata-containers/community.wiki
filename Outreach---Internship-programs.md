@@ -28,7 +28,7 @@
 | Name | Location | Role | GitHub ID | Slack ID | email | Fastest contact method |
 |-|-|-|-|-|-|-|
 | Treva N. Williams | East Coast US | Coordinator | [OGtrilliams] | `@trilliams` | |
-| James Hunt | UK | Mentor | [jodh-intel] | `@jodh` | [james.o.hunt@intel.com](mailto:james.o.hunt@intel.com) | mail (or a direct `@jodh-intel` ping from GitHub! ;), then Slack |
+| James Hunt | UK | [Mentor][mentor] | [jodh-intel] | `@jodh` | [james.o.hunt@intel.com](mailto:james.o.hunt@intel.com) | mail (or a direct `@jodh-intel` ping from GitHub! ;), then Slack |
 
 
 # Boston University 2022
@@ -85,3 +85,5 @@ Mentors: [fidencio] [jodh-intel]
 [tg5788re]: https://github.com/tg5788re
 [tzy15368]: https://github.com/tzy15368
 [Wu-Zhenhuan]: https://github.com/Wu-Zhenhuan
+
+[mentor]: https://github.com/kata-containers/community/wiki/Outreach-mentor-checklist
