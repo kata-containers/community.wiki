@@ -34,9 +34,9 @@ bound by the "mentors golden rule":
 General agenda:
 
 - Any opens/problems/concerns/worries?
-- Round robin "status update" from each student
-  - What they've achieved.
-  - Any problems?
+- Round robin "status update" from each student:
+  - Achievements since the last meeting? Ideally "yes" :smile:
+  - Any problems? **Note:** This should **always** be "yes" as we'd like to understand the issues faces and how they overcame them! Plus, it encourages the students to talk about (minor) issues as it will hopefully encourage them to raise any big issues later!
 - Discuss plan for next meeting.
 - Offer to present to students on particular topics of interest.
 
