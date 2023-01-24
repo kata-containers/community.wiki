@@ -28,7 +28,7 @@
 | Name / mail | Location | Timezone | Role | GitHub ID | Slack ID | Fastest contact method |
 |-|-|-|-|-|-|-|
 | Treva N. Williams | East Coast US | EST | Coordinator | [OGtrilliams] | `@trilliams` | Slack |
-| [James Hunt](mailto:james.o.hunt@intel.com) | UK | GMT / UTC | [Mentor][mentor] | [jodh-intel] | `@jodh` | mail (or ping from GitHub),<br/>then Slack |
+| [James Hunt](mailto:james.o.hunt@intel.com) | UK | GMT / UTC | [Mentor][mentor] | [jodh-intel] | `@jodh` | mail (or GitHub ping),<br/>then Slack |
 
 # Boston University 2022
 
