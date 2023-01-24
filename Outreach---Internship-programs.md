@@ -15,7 +15,7 @@
 
 | Name | GitHub ID | Slack ID |
 |-|-|-|
-| Alec Pemberton | | |
+| Alec Pemberton | [pembek01] | `@Alec Pemberton` |
 | Gabriel (Gabe) Venberg | [gabevenberg] | `@Gabe Venberg` |
 | Juaniaga (Jenny) Okugas | [tg5788re] | `@Juanaiga Okugas` |
 | Maxwell Wendlandt | [Toreseen] | `@Maxwell Wendlandt` |
@@ -64,6 +64,7 @@ Students: [bradenrayhorn] [garrettmahin] [glyphek] [Shensd]
 
 Mentors: [fidencio] [jodh-intel]
 
+[pembek01]: https://github.com/pembek01
 [alexlee-23]: https://github.com/alexlee-23
 [bradenrayhorn]: https://github.com/bradenrayhorn
 [DabinJang96]: https://github.com/DabinJang96
