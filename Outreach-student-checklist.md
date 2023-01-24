@@ -83,7 +83,7 @@ be completed simultaneously!
 | :warning: day 1 | environment | required | Install rust toolchain | https://www.rust-lang.org/tools/install or distro-packaged version |
 | :warning: day 1! `(*)` | code | **very strongly recommended** | Start reading and writing rust _from day 1_ | Start reading ["the rust book"](https://doc.rust-lang.org/book) and write that `"hello, world!"` program asap! |
 | week 1 | project | required | Agree to our [code of conduct](https://github.com/kata-containers/community/blob/main/CODE_OF_CONDUCT.md) | |
-| week 1 | environment | required | Setup a Linux development environment (Ubuntu, Fedora, _etc_) | Alternatively create a [GitHub codespace environment](https://github.com/features/codespaces) |
+| week 1 | environment | required | Setup a Linux development environment (Ubuntu, Fedora, _etc_) | You can use a [GitHub codespace environment](https://github.com/features/codespaces) for basic compilation, but you **cannot** run a Kata Container in that environment. |
 | week 1 | read | strongly recommended | Read the [project overview and onboarding presentation](https://katacontainers.io/learn) |
 | week 1 | environment | strongly recommended | Ensure you have a backup strategy for your development environment | This could be as simple as `git push` |
 | week 1 ideally | install | required | Learn how to [install Kata](https://github.com/kata-containers/kata-containers/blob/main/docs/install/README.md) | Create a Kata container using containerd |
