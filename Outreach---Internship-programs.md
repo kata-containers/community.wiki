@@ -16,12 +16,12 @@
 
 ## Students
 
-| Name | GitHub ID | Slack ID |
-|-|-|-|
-| Alec Pemberton | [pembek01] | `@Alec Pemberton` |
-| Gabriel (Gabe) Venberg | [gabevenberg] | `@Gabe Venberg` |
-| Juaniaga (Jenny) Okugas | [tg5788re] | `@Juanaiga Okugas` |
-| Maxwell Wendlandt | [Toreseen] | `@Maxwell Wendlandt` |
+| Name | GitHub ID | Slack ID | Notes |
+|-|-|-|-|
+| Alec Pemberton | [pembek01] | `@Alec Pemberton` | Scrum Master |
+| Gabriel (Gabe) Venberg | [gabevenberg] | `@Gabe Venberg` | |
+| Juaniaga (Jenny) Okugas | [tg5788re] | `@Juanaiga Okugas` | |
+| Maxwell Wendlandt | [Toreseen] | `@Maxwell Wendlandt` | |
 
 ## Community Contacts
 
