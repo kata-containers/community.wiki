@@ -60,7 +60,7 @@ successful outreach project.
 | tooling | essential | Familiarity with the [`git` version control system](https://git-scm.com) |
 | environment | essential | Familiarity with the Linux command line | General concepts and the `bash` shell |
 | skills | essential | Experience in at least one programming language | C/C++, Java, Python, _etc_ |
-| hardware | essential | Permanent access to a Linux environment for development and testing | VPS systems should have sufficient memory to run Kata! ;) |
+| hardware | essential | Permanent access to a Linux environment for development and testing | VPS systems should have support for virtualisation (Linux kernel KVM support), and have sufficient RAM memory for all students to run Kata simultaneously ;) |
 | learn | helpful | Familiarity with [the markdown document format](https://en.wikipedia.org/wiki/Markdown) | All Kata docs are written in the [GitHub flavoured markdown variant](https://github.github.com/gfm) |
 | tooling | recommended | Understand the implications of copying text files between Linux and Windows / Mac system (hint: line endings) | Only applies if you are not using a Linux environment for development |
 | project | recommended | Familiarity with "containers" and differences to VMs (virtual machines) | Have you used docker, containerd? QEMU, VirtualBox, VMware, Parallels, _etc_? |
