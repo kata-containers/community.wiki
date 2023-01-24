@@ -96,6 +96,7 @@ be completed simultaneously!
 | any time | familiarise | recommended | Look over our [main repository](https://github.com/kata-containers/kata-containers) | |
 | any time | familiarise | optional | Look over our [tests repository](https://github.com/kata-containers/tests) | May be of interest, but most outreach test work will be unit testing (in the main repository) |
 | any time | familiarise | recommended | Read the Kata design docs ([current gen](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture) and [next gen](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture_3.0)) |
+| any time | project | desirable | Please add to [the suggestions page](Outreach-process-improvement-ideas) | This could help you all now and will benefit future outreach projects! |
 
 Key:
 
