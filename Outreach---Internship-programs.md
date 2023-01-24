@@ -25,10 +25,10 @@
 
 ## Community Contacts
 
-| Name | Location | Role | GitHub ID | Slack ID | email | Fastest contact method |
-|-|-|-|-|-|-|-|
-| Treva N. Williams | East Coast US | Coordinator | [OGtrilliams] | `@trilliams` | |
-| James Hunt | UK | [Mentor][mentor] | [jodh-intel] | `@jodh` | [james.o.hunt@intel.com](mailto:james.o.hunt@intel.com) | mail (or a direct `@jodh-intel` ping from GitHub! ;), then Slack |
+| Name | Location | Timezone | Role | GitHub ID | Slack ID | email | Fastest contact method |
+|-|-|-|-|-|-|-|-|
+| Treva N. Williams | East Coast US | EST | Coordinator | [OGtrilliams] | `@trilliams` | |
+| James Hunt | UK | GMT/UTC | [Mentor][mentor] | [jodh-intel] | `@jodh` | [james.o.hunt@intel.com](mailto:james.o.hunt@intel.com) | mail (or a direct `@jodh-intel` ping from GitHub! ;), then Slack |
 
 
 # Boston University 2022
