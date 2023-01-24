@@ -9,7 +9,10 @@
 
 # NDSU Capstone Class (January - May 2023)
 
-- [GitHub project](https://github.com/orgs/kata-containers/projects/36/views/1)
+## Resources
+
+- [GitHub project for tracking work progress](https://github.com/orgs/kata-containers/projects/36/views/1)
+- [Etherpad](https://etherpad.opendev.org/p/NDSU-mentorlist-2023)
 
 ## Students
 
