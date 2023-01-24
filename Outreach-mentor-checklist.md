@@ -4,7 +4,7 @@ This page lists some of the tasks a Kata Containers outreach mentor should under
 
 ### Mentors Golden Rule
 
-By participating in a Kata Containers Outreach project you agree to be
+By participating in a [Kata Containers Outreach project](Outreach---Internship-programs) you agree to be
 bound by the "mentors golden rule":
 
 > **Mentors Golden Rule:**
