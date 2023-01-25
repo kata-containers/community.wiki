@@ -126,8 +126,13 @@ virtualisation_ must also be enabled.
 | Linux VPS (cloud system) | yes | **maybe** | varies | **May disallow VMs!** [[2]] | 4G / user | 3G / user | 1 / user | Depends on system spec & available CPU features |
 | GitHub Codespace (a VPS) | yes | **no** | ok | Cannot run VMS | 4G | 16G | 2 | **Cannot run a Kata Container**. Figures are actual values |
 
-[1]: You may need to enable virtualisation in the BIOS / setup menu.
-[2]: A VPS needs to allow virtualisation (and possibly nested virtualisation) to be usable. Not all cloud providers offer virtualisation support.
+Key:
+
+- [1]: You may need to enable virtualisation in the BIOS / setup menu.
+
+- [2]: A VPS needs to allow virtualisation (and possibly nested
+  virtualisation) to be usable. Not all cloud providers offer
+  virtualisation support.
 
 #### Setup steps
 
@@ -167,8 +172,6 @@ summarises why:
 | Run a Kata Container | memory | |
 | Rust compiler | CPU, memory, disk | |
 | Editor with LSP support | CPU, memory, disk | | LSP runs a separate rust build "in the background" |
-
-
 
 ## Final thoughts
 
