@@ -102,6 +102,73 @@ Key:
 
 - `(*)`: Day 1? Seriously? Yes! :smile:
 
+### Linux development and test environment
+
+You will all need permanent access (for the duration of the project)
+to a Linux system with the rust toolchain installed. The system
+**must** have virtualisation enabled to allow you to create Virtual
+Machines (VMs). If the environment itself is virtualised, _nested
+virtualisation_ must also be enabled.
+
+#### System specification
+
+> **Note:**
+>
+> The figures in the table below are approximate **minimum** values,
+> except for GitHub Codespace which shows actual values, correct at the
+> time of writing.
+
+| System | Usable for development? | Can run Kata? | Performance | Virtualisation | memory (RAM) | Disk space | CPU | Notes |
+|-|-|-|-|-|-|-|-|-|
+| "Bare metal" Linux server (a physical computer) | yes | yes | best | [[1]] | 4G / user | 3G / user | 1 / user |
+| Personal Linux system | yes | yes | good | [[1]] | 4G | 3G | 1 |
+| Personal non-Linux system | yes | **maybe** | ok | [[1]]. Nested virtualisation performance overhead | 4G | 3G | 1 | Need to install Linux in a VM first |
+| Linux VPS (cloud system) | yes | **maybe** | varies | **May disallow VMs!** [[2]] | 4G / user | 3G / user | 1 / user | Depends on system spec & available CPU features |
+| GitHub Codespace (a VPS) | yes | **no** | ok | Cannot run VMS | 4G | 16G | 2 | **Cannot run a Kata Container**. Figures are actual values |
+
+[1]: You may need to enable virtualisation in the BIOS / setup menu.
+[2]: A VPS needs to allow virtualisation (and possibly nested virtualisation) to be usable. Not all cloud providers offer virtualisation support.
+
+#### Setup steps
+
+- [Install Kata Containers](https://github.com/kata-containers/kata-containers/tree/main/docs/install)
+
+- [Check if the system is capable of running Kata Containers](https://github.com/kata-containers/kata-containers#hardware-requirements)
+
+  > **Notes:**
+  >
+  > - Ironically, you need to install Kata to determine if your system is capable of running Kata! :smile:
+  > - You may need to enable virtualisation in the BIOS / setup menu as it is sometimes disabled by default.
+
+- [Install rust](https://www.rust-lang.org/tools/install)
+
+- Install standard development tools
+
+  - For Debian/Ubuntu systems, run:
+
+    ```bash
+    $ sudo apt -y install build-essential
+    ```
+
+  - For Fedora/Redhat type systems, run:
+
+    ```bash
+    $ sudo dnf -y install @development-tools
+    ```
+
+#### Other considerations
+
+If the team are all using a single system, you will need to increase
+the specification of the system (CPU, disk, memory). The table below
+summarises why:
+
+| Task | Main resource used | Notes |
+|-|-|-|
+| Run a Kata Container | memory | |
+| Rust compiler | CPU, memory, disk | |
+| Editor with LSP support | CPU, memory, disk | | LSP runs a separate rust build "in the background" |
+
+
 
 ## Final thoughts
 
