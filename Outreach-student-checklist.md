@@ -120,17 +120,17 @@ virtualisation_ must also be enabled.
 
 | System | Usable for development? | Can run Kata? | Performance | Virtualisation | memory (RAM) | Disk space | CPU | Notes |
 |-|-|-|-|-|-|-|-|-|
-| "Bare metal" Linux server (a physical computer) | yes | yes | best | [[1]] | 4G / user | 3G / user | 1 / user |
-| Personal Linux system | yes | yes | good | [[1]] | 4G | 3G | 1 |
-| Personal non-Linux system | yes | **maybe** | ok | [[1]]. Nested virtualisation performance overhead | 4G | 3G | 1 | Need to install Linux in a VM first |
+| "Bare metal" Linux server (a physical computer) | yes | yes | best | [^1] | 4G / user | 3G / user | 1 / user |
+| Personal Linux system | yes | yes | good | [^1] | 4G | 3G | 1 |
+| Personal non-Linux system | yes | **maybe** | ok | [^1]. Nested virtualisation performance overhead | 4G | 3G | 1 | Need to install Linux in a VM first |
 | Linux VPS (cloud system) | yes | **maybe** | varies | **May disallow VMs!** [[2]] | 4G / user | 3G / user | 1 / user | Depends on system spec & available CPU features |
 | GitHub Codespace (a VPS) | yes | **no** | ok | Cannot run VMS | 4G | 16G | 2 | **Cannot run a Kata Container**. Figures are actual values |
 
 Key:
 
-- [1]: You may need to enable virtualisation in the BIOS / setup menu.
+- [^1]: You may need to enable virtualisation in the BIOS / setup menu.
 
-- [2]: A VPS needs to allow virtualisation (and possibly nested
+- [^2]: A VPS needs to allow virtualisation (and possibly nested
   virtualisation) to be usable. Not all cloud providers offer
   virtualisation support.
 
