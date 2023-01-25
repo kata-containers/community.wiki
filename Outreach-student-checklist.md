@@ -129,7 +129,7 @@ virtualisation_ must also be enabled.
 | Personal Linux system | yes | yes | good | [^1] | 4G | 3G | 1 |
 | Personal non-Linux system | yes | **maybe** | ok | [^1]. Nested virtualisation performance overhead | 4G | 3G | 1 | Need to install Linux in a VM first |
 | Linux VPS (cloud system) | yes | **maybe** | varies | **May disallow VMs!** [^2] | 4G / user | 3G / user | 1 / user | Depends on system spec & available CPU features |
-| GitHub Codespace (a VPS) | yes | **no** | ok | Cannot run VMS | 4G | 16G | 2 | **Cannot run a Kata Container**. Figures are actual values |
+| GitHub Codespace (a VPS) | yes | **no** | ok | Cannot run VMs | 4G | 16G | 2 | **Cannot run a Kata Container**. Figures are actual values |
 
 Key:
 
