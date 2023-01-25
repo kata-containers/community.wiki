@@ -114,9 +114,14 @@ virtualisation_ must also be enabled.
 
 > **Note:**
 >
-> The figures in the table below are approximate **minimum** values,
-> except for GitHub Codespace which shows actual values, correct at the
-> time of writing.
+> - The figures in the table below are approximate **minimum** values,
+>   except for GitHub Codespace which shows actual values, correct at the
+>   time of writing.
+> - The figures combine minimum values for rust development and
+>   the running of a Kata Container.
+> - The Kata Containers [configuration file](https://github.com/kata-containers/kata-containers#configuration)
+>   does allow you to adjust some of the resources used to run a Kata Container.
+
 
 | System | Usable for development? | Can run Kata? | Performance | Virtualisation | memory (RAM) | Disk space | CPU | Notes |
 |-|-|-|-|-|-|-|-|-|
