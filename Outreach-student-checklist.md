@@ -83,7 +83,7 @@ be completed simultaneously!
 | :warning: day 1 | environment | required | Install rust toolchain | https://www.rust-lang.org/tools/install or distro-packaged version |
 | :warning: day 1! `(*)` | code | **very strongly recommended** | Start reading and writing rust _from day 1_ | Start reading ["the rust book"](https://doc.rust-lang.org/book) and write that `"hello, world!"` program asap! |
 | week 1 | project | required | Agree to our [code of conduct](https://github.com/kata-containers/community/blob/main/CODE_OF_CONDUCT.md) | |
-| week 1 | environment | required | Setup a Linux development environment (Ubuntu, Fedora, _etc_) | You can use a [GitHub codespace environment](https://github.com/features/codespaces) for basic compilation, but you **cannot** run a Kata Container in that environment. |
+| week 1 | environment | required | Setup a Linux development environment (Ubuntu, Fedora, _etc_) | You can use a [GitHub codespace environment](https://github.com/features/codespaces) for basic compilation, and you may be able to run a Kata Container in that environment. |
 | week 1 | read | strongly recommended | Read the [project overview and onboarding presentation](https://katacontainers.io/learn) |
 | week 1 | environment | strongly recommended | Ensure you have a backup strategy for your development environment | This could be as simple as `git push` |
 | week 1 ideally | install | required | Learn how to [install Kata](https://github.com/kata-containers/kata-containers/blob/main/docs/install/README.md) | Create a Kata container using containerd |
@@ -122,14 +122,13 @@ virtualisation_ must also be enabled.
 > - The Kata Containers [configuration file](https://github.com/kata-containers/kata-containers#configuration)
 >   does allow you to adjust some of the resources used to run a Kata Container.
 
-
 | System | Usable for development? | Can run Kata? | Performance | Virtualisation | memory (RAM) | Disk space | CPU | Notes |
 |-|-|-|-|-|-|-|-|-|
 | "Bare metal" Linux server (a physical computer) | yes | yes | best | [^1] | 4G / user | 3G / user | 1 / user |
 | Personal Linux system | yes | yes | good | [^1] | 4G | 3G | 1 |
 | Personal non-Linux system | yes | **maybe** | ok | [^1]. Nested virtualisation performance overhead | 4G | 3G | 1 | Need to install Linux in a VM first |
 | Linux VPS (cloud system) | yes | **maybe** | varies | **May disallow VMs!** [^2] | 4G / user | 3G / user | 1 / user | Depends on system spec & available CPU features |
-| GitHub Codespace (a VPS) | yes | **no** | ok | Cannot run VMs | 4G | 16G | 2 | **Cannot run a Kata Container**. Figures are actual values |
+| GitHub Codespace (a VPS) | yes | yes (but untested) | ok | Cannot run VMs | 4G | 16G | 2 | Figures are actual values |
 
 Key:
 
