@@ -128,11 +128,11 @@ virtualisation_ must also be enabled.
 
 Key:
 
-- [^1]: You may need to enable virtualisation in the BIOS / setup menu.
+[^1]: You may need to enable virtualisation in the BIOS / setup menu.
 
-- [^2]: A VPS needs to allow virtualisation (and possibly nested
-  virtualisation) to be usable. Not all cloud providers offer
-  virtualisation support.
+[^2]: A VPS needs to allow virtualisation (and possibly nested
+virtualisation) to be usable. Not all cloud providers offer
+virtualisation support.
 
 #### Setup steps
 
