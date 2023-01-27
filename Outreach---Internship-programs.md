@@ -19,6 +19,7 @@
 | Name | GitHub ID | Slack ID | Notes |
 |-|-|-|-|
 | Alec Pemberton | [pembek01] | `@Alec Pemberton` | Scrum Master |
+| Christopher (Chris) Robinson | [Christopher-C-Robinson] | `@Christopher Robinson` | |
 | Gabriel (Gabe) Venberg | [gabevenberg] | `@Gabe Venberg` | |
 | Juaniaga (Jenny) Okugas | [tg5788re] | `@Juanaiga Okugas` | |
 | Maxwell (Max) Wendlandt | [Toreseen] | `@Maxwell Wendlandt` | |
@@ -84,5 +85,6 @@ Mentors: [fidencio] [jodh-intel]
 [tg5788re]: https://github.com/tg5788re
 [tzy15368]: https://github.com/tzy15368
 [Wu-Zhenhuan]: https://github.com/Wu-Zhenhuan
+[Christopher-C-Robinson]: https://github.com/Christopher-C-Robinson
 
 [mentor]: https://github.com/kata-containers/community/wiki/Outreach-mentor-checklist
