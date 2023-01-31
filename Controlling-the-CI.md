@@ -50,6 +50,7 @@ Current specific triggers are:
 | `/(re)test-arm` | (re)-trigger ARM (`aarch64` / "`arm64`") architecture jobs |
 | `/(re)test-centos` | (re)-trigger CentOS distro jobs |
 | `/(re)test-fc` | (re)-trigger Firecracker jobs |
+| `/(re)test-dragonball` | (re)-trigger dragonball jobs|
 | `/(re)test-fedora` | (re)-trigger Fedora distro jobs |
 | `/(re)test-s390x` | (re)-trigger `s390x` architecture jobs |
 | `/(re)test-ubuntu-metrics` | (re)-trigger metrics jobs |
@@ -62,6 +63,7 @@ Current specific triggers are:
 | `/(re)test-devmapper-clh` | (re)-trigger devmapper specific job using Cloud Hypervisor|
 | `/(re)test-devmapper-qemu` | (re)-trigger devmapper specific job using QEMU|
 | `/(re)test-devmapper` | (re)-trigger devmapper specific job for both Cloud Hypervisor and QEMU|
+
 
 ## GitHub Actions
 
