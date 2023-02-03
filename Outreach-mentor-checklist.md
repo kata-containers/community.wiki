@@ -47,3 +47,9 @@ General agenda:
 | week 1 | read | strongly recommended | Talk through the [project overview and onboarding presentation](https://katacontainers.io/learn) |
 | first few weeks | contribute | strongly recommended | Present on how to [run and write new unit tests](https://github.com/kata-containers/kata-containers/blob/main/docs/presentations/unit-testing/kata-containers-unit-testing.md) | |
 | any time | code | recommended | async rust presentation | Most of the new code uses asynchronous rust, which requires a different programming paradigm |
+
+## See also
+
+- [[Outreach-preflight-checklist]] 
+- [[Outreach-student-checklist]] 
+- [[Outreach-process-improvement-ideas]]
