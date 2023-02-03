@@ -156,3 +156,9 @@ Each student will need an account with the following free services.
 | LSP | [Language Server Protocol](https://microsoft.github.io/language-server-protocol) | System providing advanced capabilities in editors |
 | VM | Virtual Machine | |
 | VPS | Virtual Private Server | A "cloud system" |
+
+## See also
+
+- [[Outreach-mentor-checklist]] 
+- [[Outreach-student-checklist]] 
+- [[Outreach-process-improvement-ideas]]

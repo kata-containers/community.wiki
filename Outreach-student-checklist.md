@@ -107,3 +107,9 @@ How are you feeling?
 ### Linux development and test environment
 
 See the [[pre-flight checklist page|Outreach-preflight-checklist]].
+
+## See also
+
+- [[Outreach-preflight-checklist]] 
+- [[Outreach-mentor-checklist]] 
+- [[Outreach-process-improvement-ideas]]

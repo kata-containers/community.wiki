@@ -48,3 +48,9 @@ The timings above suggest a _minimum_ outreach project duration of ~12 weeks / 3
 - Do any public or personal holidays impact schedule?
 - Availability of / access to hardware.
 - Linux skills?
+
+## See also
+
+- [[Outreach-preflight-checklist]] 
+- [[Outreach-student-checklist]] 
+- [[Outreach-mentor-checklist]] 
