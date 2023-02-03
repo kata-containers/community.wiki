@@ -47,6 +47,23 @@ Or in more detail...
 >
 > ... ask one of your mentors!
 
+### Required hardware
+
+- You will need access to a Linux system for development and testing.
+
+- Ideally, each student will have their own system, but sharing may be
+  possible with care.
+
+- If your personal system is not running Linux, although it is
+  _possible_ to run Kata Containers on Linux using virtualisation
+  technologies, this will require additional setup and incur a
+  performance overhead.
+
+> **Note:**
+>
+> See section [Linux development and test environment](#-linux-development-and-test-environment)
+> for further details.
+
 ### Required skills and knowledge
 
 The table below shows some of the skills that you need for a
@@ -102,6 +119,17 @@ Key:
 
 - `(*)`: Day 1? Seriously? Yes! :smile:
 
+## Final thoughts
+
+How are you feeling?
+
+- Good: Great! :smile:
+- Not so good:
+  - goto [Advice](#advice).
+  - If that doesn't help, goto [The Golden Rule](#the-golden-rule).
+
+## Appendices
+
 ### Linux development and test environment
 
 You will all need permanent access (for the duration of the project)
@@ -128,7 +156,7 @@ virtualisation_ must also be enabled.
 | Personal Linux system | yes | yes | good | [^1] | 4G | 3G | 1 |
 | Personal non-Linux system | yes | **maybe** | ok | [^1]. Nested virtualisation performance overhead | 4G | 3G | 1 | Need to install Linux in a VM first |
 | Linux VPS (cloud system) | yes | **maybe** | varies | **May disallow VMs!** [^2] | 4G / user | 3G / user | 1 / user | Depends on system spec & available CPU features |
-| GitHub Codespace (a VPS) | yes | yes (but untested) | ok | Cannot run VMs | 4G | 16G | 2 | Figures are actual values |
+| GitHub Codespace (a VPS) | yes | no [^3] | ok | [^3] | 4G | 16G | 2 | Figures are actual values |
 
 Key:
 
@@ -137,6 +165,13 @@ Key:
 [^2]: A VPS needs to allow virtualisation (and possibly nested
 virtualisation) to be usable. Not all cloud providers offer
 virtualisation support.
+
+[^3]: Although the GitHub Codespace environment supports
+virtualisation, it appears that environment is a restricted
+Docker-based one that does not provide systemd. Although it may be
+possible to install and run Kata
+Containers in this environment, it will be significantly more
+difficult than other installation methods.
 
 #### Setup steps
 
@@ -177,11 +212,3 @@ summarises why:
 | Rust compiler | CPU, memory, disk | |
 | Editor with LSP support | CPU, memory, disk | | LSP runs a separate rust build "in the background" |
 
-## Final thoughts
-
-How are you feeling?
-
-- Good: Great! :smile:
-- Not so good:
-  - goto [Advice](#advice).
-  - If that doesn't help, goto [The Golden Rule](#the-golden-rule).
