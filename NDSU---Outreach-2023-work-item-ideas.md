@@ -9,14 +9,14 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 | | `kata-ctl` | [merge in agent-ctl](https://github.com/kata-containers/kata-containers/issues/5348) | Partly mechanical work, but could include refactoring and switch to traits (see below). |
 | | `kata-ctl` | [switch to slog](https://github.com/kata-containers/kata-containers/issues/5401) | [draft PR exists](https://github.com/kata-containers/kata-containers/pull/5878). I'll work with whoever is interested to explain this. |
 | | `agent-ctl` | [rewrite to using rust traits](https://github.com/kata-containers/kata-containers/issues/6222) | |
-| | `runtime-rs` | Help support CH device types | |
-| | `tooling` | [rewrite markdown checker in rust](https://github.com/kata-containers/tests/issues/5405) | dev/test tool. Recursive file reading and parsing. |
-| | `tooling` | [Write versions database checker in rust](https://github.com/kata-containers/kata-containers/issues/3918) | Involves YAML parsing and network checks |
 | | `agent-ctl` | [Implement UpdateInterface](https://github.com/kata-containers/kata-containers/issues/6224) | |
 | | `agent-ctl` | [Implement UpdateRoutes](https://github.com/kata-containers/kata-containers/issues/6225) | |
 | | `agent-ctl` | [Implement AddARPNeighbors](https://github.com/kata-containers/kata-containers/issues/6226) | |
 | | `agent-ctl` | [Implement UpdateContainer](https://github.com/kata-containers/kata-containers/issues/6227) | |
 | | `agent-ctl` | [Implement AddSwap](https://github.com/kata-containers/kata-containers/issues/6228) | |
+| | `runtime-rs` | Help support CH device types | type conversions, RPC, tests |
+| | `tooling` | [rewrite markdown checker in rust](https://github.com/kata-containers/tests/issues/5405) | dev/test tool. Recursive file reading and parsing. |
+| | `tooling` | [Write versions database checker in rust](https://github.com/kata-containers/kata-containers/issues/3918) | Involves YAML parsing and network checks |
 
 ## Thoughts
 
