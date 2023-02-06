@@ -11,6 +11,7 @@
 
 ## Resources
 
+- [[List of possible tasks|NDSU---Outreach-2023-work-item-ideas]]
 - [GitHub project for tracking work progress](https://github.com/orgs/kata-containers/projects/36/views/1)
 - [Etherpad](https://etherpad.opendev.org/p/NDSU-mentorlist-2023)
 
