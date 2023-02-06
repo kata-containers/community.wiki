@@ -4,7 +4,7 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 
 | Who's interested? | subsystem | task | notes |
 |-|-|-|-|
-| Gabe | `kata-ctl` | [rewrite log parser](https://github.com/kata-containers/kata-containers/issues/5350) | |
+| Gabe | `kata-ctl` | [rewrite log parser in rust](https://github.com/kata-containers/kata-containers/issues/5350) | |
 | | `kata-ctl` | [backwards compat](https://github.com/kata-containers/kata-containers/issues/6090) | Make tool work with existing golang runtime |
 | | `kata-ctl` | [iptables command](https://github.com/kata-containers/kata-containers/issues/5343) | reading/writing a file and using agent API. |
 | | `kata-ctl` | [merge in agent-ctl](https://github.com/kata-containers/kata-containers/issues/5348) | Partly mechanical work, but could include refactoring and switch to traits (see below). |
