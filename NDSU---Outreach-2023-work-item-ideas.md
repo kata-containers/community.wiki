@@ -1,5 +1,6 @@
 A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach---Internship-programs#ndsu-capstone-class-january---may-2023]]:
 
+## Task ideas
 
 | Who's interested? | subsystem | task | notes |
 |-|-|-|-|
