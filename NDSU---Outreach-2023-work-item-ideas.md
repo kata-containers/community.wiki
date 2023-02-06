@@ -16,6 +16,7 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 | | `agent-ctl` | [Implement UpdateContainer](https://github.com/kata-containers/kata-containers/issues/6227) | |
 | | `agent-ctl` | [Implement AddSwap](https://github.com/kata-containers/kata-containers/issues/6228) | |
 | | `agent-ctl` | [Support setting hostname](https://github.com/kata-containers/kata-containers/issues/6229) | |
+| | `agent-ctl` | [Support setting rlimits](https://github.com/kata-containers/kata-containers/issues/6230) | |
 | | `runtime-rs` | Help support CH device types | type conversions, RPC, tests |
 | | `runtime-rs` | [Implement Persist trait for Cloud Hypervisor](https://github.com/kata-containers/kata-containers/issues/6202) | |
 | | `tooling` | [rewrite markdown checker in rust](https://github.com/kata-containers/tests/issues/5405) | dev/test tool. Recursive file reading and parsing. |
