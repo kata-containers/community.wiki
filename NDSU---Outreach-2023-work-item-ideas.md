@@ -10,5 +10,5 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 | | `kata-ctl` | [switch to slog](https://github.com/kata-containers/kata-containers/issues/5401) | [draft PR exists](https://github.com/kata-containers/kata-containers/pull/5878). I'll work with whoever is interested to explain this. |
 | | `agent-ctl` | [rewrite to using rust traits](https://github.com/kata-containers/kata-containers/issues/6222) | |
 | | `runtime-rs` | Help support CH device types | |
-| | `tooling` | [rewrite markdown checker in rust](https://github.com/kata-containers/tests/issues/5405) | dev/test tool |
+| | `tooling` | [rewrite markdown checker in rust](https://github.com/kata-containers/tests/issues/5405) | dev/test tool. Recursive file reading and parsing. |
 | | `tooling` | [Write versions database checker in rust](https://github.com/kata-containers/kata-containers/issues/3918) | Involves YAML parsing and network checks |
