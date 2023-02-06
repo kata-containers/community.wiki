@@ -15,6 +15,7 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 | | `agent-ctl` | [Implement UpdateInterface](https://github.com/kata-containers/kata-containers/issues/6224) | |
 | | `agent-ctl` | [Implement UpdateRoutes](https://github.com/kata-containers/kata-containers/issues/6225) | |
 | | `agent-ctl` | [Implement AddARPNeighbors](https://github.com/kata-containers/kata-containers/issues/6226) | |
+| | `agent-ctl` | [Implement UpdateContainer](https://github.com/kata-containers/kata-containers/issues/6227) | |
 
 ## Thoughts
 
