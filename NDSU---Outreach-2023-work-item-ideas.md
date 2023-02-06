@@ -27,3 +27,4 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 - Multiple students could work on each task?
 - James to explain agent API and `agent-ctl` tool.
 - James to [explain assisted PR process](https://github.com/kata-containers/community/wiki/Assisted-PR-process).
+- James to explain OCI `config.json` file.
