@@ -16,6 +16,8 @@ bound by the "mentors golden rule":
 
 | When? | Category | Type | Task | Notes |
 |-|-|-|-|-|
+| week -1 | team | required | Identify code areas for students to work on | |
+| week -1 | team | required | Identify potential list of tasks for students to work on (GitHub issue list ideally) | |
 | week 1 | team | required | Send contact details of all mentors to students | |
 | week 1 | team | required | Add GitHub and Slack usernames for all students to the [outreach wiki page](Outreach---Internship-programs) | GitHub user and Slack usernames only |
 | week 1 | team | required | Add all GitHub users to the [outreach team](https://github.com/orgs/kata-containers/teams/outreach/members) |
