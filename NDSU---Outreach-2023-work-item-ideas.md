@@ -22,6 +22,10 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 | | `tooling` | [rewrite markdown checker in rust](https://github.com/kata-containers/tests/issues/5405) | dev/test tool. Recursive file reading and parsing. |
 | | `tooling` | [Write versions database checker in rust](https://github.com/kata-containers/kata-containers/issues/3918) | Involves YAML parsing and network checks |
 
+## Task board
+
+- https://github.com/orgs/kata-containers/projects/36/views/1
+
 ## Thoughts
 
 - Multiple students could work on each task?
