@@ -29,10 +29,11 @@ bound by the "mentors golden rule":
 | week 2 | code | required | Ensure students have installed rust | Any problems? |
 | week 2 | code | required | Ensure students have installed Kata and created a Kata container | Any problems? |
 | week 2 | code | required | Discuss progress learning rust | Students should have _attempted_ to write some rust code by this stage |
-| final week  | team | required | Ask students for feedback on the overall project (good and bad!) | Add it to the [ideas](/Outreach-process-improvement-ideas) page |
 | week 3 | familiarisation | recommended | Play with [`agent-ctl`](https://github.com/kata-containers/kata-containers/tree/main/src/tools/agent-ctl) | Build it too |
 | week 3 | familiarisation | recommended | Play with [`kata-ctl`](https://github.com/kata-containers/kata-containers/tree/main/src/tools/kata-ctl) | Build it too |
 | week 3 | rust | optional | Read [This Week in Rust](https://this-week-in-rust.org) | Sources: https://github.com/rust-lang/this-week-in-rust |
+| final week  | team | required | Ask students for feedback on the overall project (good and bad!) | Add it to the [ideas](/Outreach-process-improvement-ideas) page |
+| final week  | team | optional | Ask students if they would consider writing a blog post on Kata, the community, _etc_. |
 
 ### Weekly meeting
 
