@@ -15,7 +15,7 @@
 - [GitHub project for tracking work progress](https://github.com/orgs/kata-containers/projects/36/views/1)
 - [Etherpad](https://etherpad.opendev.org/p/NDSU-mentorlist-2023)
 
-## Students
+## 2023Q1 Students
 
 | Name | GitHub ID | Slack ID | Notes |
 |-|-|-|-|
@@ -40,7 +40,7 @@ Etherpad: https://etherpad.opendev.org/p/BU22-kata-containers
 
 GitHub project: https://github.com/orgs/kata-containers/projects/35
 
-## Students
+## 2022 Students
 
 | Name | GitHub ID | Slack ID |
 |-|-|-|
