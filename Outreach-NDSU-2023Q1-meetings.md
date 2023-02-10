@@ -22,13 +22,15 @@
 
 ### Status updates
 
-| Student | Update | Blockers |
+| Person | Update | Blockers |
 |-|-|-|
 | Alec |  | |
 | Chris | | |
 | Gabe | | |
 | Jenny | | |
 | Max | | |
+| Treva | | |
+| James | | |
 
 ### Actions
 
@@ -44,13 +46,15 @@
 
 ### Status updates
 
-| Student | Update | Blockers |
+| Person | Update | Blockers |
 |-|-|-|
 | Alec | Installing Kata using `kata-manager`. | |
 | Chris | | |
 | Gabe | Installing Kata using `kata-manager`. | |
 | Jenny | Going to try to borrow some hardware. | |
 | Max | working on dual boot Linux setup. Needs Sata cables. |  |
+| Treva | Going to send some loaned hardware to Jenny. | |
+| James | Wrote up [work items list](https://github.com/kata-containers/community/wiki/NDSU---Outreach-2023-work-item-ideas). | |
 
 ### Actions
 
