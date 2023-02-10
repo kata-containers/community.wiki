@@ -10,6 +10,28 @@
 - Discussions
 - Presentations
 
+## 2023-02-17
+
+### Agenda
+
+- Round robin
+- Discuss:
+  - [Potential work items](https://github.com/kata-containers/community/wiki/NDSU---Outreach-2023-work-item-ideas)
+  - "good first issues" - raise that "one-liner" PR! ;)
+- If time, James to present on Kata unit testing in rust.
+
+### Status updates
+
+| Student | Update | Blockers |
+|-|-|-|
+| Alec |  | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+
+### Actions
+
 ## 2023-02-10
 
 ### Agenda
@@ -24,13 +46,16 @@
 
 | Student | Update | Blockers |
 |-|-|-|
-| Alec | | |
+| Alec | Installing Kata using `kata-manager`. | |
 | Chris | | |
-| Gabe | | |
-| Jenny | | |
-| Max | | |
+| Gabe | Installing Kata using `kata-manager`. | |
+| Jenny | Going to try to borrow some hardware. | |
+| Max | working on dual boot Linux setup. Needs Sata cables. |  |
 
 ### Actions
+
+- James to write up wiki page on follow-on tasks after installing Kata
+  and share with team.
 
 ## 2023-02-03
 
