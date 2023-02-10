@@ -53,4 +53,4 @@ Kick off meeting.
 
 ## See also
 
-- [[Outreach---Internship-programs#ndsu-capstone-class-january---may-2023]] 
+- [[NDSU 2023Q1 page|Outreach---Internship-programs#ndsu-capstone-class-january---may-2023]] 
