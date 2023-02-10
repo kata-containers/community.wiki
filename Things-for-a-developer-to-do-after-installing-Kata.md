@@ -40,8 +40,7 @@ thinking about [contributing to Kata Containers](https://github.com/kata-contain
 | Change the default _hypervisor_ from QEMU to, say, Cloud Hypervisor | Useful familiarisation | Involves switching the [config file](https://github.com/kata-containers/kata-containers/#configuration) |
 | Change the default _runtime_ from the default golang one to the rust one | Useful familiarisation | Careful! Both runtimes have the same name - [it's required](https://github.com/kata-containers/kata-containers/blob/main/docs/design/architecture/README.md#shim-v2-architecture). Prove to yourself you are using the right one |
 | Change the default _image_ from "image" to an "initrd" (initramfs) | Useful familiarisation | Only requires a change to the `[hypervisor.*]` section of the config file |
-| Look at the configuration options for your chosen hypervisor and try
-changing some | Familiarisation | |
+| Look at the configuration options for your chosen hypervisor and try changing some | Familiarisation | |
 | Raise a simple "one liner" PR | Help understand how CIs and review process works | Look at the [good first issues](https://github.com/kata-containers/kata-containers/labels/good-first-issue) list |
 | Build the [rust runtime](https://github.com/kata-containers/kata-containers/tree/main/src/runtime-rs) | Required to allow you to make changes and test them | |
 | Build the [agent-ctl](https://github.com/kata-containers/kata-containers/tree/main/src/tools/agent-ctl) and interact with the [agent](https://github.com/kata-containers/kata-containers/tree/main/src/agent) | Useful to understand the role of and features provided by the agent | Try to break the agent by sending bad data / large messages! |
