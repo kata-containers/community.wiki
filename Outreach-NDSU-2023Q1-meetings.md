@@ -1,0 +1,56 @@
+# NDSU 2023 Q1 meeting notes
+
+## General outline
+
+- Updates on actions from previous meetings.
+- Round robin
+  - Progress
+  - Problems
+  - Plan
+- Discussions
+- Presentations
+
+## 2023-02-10
+
+### Agenda
+
+- Round robin
+- Discuss:
+  - [Potential work items](https://github.com/kata-containers/community/wiki/NDSU---Outreach-2023-work-item-ideas)
+  - "good first issues" - raise that "one-liner" PR! ;)
+- If time, James to present on Kata unit testing in rust.
+
+### Status updates
+
+| Student | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+
+### Actions
+
+## 2023-02-03
+
+- General status updates (learning rust).
+- Review of Capstone project Initiation doc.
+- Problems obtaining access to a usable Linux environment.
+
+## 2023-01-27
+
+- General status updates (learning rust).
+- Discussion around Capstone project Initiation doc.
+
+## 2023-01-23
+
+Kick off meeting.
+
+- Students introduced themselves.
+- James explained how the outreach project will work and a little
+  about Kata.
+
+## See also
+
+- [[Outreach---Internship-programs#ndsu-capstone-class-january---may-2023]] 
