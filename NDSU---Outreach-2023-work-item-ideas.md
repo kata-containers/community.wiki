@@ -1,6 +1,16 @@
 A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach---Internship-programs#ndsu-capstone-class-january---may-2023]]:
 
-## Task ideas
+## "one-liner" task ideas
+
+| Who's interested? | subsystem | task | notes |
+|-|-|-|-|
+| Alec? | `kata-manager` | [Remove incorrect cgroupsv2 check](https://github.com/kata-containers/kata-containers/issues/6259) | |
+
+### The good-first-issue list
+
+- https://github.com/issues?q=is%3Aopen+is%3Aissue+org%3Akata-containers+label%3Agood-first-issue
+
+## Main task ideas
 
 | Who's interested? | subsystem | task | notes |
 |-|-|-|-|
