@@ -57,6 +57,12 @@
 - James to write up wiki page on follow-on tasks after installing Kata
   and share with team.
 
+- Team to look at the [work items list](https://github.com/kata-containers/community/wiki/NDSU---Outreach-2023-work-item-ideas)
+  and try to find one or more that look interesting to them.
+
+  - Ask questions on the wiki page or in the linked issues to get more
+    info.
+
 ## 2023-02-03
 
 - General status updates (learning rust).
