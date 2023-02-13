@@ -1,5 +1,9 @@
 # NDSU 2023 Q1 meeting notes
 
+> **Notes:**
+>
+> - All dates should be in ISO 8601 format (YYYY-MM-DD).
+
 ## General outline
 
 - Updates on actions from previous meetings.
@@ -24,7 +28,7 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec |  | |
+| Alec | | |
 | Chris | | |
 | Gabe | | |
 | Jenny | | |
@@ -44,7 +48,7 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec |  | |
+| Alec | | |
 | Chris | | |
 | Gabe | | |
 | Jenny | | |
@@ -64,7 +68,7 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec |  | |
+| Alec | | |
 | Chris | | |
 | Gabe | | |
 | Jenny | | |
@@ -84,7 +88,7 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec |  | |
+| Alec | | |
 | Chris | | |
 | Gabe | | |
 | Jenny | | |
@@ -104,7 +108,7 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec |  | |
+| Alec | | |
 | Chris | | |
 | Gabe | | |
 | Jenny | | |
@@ -124,7 +128,7 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec |  | |
+| Alec | | |
 | Chris | | |
 | Gabe | | |
 | Jenny | | |
@@ -148,7 +152,7 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec |  | |
+| Alec | | |
 | Chris | | |
 | Gabe | | |
 | Jenny | | |
@@ -176,7 +180,7 @@
 | Chris | | |
 | Gabe | Installing Kata using `kata-manager`. | |
 | Jenny | Going to try to borrow some hardware. | |
-| Max | working on dual boot Linux setup. Needs Sata cables. |  |
+| Max | working on dual boot Linux setup. Needs Sata cables. | |
 | Treva | Going to send some loaned hardware to Jenny. | |
 | James | Wrote up [work items list](https://github.com/kata-containers/community/wiki/NDSU---Outreach-2023-work-item-ideas). | |
 
