@@ -35,6 +35,7 @@ thinking about [contributing to Kata Containers](https://github.com/kata-contain
 | Read the [golang runtime architecture docs](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture) | Understand golang system | |
 | Read the [rust runtime architecture docs](https://github.com/kata-containers/kata-containers/tree/main/docs/design/architecture_3.0) | Understand rust system | |
 | Read the [developer guide](https://github.com/kata-containers/kata-containers/blob/main/docs/Developer-Guide.md) | |
+| Raise issues / PRs for prooblems found with the developer guide | Helpful to community | That doc probably needs a "refresh" given the amount of recent change in Kata! ;) |
 | [Enable full debug](https://github.com/kata-containers/kata-containers/blob/main/docs/Developer-Guide.md#enable-full-debug) for Kata **and** containerd, and collect some debug logs | Help understand what Kata is doing | See if you can find the log entry to launch the configured hypervisor |
 | Play with the `kata-runtime` utility command | Useful familiarisation | Try out `check`, `env` and [`exec`](https://github.com/kata-containers/kata-containers/blob/main/docs/Developer-Guide.md) to login the the **VM** itself |
 | Change the default _hypervisor_ from QEMU to, say, Cloud Hypervisor | Useful familiarisation | Involves switching the [config file](https://github.com/kata-containers/kata-containers/#configuration) |
