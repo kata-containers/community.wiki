@@ -5,7 +5,7 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 | Who's interested? | subsystem | task | notes |
 |-|-|-|-|
 | Alec? | `kata-manager` | [Remove incorrect cgroupsv2 check](https://github.com/kata-containers/kata-containers/issues/6259) | |
-| | `kata-manager` | [Handle missing `jq` command](https://github.com/kata-containers/kata-containers/issues/6270) | |
+| Gabe | `kata-manager` | [Handle missing `jq` command](https://github.com/kata-containers/kata-containers/issues/6270) | |
 | | `kata-manager` | [Call `kata-runtime check` before trying to create a container](https://github.com/kata-containers/kata-containers/issues/6281) |
 ### The good-first-issue list
 
