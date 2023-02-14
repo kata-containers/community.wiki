@@ -1,8 +1,10 @@
+# Kata Containers Outreach mentors checklist
+
 ## Overview
 
 This page lists some of the tasks a Kata Containers outreach mentor should undertake.
 
-### Mentors Golden Rule
+## Mentors Golden Rule
 
 By participating in a [Kata Containers Outreach project](Outreach---Internship-programs) you agree to be
 bound by the "mentors golden rule":
@@ -12,7 +14,21 @@ bound by the "mentors golden rule":
 > Keep asking the students if they need help, and if they do, help
 > them!
 
-### Tasks
+## Mentor requirements
+
+> **Note:** These are ideals only.
+
+- Lots of experience with Kata Containers and the community.
+
+- Two mentors per project.
+
+- Mentors in different timezones to each other
+
+  To maximise coverage time with students.
+
+- Mentors able to cover at least half the day in the students timezone.
+
+## Tasks
 
 | When? | Category | Type | Task | Notes |
 |-|-|-|-|-|
@@ -37,7 +53,7 @@ bound by the "mentors golden rule":
 | final week  | team | required | Ask students for feedback on the overall project (good and bad!) | Add it to the [ideas](/Outreach-process-improvement-ideas) page |
 | final week  | team | optional | Ask students if they would consider writing a blog post on Kata, the community, _etc_. |
 
-### Weekly meeting
+## Weekly meeting
 
 General agenda:
 
@@ -48,7 +64,7 @@ General agenda:
 - Discuss plan for next meeting.
 - Offer to present to students on particular topics of interest.
 
-### Presentation ideas
+## Presentation ideas
 
 | When? | Category | Type | Task | Notes |
 |-|-|-|-|-|
