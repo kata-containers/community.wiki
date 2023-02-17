@@ -9,6 +9,7 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 | Jenny? | `kata-manager` | [Call `kata-runtime check` before trying to create a container](https://github.com/kata-containers/kata-containers/issues/6281) |
 | Gabe | `kata-manager` | [Kata Manager should check for dependencies it needs itself even with -f](https://github.com/kata-containers/kata-containers/issues/6302)
 | Chris | `runtime-rs` | [Fix comment typo](https://github.com/kata-containers/kata-containers/issues/6256) | |
+| Max | `tests` repo | [Add binary to `.gitignore` file](https://github.com/kata-containers/tests/issues/4790) | |
 
 ### The good-first-issue list
 
