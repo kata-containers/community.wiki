@@ -153,13 +153,13 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec | | |
-| Chris | | |
-| Gabe | | |
-| Jenny | | |
-| Max | | |
-| Treva | | |
-| James | | |
+| Alec | Linux system setup issues. Starting to look at `kata-manager.sh` | |
+| Chris | Out (travelling?) | |
+| Gabe | Raised two PRs this week! | |
+| Jenny | Still needs h/w. Continuing to learn rust. | |
+| Max | | Linux system setup issues. Couldn't attend meeting as unwell. |
+| Treva | Chasing h/w for Jenny. Set up OpenStack system and demo'ed it to us. | |
+| James | Reviewed Gabe's PRs. | |
 
 ### Actions
 
