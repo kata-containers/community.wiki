@@ -146,6 +146,7 @@
 - Discuss:
   - [Potential work items](https://github.com/kata-containers/community/wiki/NDSU---Outreach-2023-work-item-ideas)
   - "good first issues" - raise that "one-liner" PR! ;)
+- OpenStack demo from Treva.
 - If time, James to present on Kata unit testing in rust.
 
 ### Status updates
