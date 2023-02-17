@@ -8,6 +8,8 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 | Gabe | `kata-manager` | [Handle missing `jq` command](https://github.com/kata-containers/kata-containers/issues/6270) | |
 | Jenny? | `kata-manager` | [Call `kata-runtime check` before trying to create a container](https://github.com/kata-containers/kata-containers/issues/6281) |
 | Gabe | `kata-manager` | [Kata Manager should check for dependencies it needs itself even with -f](https://github.com/kata-containers/kata-containers/issues/6302)
+| Chris | `runtime-rs` | [Fix comment typo](https://github.com/kata-containers/kata-containers/issues/6256) | |
+
 ### The good-first-issue list
 
 - https://github.com/issues?q=is%3Aopen+is%3Aissue+org%3Akata-containers+label%3Agood-first-issue
