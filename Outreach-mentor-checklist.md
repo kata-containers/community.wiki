@@ -30,12 +30,12 @@ bound by the "mentors golden rule":
 
 ## Tasks
 
-| When? | Category | Type | Task | Notes |
+| When?&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Category | Type | Task | Notes |
 |-|-|-|-|-|
 | week -1 | team | required | Identify code areas for students to work on | |
 | week -1 | team | required | Create a wiki page to record meeting updates (see the [NDSU 2023Q1 page](https://github.com/kata-containers/community/wiki/Outreach-NDSU-2023Q1-meetings) for an example) | |
 | week -1 | team | required | Identify potential list of tasks for students to work on (GitHub issue list ideally) | |
-| **weekly** | team | required | Chair the weekly meeting and keep the meeting updates wiki page updated |
+| :information_source:**weekly** | team | required | Chair the weekly meeting and keep the meeting updates wiki page updated |
 | week 1 | team | required | Send contact details of all mentors to students | |
 | week 1 | team | required | Add GitHub and Slack usernames for all students to the [outreach wiki page](Outreach---Internship-programs) | GitHub user and Slack usernames only |
 | week 1 | team | required | Add all GitHub users to the [outreach team](https://github.com/orgs/kata-containers/teams/outreach/members) |
@@ -50,7 +50,8 @@ bound by the "mentors golden rule":
 | week 3 | familiarisation | recommended | Play with [`agent-ctl`](https://github.com/kata-containers/kata-containers/tree/main/src/tools/agent-ctl) | Build it too |
 | week 3 | familiarisation | recommended | Play with [`kata-ctl`](https://github.com/kata-containers/kata-containers/tree/main/src/tools/kata-ctl) | Build it too |
 | week 3 | rust | optional | Read [This Week in Rust](https://this-week-in-rust.org) | Sources: https://github.com/rust-lang/this-week-in-rust |
-| final week  | team | required | Ask students for feedback on the overall project (good and bad!) | Add it to the [ideas](/Outreach-process-improvement-ideas) page |
+| :information_source:**midpoint** | team | required | Review progress | Discuss contingency plans if necessary |
+| :information_source:**final week**  | team | required | Ask students for feedback on the overall project (good and bad!) | Add it to the [ideas](/Outreach-process-improvement-ideas) page |
 | final week  | team | optional | Ask students if they would consider writing a blog post on Kata, the community, _etc_. |
 
 ## Weekly meeting
