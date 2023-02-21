@@ -63,6 +63,8 @@
 ### Agenda
 
 - Round robin
+- :information_source: Project midpoint :information_source:
+  - Assess progress (and discuss contingencies if necessary).
 
 ### Status updates
 
