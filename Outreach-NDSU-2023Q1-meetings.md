@@ -18,7 +18,7 @@
 
 > **Note:**
 >
-> James away this week.
+> :information_source: James away this week. :information_source:
 
 ### Agenda
 
@@ -34,7 +34,7 @@
 | Jenny | | |
 | Max | | |
 | Treva | | |
-| James | James away this week | |
+| James | :information_source: James away this week | |
 
 ### Actions
 
