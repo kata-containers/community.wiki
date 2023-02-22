@@ -5,9 +5,9 @@ A list of possible work items for the [[NDSU 2023-Q1 outreach project|Outreach--
 | Who's interested? | subsystem | task | notes |
 |-|-|-|-|
 | Alec? | `kata-manager` | [Remove incorrect cgroupsv2 check](https://github.com/kata-containers/kata-containers/issues/6259) | |
-| Gabe | `kata-manager` | [Handle missing `jq` command](https://github.com/kata-containers/kata-containers/issues/6270) | |
+| Gabe | `kata-manager` | [Handle missing `jq` command](https://github.com/kata-containers/kata-containers/issues/6270) |[done](https://github.com/kata-containers/kata-containers/pull/6309) |
 | Jenny? | `kata-manager` | [Call `kata-runtime check` before trying to create a container](https://github.com/kata-containers/kata-containers/issues/6281) |
-| Gabe | `kata-manager` | [Kata Manager should check for dependencies it needs itself even with -f](https://github.com/kata-containers/kata-containers/issues/6302)
+| Gabe | `kata-manager` | [Kata Manager should check for dependencies it needs itself even with -f](https://github.com/kata-containers/kata-containers/issues/6302) | [done](https://github.com/kata-containers/kata-containers/pull/6309)
 | Chris | `runtime-rs` | [Fix comment typo](https://github.com/kata-containers/kata-containers/issues/6256) | |
 | Max | `tests` repo | [Add binary to `.gitignore` file](https://github.com/kata-containers/tests/issues/4790) | |
 
