@@ -1,11 +1,11 @@
-| Program | Duration | Number of students | Hours of dedication (students) |
-|-|-|-|-|
-| [NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2023 | 4-6 Students in their last year of university | 4-6 hours a week/student |
-| [Boston University Fundamentals of Cloud Computing Class](https://www.bu.edu/academics/eng/courses/eng-ec-528/) | September - December 2022 | 4-6 Students | 4-6 hours a week/student |
-| [NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2022 | 4-6 Students in their last year of university | 4-6 hours a week/student |
-| [Outreachy](https://www.outreachy.org/) | 1st Rotation, May - August; 2nd Rotation, December - March | 1 Intern | 40 hours a week |
-| [Google Summer of Code](https://summerofcode.withgoogle.com/) | April - August | 1-4 Interns | 40 hours a week |
-| [Google Season of Docs](https://developers.google.com/season-of-docs) | April - November | 1 Intern | 5-30 hours a week |
+| Program | Duration | Number of students | Hours of dedication (students) | Notes |
+|-|-|-|-|-|
+| [NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2023 | 4-6 Students in their last year of university | 4-6 hours a week/student | Last week is w/c May 8, 2023 |
+| [Boston University Fundamentals of Cloud Computing Class](https://www.bu.edu/academics/eng/courses/eng-ec-528/) | September - December 2022 | 4-6 Students | 4-6 hours a week/student | |
+| [NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2022 | 4-6 Students in their last year of university | 4-6 hours a week/student | |
+| [Outreachy](https://www.outreachy.org/) | 1st Rotation, May - August; 2nd Rotation, December - March | 1 Intern | 40 hours a week | |
+| [Google Summer of Code](https://summerofcode.withgoogle.com/) | April - August | 1-4 Interns | 40 hours a week | |
+| [Google Season of Docs](https://developers.google.com/season-of-docs) | April - November | 1 Intern | 5-30 hours a week | |
 
 # NDSU Capstone Class (January - May 2023)
 
