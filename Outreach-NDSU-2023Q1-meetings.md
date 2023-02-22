@@ -62,9 +62,7 @@
 
 ### Agenda
 
-- Round robin
-- :information_source: Project midpoint :information_source:
-  - Assess progress (and discuss contingencies if necessary).
+:information_source: No meeting due to NDSU spring break. :information_source:
 
 ### Status updates
 
@@ -85,6 +83,10 @@
 ### Agenda
 
 - Round robin
+- :information_source: approximate project midpoint [*] :information_source:
+  - Assess progress (and discuss contingencies if necessary).
+
+[*] - We can't discuss next week due to spring break.
 
 ### Status updates
 
