@@ -146,7 +146,7 @@
 |-|-|-|
 | Alec | Raised his first PR. | |
 | Chris | Getting familiar with Linux and ssh. | |
-| Gabe | | |
+| Gabe | Continuing work on rust log parser. Rust crate familiarisation. | |
 | Jenny | Absent today. | |
 | Max | Getting back to speed after being out sick. | |
 | Treva | Unable to attend today. | |
