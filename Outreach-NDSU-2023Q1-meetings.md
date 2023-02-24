@@ -127,6 +127,8 @@
 ### Agenda
 
 - Round robin
+- Discuss best day+time for a 2nd weekly meeting.
+- If time, James to present on Kata unit testing in rust.
 
 ### Status updates
 
