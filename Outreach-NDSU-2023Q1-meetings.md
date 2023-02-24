@@ -154,8 +154,13 @@
 
 ### Minutes
 
+Still waiting for real hardware to arrive. Some students now using a
+cloud instance for now.
+
 Discussed having a second weekly meeting. The best time seems to be
 immediately after the Kata Architecture Committee meeting.
+
+Alec offered to help Chris with Linux command line familiarisation.
 
 ### Actions
 
