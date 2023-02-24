@@ -36,6 +36,8 @@
 | Treva | | |
 | James | :information_source: James away this week | |
 
+### Minutes
+
 ### Actions
 
 ## 2023-03-24
@@ -56,6 +58,8 @@
 | Treva | | |
 | James | | |
 
+### Minutes
+
 ### Actions
 
 ## 2023-03-17
@@ -75,6 +79,8 @@
 | Max | | |
 | Treva | | |
 | James | | |
+
+### Minutes
 
 ### Actions
 
@@ -100,6 +106,8 @@
 | Treva | | |
 | James | | |
 
+### Minutes
+
 ### Actions
 
 ## 2023-03-03
@@ -120,6 +128,8 @@
 | Treva | | |
 | James | | |
 
+### Minutes
+
 ### Actions
 
 ## 2023-02-24
@@ -134,15 +144,23 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec | | |
-| Chris | | |
+| Alec | Raised his first PR. | |
+| Chris | Getting familiar with Linux and ssh. | |
 | Gabe | | |
-| Jenny | | |
-| Max | | |
-| Treva | | |
+| Jenny | Absent today. | |
+| Max | Getting back to speed after being out sick. | |
+| Treva | Unable to attend today. | |
 | James | | |
 
+### Minutes
+
+Discussed having a second weekly meeting. The best time seems to be
+immediately after the Kata Architecture Committee meeting.
+
 ### Actions
+
+- James to ask Treva to setup a second weekly meeting on
+  Tuesday immediately after the Kata AC meeting (10:00 CST / 16:00 UTC).
 
 ## 2023-02-17
 
