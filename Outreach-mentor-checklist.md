@@ -39,7 +39,8 @@ bound by the "mentors golden rule":
 | week 1 | team | required | Send contact details of all mentors to students | |
 | week 1 | team | required | Add GitHub and Slack usernames for all students to the [outreach wiki page](Outreach---Internship-programs) | GitHub user and Slack usernames only |
 | week 1 | team | required | Add all GitHub users to the [outreach team](https://github.com/orgs/kata-containers/teams/outreach/members) |
-| week 1 | team | required | Arrange a weekly meeting (Zoom / MS Teams) at a suitable time for all students |
+| week 1 | team | required | Arrange a weekly status updates meeting (Zoom / MS Teams) at a suitable time for all students |
+| week 1 | team | recommended | Arrange a second weekly meeting for presentations or simply to have extra talk time. | Helps keep project on track. Can be optional. |
 | week 1 | team | required | Talk students through the [student checklist](Outreach-student-checklist) | Identify students without required skills |
 | week 1 | team | required | Ask each student what they particularly want to get out of the project | |
 | week 1 | team | recommended | Identify any upcoming public/personal holidays, exam weeks, end of term travel, _etc_ | |
