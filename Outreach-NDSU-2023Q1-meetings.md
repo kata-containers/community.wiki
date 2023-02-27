@@ -33,7 +33,51 @@
 
 ### Actions
 
+## 2023-03-28
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | | |
+
+### Minutes
+
+### Actions
+
 ## 2023-03-24
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | | |
+
+### Minutes
+
+### Actions
+
+## 2023-03-21
 
 ### Agenda
 
@@ -77,6 +121,28 @@
 
 ### Actions
 
+## 2023-03-14
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | | |
+
+### Minutes
+
+### Actions
+
 ## 2023-03-10
 
 ### Agenda
@@ -86,6 +152,28 @@
   - Assess progress (and discuss contingencies if necessary).
 
 [*] - We can't discuss next week due to spring break.
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | | |
+
+### Minutes
+
+### Actions
+
+## 2023-03-07
+
+### Agenda
+
+- Round robin
 
 ### Status updates
 
@@ -130,6 +218,8 @@
 ### Agenda
 
 - Round robin
+- Question: Does everyone now have access to a Linux system?
+- If time, James to present on Kata unit testing in rust.
 
 ### Status updates
 
