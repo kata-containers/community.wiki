@@ -220,6 +220,9 @@
 - Round robin
 - Question: Does everyone now have access to a Linux system?
 - If time, James to present on Kata unit testing in rust.
+  - https://github.com/jamesodhunt/rust-unit-tests-example
+  - https://github.com/kata-containers/kata-containers/blob/main/docs/presentations/unit-testing/kata-containers-unit-testing.md
+  - https://github.com/kata-containers/kata-containers/blob/main/docs/Unit-Test-Advice.md
 
 ### Status updates
 
