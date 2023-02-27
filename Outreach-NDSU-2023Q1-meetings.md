@@ -3,16 +3,9 @@
 > **Notes:**
 >
 > - All dates should be in ISO 8601 format (YYYY-MM-DD).
+> - See [[Outreach-meeting-template]] for the meeting template.
 
-## General outline
-
-- Updates on actions from previous meetings.
-- Round robin
-  - Progress
-  - Problems
-  - Plan
-- Discussions
-- Presentations
+---
 
 ## 2023-03-31
 
@@ -111,6 +104,28 @@
 ### Actions
 
 ## 2023-03-03
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | | |
+
+### Minutes
+
+### Actions
+
+## 2023-02-28
 
 ### Agenda
 
