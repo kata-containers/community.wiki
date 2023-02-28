@@ -239,6 +239,14 @@
 
 ### Minutes
 
+We discussed some of the open PRs and why the CI was failing for them
+(and discussed the solution).
+
+James talked over:
+
+- https://github.com/jamesodhunt/rust-unit-tests-example
+- https://github.com/kata-containers/kata-containers/blob/main/docs/presentations/unit-testing/kata-containers-unit-testing.md
+
 ### Actions
 
 ## 2023-02-24
