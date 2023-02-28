@@ -218,6 +218,7 @@
 ### Agenda
 
 - Round robin
+  - Discuss first PRs.
 - Question: Does everyone now have access to a Linux system?
 - If time, James to present on Kata unit testing in rust.
   - https://github.com/jamesodhunt/rust-unit-tests-example
