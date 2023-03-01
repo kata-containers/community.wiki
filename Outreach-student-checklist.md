@@ -101,6 +101,48 @@ Key:
 
 ## Questions and answers
 
+### I am struggling to learn rust / I give up with rust! / rust is too hard
+
+We've all been there :smile: Rust is an exceptionally difficult
+language to learn, but it's worth it!
+
+The best advice we can give is:
+
+- Keep learning about it.
+
+  Read the official docs, read articles about rust, _etc_.
+
+- Read as much rust code as possible.
+
+- Start trying to write simple rust programs as early as possible.
+
+  Try to get in the habit of writing simple "self contained" [*] test
+  programs. These are good to cement knowledge of particular language
+  features, interesting rust crates, or to explore areas you are
+  struggling with.
+
+  [*] - a `main.rs` file. If you want to get elaborate, you could make
+  the program accept some command-line arguments to control the
+  behaviour of your test program.
+
+- Ask your mentors for help.
+
+  - They have have tips and tricks
+  - They may also be able to provide you with sample programs to help you grasp difficult concepts.
+  - They will find code/doc examples to help you understand areas you
+    are struggling with.
+
+Ultimately, learning rust is no different to learning any other language. Eventually, your
+brain _will_ absorb it, but it does tend to take longer with rust!
+
+### Do I need to learn every feature in rust before I start writing PRs?
+
+Absolutely not! You **do not** need to be a rust language expert to
+make major contributions to the Kata project.
+
+Don't get caught in the trap of thinking you need to know everything.
+Just start writing a few test programs a
+
 ### When should I raise a PR?
 
 > TL;DR: As early as possible! :smile:
