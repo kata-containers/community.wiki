@@ -148,12 +148,14 @@ If you _really_ don't want to raise a PR (and seriously, you should ;), there is
 
 You can't do that, even by mistake! :smile:
 
-We run multiple CI systems, multiple static analysis systems and
-require _at least_ two senior project members to "sign off" / approve
-/ "ack" your code before it can "land" (be merged into the `main`
-branch). So even if your PR does somehow get through all
-these checks and breaks Kata, that _would **not** be your fault_: it
-would be the fault of those who approved the code.
+We run multiple
+[CI systems](https://github.com/kata-containers/community/wiki/Controlling-the-CI),
+multiple static analysis systems and require _at least_ two senior
+project members to "sign off" / approve / "ack" your code before it
+can "land" (be merged into the `main` branch). So even if your PR does
+somehow get through all these checks and breaks Kata, that _would
+**not** be your fault_: it would be the fault of those who approved
+the code.
 
 ### My PR is becoming a lot bigger than I thought. What should I do?
 
@@ -195,7 +197,7 @@ How are you feeling?
 
 | Term | Description | Notes |
 |-|-|-|
-| CI | Continuous Integration (system) | auto-triggered test system |
+| CI | [Continuous Integration (system)](https://github.com/kata-containers/community/wiki/Controlling-the-CI) | auto-triggered test system |
 | PR | [Pull Request](https://docs.github.com/en/pull-requests) | A set of changes (patches) to review |
 
 ### Linux development and test environment
