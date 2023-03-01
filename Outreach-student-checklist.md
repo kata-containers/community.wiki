@@ -88,6 +88,98 @@ Key:
 
 - `(*)`: Day 1? Seriously? Yes! :smile:
 
+## Advice
+
+> **Note:**
+>
+> Yes, some of this is repeated in the table above, but
+> these points are so important that they cannot be stressed enough ;)
+
+- Keep asking questions.
+- Ask for help when you need it!
+- Start reading and writing rust code as early as possible.
+
+## Questions and answers
+
+### When should I raise a PR?
+
+> TL;DR: As early as possible! :smile:
+
+_Should I wait for my code to be perfect before raising a PR?_ **No!**
+
+It's **never** too early to raise a PR. It doesn't even matter if the code doesn't compile!
+
+Simply add the
+[`wip` or `rfc` labels](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md#github-labels-and-keywords-that-block-prs)
+to let the community know this is early code and we can start to help
+you. The sooner you show the community what you're working on, the
+sooner we can all help you fix problems, discuss the design, make
+suggestions, give battle-hardened advice, provide pointers to existing
+library code you could use, _etc_.
+
+Remember: Nobody is an expert in everything and everybody involved in the
+project wants to see it succeed, so you **will** benefit from
+raising that early PR.
+
+### I feel uncomfortable raising a PR as I'm only just starting to learn rust
+
+It's difficult, but try not to fall into this trap! Remember that
+**everyone** has been through this process themselves. And all those
+community members know how hard rust is to learn and will be keen to
+help you avoid some of the pitfalls they faced! You'll also get extra
+kudos for raising a PR! :smile:
+
+It may feel awkward, but you'll end up learning rust a *lot* faster if
+you can raise those PRs as early as possible.
+
+If you _really_ don't want to raise a PR (and seriously, you should ;), there is another option:
+
+#### Create a private branch
+
+- Push your `git` branch to your fork of the Kata code on GitHub.
+- Go to `https://github.com/${your-github-user}/kata-containers/settings`
+- Click "Collaborators".
+- Click the green "Add people" button
+- Add your fellow team members and/or mentors.
+- The collaborators can then see your branch and make comments and
+  suggestions.
+
+### What if I break Kata by raising a PR containing bugs?
+
+You can't do that, even by mistake! :smile:
+
+We run multiple CI systems, multiple static analysis systems and
+require _at least_ two senior project members to "sign off" / approve
+/ "ack" your code before it can "land" (be merged into the `main`
+branch). So even if your PR does somehow get through all
+these checks and breaks Kata, that _would **not** be your fault_: it
+would be the fault of those who approved the code.
+
+### My PR is becoming a lot bigger than I thought. What should I do?
+
+Talk to your mentor(s) and they will likely suggest that you break the
+code into smaller parts which can be converted into individual smaller
+PRs. They will help you do this.
+
+### What if I raise my "main" rust PR at the end of the outreach project?
+
+Spending months working on a large piece of code "in private" and
+then raising a PR right at the end of the project isn't a good
+strategy in general. Since the mentors and the community cannot see
+the progress you're making, you may find that you need to rework the
+code significantly, or possibly even rewrite it entirely (although
+that's unlikely).
+
+There is also the risk that since you've kept what you're working on
+hidden, that others in the community might be working on the same
+feature / bug fix. We try to minimise this by ensuring that you have
+an assigned issue that describes the work before you start writing the
+code, but there have been a few incidents (at least three) in the past
+where multiple folk have raise PRs for the same work.
+
+Hence, it is strongly suggested that you raise a PR as early as
+possible.
+
 ## Final thoughts
 
 How are you feeling?
