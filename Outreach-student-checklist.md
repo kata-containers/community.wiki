@@ -112,6 +112,8 @@ The best advice we can give is:
 
   Read the official docs, read articles about rust, _etc_.
 
+- Keep talking to each other and your mentors about it.
+
 - Read as much rust code as possible.
 
 - Start trying to write simple rust programs as early as possible.
