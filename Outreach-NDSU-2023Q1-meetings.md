@@ -203,8 +203,8 @@
 |-|-|-|
 | Alec | [Landed first PR!](https://github.com/kata-containers/kata-containers/pull/6377) | |
 | Chris | [Landed first PR!](https://github.com/kata-containers/kata-containers/pull/6380) | |
-| Gabe | | |
-| Jenny | [Very close to landing first PR](https://github.com/kata-containers/kata-containers/pull/6348) | |
+| Gabe | [Working on rust log parser rewrite](https://github.com/kata-containers/kata-containers/issues/5350) | |
+| Jenny | [Landed her first PR in the meeting! ;)](https://github.com/kata-containers/kata-containers/pull/6348) | |
 | Max | [Landed first PR!](https://github.com/kata-containers/tests/pull/5499) | |
 | Treva | | |
 | James | | |
