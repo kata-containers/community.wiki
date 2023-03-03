@@ -55,6 +55,29 @@ bound by the "mentors golden rule":
 | :information_source:**final week**  | team | required | Ask students for feedback on the overall project (good and bad!) | Add it to the [ideas](/Outreach-process-improvement-ideas) page |
 | final week  | team | optional | Ask students if they would consider writing a blog post on Kata, the community, _etc_. |
 
+## Strategy
+
+The students will have a _lot_ to learn potentially, so build up
+slowly to the "main" (bigger) tasks:
+
+- Encourage the students to read/write/learn rust from day 1!
+
+  Keep giving them this message. The only way to learn rust is to
+  write it.
+
+- Help them to find a tiny, self contained `good-first-issue` to work on
+
+  Even a typo spelling fix is good!
+
+- Once they have landed their first PR, help them to find a small rust
+  issue to work on.
+
+- Once they have landed their first rust PR, they can move on to
+  larger tasks.
+
+  They should now feel more comfortable with GitHub, the CI, the
+  review process, rust tooling, the rust language, and Kata.
+
 ## Weekly meeting
 
 General agenda:
