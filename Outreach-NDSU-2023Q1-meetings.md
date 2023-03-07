@@ -151,6 +151,9 @@
 - :information_source: approximate project midpoint [*] :information_source:
   - Assess progress (and discuss contingencies if necessary).
 
+- James to do a demo of `agent-ctl` (and `kata-ctl` / `kata-runtime` if
+  there is time).
+
 [*] - We can't discuss next week due to spring break.
 
 ### Status updates
@@ -188,6 +191,23 @@
 | James | | |
 
 ### Minutes
+
+Alec, Chris, Jenny and Max are starting to investigate a rust issue to work on.
+
+Gabe gave us a sneak preview of his rust log parser code and we tried
+to debug what was causing the dragonball failure. Gabe has now raised
+an issue so we can investigate this further:
+
+- https://github.com/kata-containers/kata-containers/issues/6424
+
+We agreed that James would do a brief demo of `agent-ctl` and
+`kata-ctl` / `kata-runtime` on Friday. This will help with the
+familiarisation of these two tools, and hopefully stimulate interest
+in some of the ideas for these tools:
+
+- https://github.com/kata-containers/community/wiki/NDSU---Outreach-2023-work-item-ideas
+
+Since Jenny probably won't be able to attend, Treva will try to record Friday's session.
 
 ### Actions
 
