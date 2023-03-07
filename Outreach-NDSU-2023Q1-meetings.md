@@ -154,6 +154,13 @@
 - James to do a demo of `agent-ctl` (and `kata-ctl` / `kata-runtime` if
   there is time).
 
+- Post demo, let's discuss the following issues:
+  - https://github.com/kata-containers/kata-containers/issues/5343
+    (`kata-ctl`, Alec)
+
+  - https://github.com/kata-containers/kata-containers/issues/6230
+    (`agent-ctl`, Jenny).
+
 [*] - We can't discuss next week due to spring break.
 
 ### Status updates
