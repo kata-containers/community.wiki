@@ -1,4 +1,4 @@
-# NDSU 2023 Q1 meeting notes
+# NDSU 2023 Q1 meeting notes (minutes)
 
 > **Notes:**
 >
