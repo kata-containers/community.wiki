@@ -1,6 +1,6 @@
 | Program | Duration | Number of students | Hours of dedication (students) | Notes |
 |-|-|-|-|-|
-| [NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2023 | 4-6 Students in their last year of university | 4-6 hours a week/student | <ul><li>May 4th: NDSU Engineering Expo</li><li>Last week starts May 8th</li></ul> |
+| [NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2023 | 4-6 Students in their last year of university | 4-6 hours a week/student | <ul><li>**Dev Phase 1**: January - 3 March</li><li>**Dev Phase 2**: 6 March - 15 April</li><li>**Finalize phase**: 16 April - 3 May</li><li>**NDSU Engineering Expo** (end of project): May 4</li></ul> |
 | [Boston University Fundamentals of Cloud Computing Class](https://www.bu.edu/academics/eng/courses/eng-ec-528/) | September - December 2022 | 4-6 Students | 4-6 hours a week/student | |
 | [NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2022 | 4-6 Students in their last year of university | 4-6 hours a week/student | |
 | [Outreachy](https://www.outreachy.org/) | 1st Rotation, May - August; 2nd Rotation, December - March | 1 Intern | 40 hours a week | |
