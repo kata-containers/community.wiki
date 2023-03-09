@@ -87,7 +87,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2023-03-20 | [bergwolf] [amshinde]   |                                 |                                   |   |
 | 2023-03-27 | [liubin]                | [gkurz]                         | [egernst]                         |   |
 | 2023-04-03 | [fupan]                 | [c3d]                           |                                   |   |
-| 2023-04-10 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2023-04-10 | [Bevisy]                |                                 | [cmaf]                            |   |
 | 2023-04-17 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
 
 [amshinde]: https://github.com/amshinde
