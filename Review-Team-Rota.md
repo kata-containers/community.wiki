@@ -98,6 +98,7 @@ The Rota is divided into three main regions of the world, the aim being to try a
 [dborquez]: https://github.com/dborquez
 [egernst]: https://github.com/egernst
 [gkurz]: https://github.com/gkurz
+[jodh-intel]: https://github.com/jodh-intel
 [jongwu]: https://github.com/jongwu
 [snir911]: https://github.com/snir911
 [liubin]: https://github.com/liubin
