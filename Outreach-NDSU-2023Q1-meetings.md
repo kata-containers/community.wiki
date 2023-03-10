@@ -152,7 +152,7 @@
   - Assess progress (and discuss contingencies if necessary).
 
 - James to do a demo of `agent-ctl` (and `kata-ctl` / `kata-runtime` if
-  there is time).
+  there is time): https://github.com/jamesodhunt/kata-and-tool-overview
 
 - Post demo, let's discuss the following issues:
   - https://github.com/kata-containers/kata-containers/issues/5343
@@ -176,6 +176,13 @@
 | James | | |
 
 ### Minutes
+
+James gave
+[presentation](https://github.com/jamesodhunt/kata-and-tool-overview)
+with demo which took rather longer than expected. Treva recorded it so
+Jenny can view later.
+
+No meeting next week due to mid-term break.
 
 ### Actions
 
