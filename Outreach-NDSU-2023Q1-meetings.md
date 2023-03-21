@@ -7,6 +7,54 @@
 
 ---
 
+## 2023-04-07
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | | |
+
+### Minutes
+
+### Actions
+
+## 2023-04-04
+
+> **Note:**
+>
+> :information_source: James away - back on 5th April! :information_source:
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | :information_source: James away - back on 5th April | |
+
+### Minutes
+
+### Actions
+
 ## 2023-03-31
 
 > **Note:**
@@ -35,6 +83,10 @@
 
 ## 2023-03-28
 
+> **Note:**
+>
+> :information_source: James away this week. :information_source:
+
 ### Agenda
 
 - Round robin
@@ -49,7 +101,7 @@
 | Jenny | | |
 | Max | | |
 | Treva | | |
-| James | | |
+| James | :information_source: James away this week | |
 
 ### Minutes
 
@@ -71,7 +123,7 @@
 | Jenny | | |
 | Max | | |
 | Treva | | |
-| James | | |
+| James | Out this week | |
 
 ### Minutes
 
@@ -87,15 +139,24 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec | | |
-| Chris | | |
-| Gabe | | |
-| Jenny | | |
-| Max | | |
-| Treva | | |
+| Alec | Starting to get familiar with the tasks for the [`kata-ctl iptables` command](https://github.com/kata-containers/kata-containers/issues/5343) | |
+| Chris | [Considering working on the markdown checker rewrite](https://github.com/kata-containers/tests/issues/5405) | |
+| Gabe | Great progress on [log parser rewrite](https://github.com/kata-containers/kata-containers/issues/5350) | |
+| Jenny | Unable to attend today | |
+| Max | [Considering working on improvements to the data collection script](https://github.com/kata-containers/kata-containers/issues/6469) | |
+| Treva | Unable to attend due to AC meeting clash | |
 | James | | |
 
 ### Minutes
+
+- Unfortunately, the timezone difference meant that the meeting
+  clashed with the Kata AC meeting. However, next week the problem will
+  resolve itself as the UK switches to BST/DST.
+- Round robin.
+- Chris went through some questions to help get feedback on the
+  project status.
+- James gave a five minute overview of [Coco](https://github.com/confidential-containers).
+- James out all next week.
 
 ### Actions
 
