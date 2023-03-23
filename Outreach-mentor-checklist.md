@@ -20,7 +20,7 @@ bound by the "mentors golden rule":
 
 - Lots of experience with Kata Containers and the community.
 
-- Two mentors per project.
+- Minimum of two mentors per project.
 
 - Mentors in different timezones to each other
 
