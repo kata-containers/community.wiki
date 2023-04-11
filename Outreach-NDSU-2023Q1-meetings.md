@@ -7,11 +7,188 @@
 
 ---
 
-## 2023-04-07
+## 2023-05-02
+
+> **Note:** Last meeting! :(
 
 ### Agenda
 
 - Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | Out this week | |
+
+### Minutes
+
+### Actions
+
+## 2023-04-28
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | Out this week | |
+
+### Minutes
+
+### Actions
+
+## 2023-04-25
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | Out this week | |
+
+### Minutes
+
+### Actions
+
+## 2023-04-21
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | | |
+
+### Minutes
+
+### Actions
+
+## 2023-04-18
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | | |
+
+### Minutes
+
+### Actions
+
+## 2023-04-14
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | | |
+| Chris | | |
+| Gabe | | |
+| Jenny | | |
+| Max | | |
+| Treva | | |
+| James | | |
+
+### Minutes
+
+### Actions
+
+## 2023-04-11
+
+### Agenda
+
+- Updates on actions from previous meetings.
+- Round robin
+  - Progress
+  - Problems
+  - Plan
+- Discussions
+- Presentations
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec | Started implementing `kata-ctl iptables` command | |
+| Chris | Wrote rust tool using `comrak` crate to walk markdown doc nodes | |
+| Gabe | Continuing to work on the rust log parser | |
+| Jenny | Absent for exams today. | |
+| Max | Starting to work on rust tool using `markdown-rs` crate | |
+| Treva | Absent. | |
+| James | Quick demo of `kata-runtime iptables` including proving that firewall rules applied by running `iptables -vL` inside VM using debug console |
+
+### Minutes
+
+- Gabe kindly offered to have a meeting with the team to explain
+  how to set up a multi developer git environment that avoids rebasing
+  until the very last stage (to ensure each user can `git push` and
+  `git pull` without causing conflicts due to rebase rewriting
+  history).
+
+- James gave a quick demo of `kata-runtime iptables` including proving
+  that firewall rules applied by running `iptables -vL` inside VM
+  using the [debug console](https://github.com/kata-containers/kata-containers/blob/main/docs/Developer-Guide.md#set-up-a-debug-console). Also mentioned that Alec and Jenny should enable [full debug](https://github.com/kata-containers/kata-containers/blob/main/docs/Developer-Guide.md#enable-full-debug) to help with testing `kata-ctl iptables [get|set] ...`.
+
+### Actions
+
+## 2023-04-07
+
+> **Note:**
+>
+> :information_source: Gah! James away due to Easter public holiday days in
+> the UK.
+
+### Agenda
+
+- James on holiday so no meeting?
 
 ### Status updates
 
