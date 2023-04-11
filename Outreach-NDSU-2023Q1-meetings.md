@@ -163,7 +163,7 @@
 | Jenny | Absent for exams today. | |
 | Max | Starting to work on rust tool using `markdown-rs` crate | |
 | Treva | Absent. | |
-| James | Quick demo of `kata-runtime iptables` including proving that firewall rules applied by running `iptables -vL` inside VM using debug console |
+| James | |
 
 ### Minutes
 
