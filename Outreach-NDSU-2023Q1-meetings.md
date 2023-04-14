@@ -129,17 +129,33 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec | | |
-| Chris | | |
-| Gabe | | |
-| Jenny | | |
-| Max | | |
+| Alec & Jenny | Have implemented a lot of the code and added unit tests | |
+| Chris & Max | Looking at next stage of markdown checker | |
+| Gabe | Lots of progress | |
 | Treva | | |
 | James | | |
 
 ### Minutes
 
+We talked through the next stages of what Chris and Max will need to
+do for the markdown checker. James has updated the issues with further
+details on this here:
+
+- https://github.com/kata-containers/tests/issues/5405#issuecomment-1508798773
+
+We set up Chris' system by adding Chris's `comrak` test program to
+Chris' `tests` clone, configuring a `chris` remote (pointing to his
+[`tests` fork](https://github.com/Christopher-C-Robinson/tests), and
+pushed all the files after ensuring `cargo build` worked.
+
+Gabe talked us through some of his latest changes to his rust log parser.
+
 ### Actions
+
+- James needs to re-review Gabe's PR.
+
+- James to speak to Chelsea about the Alec & Jenny's latest mail on
+  current direction of the `iptables` code.
 
 ## 2023-04-11
 
