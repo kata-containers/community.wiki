@@ -65,30 +65,32 @@ The Rota is divided into three main regions of the world, the aim being to try a
 
 | YYYY-MM-DD |      APAC               |              EMEA               |          AMER                     | Notes
 | ---------- | ----------------------- | ------------------------------- | --------------------------------- |--------
-| 2022-11-07 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2022-11-14 | [fupan]                 | [c3d]                           |                                   |   |
-| 2022-11-21 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
-| 2022-11-28 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
-| 2022-12-05 | [bergwolf] [amshinde]   |                                 |                                   |   |
-| 2022-12-12 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2022-12-19 | [fupan]                 | [c3d]                           |                                   |   |
-| 2022-12-26 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
-| 2023-01-02 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
-| 2023-01-09 | [bergwolf] [amshinde]   |                                 |                                   |   |
-| 2023-01-16 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2023-01-23 | [fupan]                 | [c3d]                           |                                   |   |
-| 2023-01-30 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
-| 2023-02-06 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
-| 2023-02-13 | [bergwolf] [amshinde]   |                                 |                                   |   |
-| 2023-02-20 | [liubin]                | [gkurz]                         | [egernst]                         |   |
-| 2023-02-27 | [fupan]                 | [c3d]                           |                                   |   |
-| 2023-03-06 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
-| 2023-03-13 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
-| 2023-03-20 | [bergwolf] [amshinde]   |                                 |                                   |   |
-| 2023-03-27 | [liubin]                | [gkurz]                         | [egernst]                         |   |
 | 2023-04-03 | [fupan]                 | [c3d]                           |                                   |   |
 | 2023-04-10 | [Bevisy]                |                                 | [cmaf]                            |   |
 | 2023-04-17 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2023-04-24 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2023-05-01 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2023-05-08 | [fupan]                 | [c3d]                           |                                   |   |
+| 2023-05-15 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2023-05-22 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2023-05-29 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2023-06-05 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2023-06-12 | [fupan]                 | [c3d]                           |                                   |   |
+| 2023-06-19 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2023-06-26 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2023-07-03 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2023-07-10 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2023-07-17 | [fupan]                 | [c3d]                           |                                   |   |
+| 2023-07-24 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2023-07-31 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2023-08-07 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2023-08-14 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2023-08-21 | [fupan]                 | [c3d]                           |                                   |   |
+| 2023-08-28 | [Bevisy]                | [jodh-intel]                    | [cmaf]                            |   |
+| 2023-09-04 | [jongwu]                | [snir911]                       | [dborquez]                        |   |
+| 2023-09-11 | [bergwolf] [amshinde]   |                                 |                                   |   |
+| 2023-09-18 | [liubin]                | [gkurz]                         | [egernst]                         |   |
+| 2023-09-25 | [fupan]                 | [c3d]                           |                                   |   |
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
