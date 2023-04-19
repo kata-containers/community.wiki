@@ -107,15 +107,24 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec | | |
-| Chris | | |
-| Gabe | | |
-| Jenny | | |
-| Max | | |
+| Alec & Jenny | Making progress with some help from Gabe. | |
+| Chris & Max | Looking at golang markdown tool for inspiration. | |
+| Gabe | More progress on draft rust log parser PR | |
 | Treva | | |
 | James | | |
 
 ### Minutes
+
+- We discussed PRs and the fact that you can raise a single PR and use
+  that "continuously" for the draft work up until the final version
+  after all the reviewer feedback has been applied: just `git push -f`
+  and GitHub will update the PR for you. Related, once a PR is ready
+  for a final review, just remove the `wip`/`rfc` labels or comments
+  in the PR summary line.
+
+- Chris absent as unwell.
+
+- Jenny let us know she will be out on Friday for drill.
 
 ### Actions
 
