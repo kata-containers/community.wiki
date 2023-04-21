@@ -85,15 +85,24 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec | | |
-| Chris | | |
+| Alec & Jenny | | |
+| Chris & Max | | |
 | Gabe | | |
-| Jenny | | |
-| Max | | |
 | Treva | | |
 | James | | |
 
 ### Minutes
+
+- Max absent as unwell today.
+- Jenny absent as away on drill.
+- Alec is having problems with rust lifetimes and is planning to share
+  his code with James to see if he can help.
+- Chris is making progress.
+- Gabe's PR is mostly done. He just needs to update the doc and write
+  some more unit tests. At that point, the PR can be taken out of
+  draft and can be reviewed by the community.
+- Treva asked for us to give her hoodie sizes as she has some Kata
+  swag!
 
 ### Actions
 
