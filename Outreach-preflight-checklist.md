@@ -22,6 +22,8 @@ successful outreach project.
 | learn | helpful | Familiarity with [the markdown document format](https://en.wikipedia.org/wiki/Markdown) | All Kata docs are written in the [GitHub flavoured markdown variant](https://github.github.com/gfm) |
 | tooling | recommended | Understand the implications of copying text files between Linux and Windows / Mac system (hint: line endings) | Only applies if you are not using a Linux environment for development |
 | project | recommended | Familiarity with "containers" and differences to VMs (virtual machines) | Have you used docker, containerd? QEMU, VirtualBox, VMware, Parallels, _etc_? |
+| project | required | Read and agree to our [code of conduct](https://github.com/kata-containers/community/blob/main/CODE_OF_CONDUCT.md) | |
+| project | essential | Read the Kata [contributing guide](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md) | Skim and refer back as necessary |
 
 > **Notes:**
 >
@@ -146,6 +148,10 @@ Each student will need an account with the following free services.
 |-|-|-|-|
 | project | required | A [GitHub](https://github.com) account | |
 | project | required | A [Slack](https://slack.com) account | |
+
+## Required reading
+
+- Read [Kata Containers contributing guide](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md).
 
 ## Appendices
 
