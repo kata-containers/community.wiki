@@ -87,6 +87,19 @@
   comment out / remove the `--deny warnings` in the `Makefile`
   temporarily.
 
+  Related to this, James mentioned that you can also "annotate"
+  variables/functions with the magic "allow" line below to disable the
+  compiler warnings:
+
+  ```rust
+  // XXX: The line below stops the compiler complaining.
+  #[allow(dead_code)]
+  let an_unused_variable = "foo";
+  ```
+
+  However, when you are ready to raise a PR, you'll have to clean up
+  all the warnings to keep the CI and the Kata reviewers happy! :smile:
+
 - We also talked about `make` and it's somewhat obtuse
   syntax, plus why Kata creates `Makefile`'s for all the tools and
   components.
