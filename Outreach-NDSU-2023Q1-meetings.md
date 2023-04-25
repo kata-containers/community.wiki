@@ -63,17 +63,42 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec | | |
-| Chris | | |
-| Gabe | | |
-| Jenny | | |
-| Max | | |
+| Alec & Jenny | Raised two iptables command draft PRs | |
+| Chris & Max | Lots of updates to the rust markdown parser | |
+| Gabe | Absent today | |
 | Treva | | |
-| James | Out this week | |
+| James | | |
 
 ### Minutes
 
+- We talked through the changes that Alec and Jenny need to perform on
+  their draft PR.
+
+- Chris gave a demo of his and Max's rust markdown parser showing that
+  it extracts headings and links, performs some checks and also dump
+  some statistics.
+
+  We also turned it into a [draft PR](https://github.com/kata-containers/tests/pull/5621) in the meeting.
+
+- We also talked about the fact that Kata builds rust code by setting
+  `RUSTFLAGS=--deny warnings`, which makes even unused variables to
+  cause a compile fail. To work around it, either run `cargo build`
+  iniitially (rather than `make` (which sets the deny flag)), or
+  comment out / remove the `--deny warnings` in the `Makefile`
+  temporarily.
+
+- We also talked about `make` and it's somewhat obtuse
+  syntax, plus why Kata creates `Makefile`'s for all the tools and
+  components.
+
 ### Actions
+
+- James to review Chris and Max's [rust markdown parser PR](https://github.com/kata-containers/tests/pull/5621).
+
+- Alec and Jenny to go through James' review feedback to tweak
+  their branch.
+
+- Gabe to update his log parser PR based on review feedback.
 
 ## 2023-04-21
 
