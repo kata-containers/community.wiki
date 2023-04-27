@@ -103,7 +103,7 @@ it does not function as expected since:
 - Kata Containers will not run with QEMU since the `kmod` tools
   (`modprobe` _et al_) are not available.
 
-This mean the `vhost_vsock` and `vhost_net` kernel modules cannot be
+This means the `vhost_vsock` and `vhost_net` kernel modules cannot be
 loaded (required for QEMU). Although Kata could be made to work (by
 reconfiguring it to use Cloud Hypervisor which does not require kernel
 support for VSOCK), we cannot work around the issue with containerd.
