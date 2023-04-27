@@ -24,6 +24,7 @@ successful outreach project.
 | project | recommended | Familiarity with "containers" and differences to VMs (virtual machines) | Have you used docker, containerd? QEMU, VirtualBox, VMware, Parallels, _etc_? |
 | project | required | Read and agree to our [code of conduct](https://github.com/kata-containers/community/blob/main/CODE_OF_CONDUCT.md) | |
 | project | essential | Read the Kata [contributing guide](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md) | Skim and refer back as necessary |
+| copyright | possibly required | Check who owns the copyright for your contributions | See the [#copyright] section. |
 
 > **Notes:**
 >
@@ -31,6 +32,33 @@ successful outreach project.
 >   but if all the skills listed are new to a student, they may need
 >   to reconsider as there may not be sufficient time to learn the
 >   prerequisite skills before starting on the main project.
+
+### Copyright
+
+All Kata Containers source files must contain a
+[license header](https://github.com/kata-containers/kata-containers/blob/main/docs/Licensing-strategy.md)
+and a
+[copyright header](https://github.com/kata-containers/kata-containers/blob/main/docs/code-pr-advice.md#copyright-and-license).
+
+If you create any new source files where the language supports adding
+comments, _you_ will need to specify the copyright header. The
+following are "rules of thumb" only: _it is **your** responsibility to
+determine the correct copyright owner_:
+
+- If you work for a company or organisation, they will _generally_
+  require you to specify their name as the copyright holder.
+
+- If you are studying at an educational establishment, please check
+  with your tutor to see who will own the copyright.
+
+- If you are an individual not associated with a company or
+  organisation, you will generally specify your name(s) in the
+  copyright header.
+
+  The name(s) specified must be your actual name(s), not aliases,
+  nick-names, GitHub usernames or social media usernames.
+
+If in doubt, ask someone for help!
 
 ## Required equipment
 
