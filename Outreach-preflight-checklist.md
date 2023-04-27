@@ -58,7 +58,7 @@ determine the correct copyright owner_:
   The name(s) specified must be your actual name(s), not aliases,
   nick-names, GitHub usernames or social media usernames.
 
-If in doubt, ask someone for help!
+> **Note:** If in doubt, ask someone for help!
 
 ## Required equipment
 
