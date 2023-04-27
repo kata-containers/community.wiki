@@ -96,10 +96,17 @@ virtualisation support.
 
 [^3]: Although the GitHub Codespace environment supports
 virtualisation, it appears that environment is a restricted
-Docker-based one that does not provide systemd. Although it may be
-possible to install and run Kata
-Containers in this environment, it will be significantly more
-difficult than other installation methods.
+Docker-based one that does not provide systemd. Although it is
+possible to install containerd and Kata Containers in this environment,
+it does not function as expected since:
+- containerd is unable to mount resources.
+- Kata Containers will not run with QEMU since the `kmod` tools
+  (`modprobe` _et al_) are not available.
+
+This mean the `vhost_vsock` and `vhost_net` kernel modules cannot be
+loaded (required for QEMU). Although Kata could be made to work (by
+reconfiguring it to use Cloud Hypervisor which does not require kernel
+support for VSOCK), we cannot work around the issue with containerd.
 
 #### Setup steps
 
