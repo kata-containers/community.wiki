@@ -24,7 +24,7 @@ successful outreach project.
 | project | recommended | Familiarity with "containers" and differences to VMs (virtual machines) | Have you used docker, containerd? QEMU, VirtualBox, VMware, Parallels, _etc_? |
 | project | required | Read and agree to our [code of conduct](https://github.com/kata-containers/community/blob/main/CODE_OF_CONDUCT.md) | |
 | project | essential | Read the Kata [contributing guide](https://github.com/kata-containers/community/blob/main/CONTRIBUTING.md) | Skim and refer back as necessary |
-| copyright | possibly required | Check who owns the copyright for your contributions | See the [#copyright] section. |
+| copyright | possibly required | Check who owns the copyright for your contributions | See the [copyright](#copyright) section. |
 
 > **Notes:**
 >
