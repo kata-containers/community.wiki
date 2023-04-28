@@ -41,17 +41,27 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec | | |
-| Chris | | |
+| Alec & Jenny | | |
+| Chris & Max | | |
 | Gabe | | |
-| Jenny | | |
-| Max | | |
 | Treva | | |
 | James | Out this week | |
 
 ### Minutes
 
+- James has approved Gabe's PR, so it only needs one more "ack" to
+  land.
+
+- James has re-reviewed Alec and Jenny's iptables PR and we discussed
+  some of the next steps briefly.
+
+- James has re-reviewed Chris and Max's markdown checker PR and made a
+  list of suggestions on the issue.
+
 ### Actions
+
+- James to send out the link to a clap derive test program:
+  https://github.com/jamesodhunt/test-clap-derive-cli-parsing
 
 ## 2023-04-25
 
