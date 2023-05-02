@@ -7,7 +7,7 @@
 
 ---
 
-## 2023-05-02
+## 2023-05-05
 
 > **Note:** Last meeting! :(
 
@@ -19,15 +19,45 @@
 
 | Person | Update | Blockers |
 |-|-|-|
-| Alec | | |
-| Chris | | |
+| Alec & Jenny | | |
+| Chris & Max | | |
 | Gabe | | |
-| Jenny | | |
-| Max | | |
 | Treva | | |
 | James | Out this week | |
 
 ### Minutes
+
+## 2023-05-02
+
+> **Note:** penultimate meeting! :(
+
+### Agenda
+
+- Round robin
+
+### Status updates
+
+| Person | Update | Blockers |
+|-|-|-|
+| Alec & Jenny | | |
+| Chris & Max | | |
+| Gabe | Sent apologies as has a dental appointment. | |
+| Treva | | |
+| James | Out this week | |
+
+### Minutes
+
+- Alec and Jenny need to update
+  [their `kata-ctl iptables` PR](https://github.com/kata-containers/kata-containers/pull/6716)
+  and get it building with `cargo`. We recreated their feature branch
+  as it was conflicted and updated the PR branch which now has a
+  single commit as expected.
+
+- Chris and Max are working through the review feedback for
+  [their `check-markdown` PR](https://github.com/kata-containers/tests/pull/5621).
+
+- Gabe's [`log-parser` PR](https://github.com/kata-containers/kata-containers/pull/6512)
+  needs to be run through `rustfmt` to fix a lint issue.
 
 ### Actions
 
