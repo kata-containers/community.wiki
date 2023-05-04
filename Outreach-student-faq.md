@@ -7,6 +7,8 @@
 Your mentors will work with you to identify tasks that are
 interesting, challenging and educational.
 
+Initially, take a look at [[Outreach-student-your-first-pr]].
+
 To help the mentors identify suitable tasks, they will need to know a
 little about you, specifically:
 
