@@ -101,6 +101,11 @@ Key:
 
 ## Questions and answers
 
+### Should I wait for a few weeks before asking questions?
+
+**No!** Please ask questions as soon as you have them so your mentors
+can help you quickly.
+
 ### I am struggling to learn rust / I give up with rust! / rust is too hard
 
 We've all been there :smile: Rust is an exceptionally difficult
@@ -129,7 +134,7 @@ The best advice we can give is:
 
 - Ask your mentors for help.
 
-  - They have have tips and tricks
+  - They have tips and tricks.
   - They may also be able to provide you with sample programs to help you grasp difficult concepts.
   - They will find code/doc examples to help you understand areas you
     are struggling with.
@@ -144,6 +149,63 @@ make major contributions to the Kata project.
 
 Don't get caught in the trap of thinking you need to know everything.
 Just start writing a few test programs a
+
+### Can I work in a group or small team?
+
+Whether you each work on a small project individually, or form small
+groups is up to you and your educational establishment. There are
+benefits and complications with both approaches, some of which are
+listed below.
+
+#### Advantages of working in a small group
+
+- Can be a great way to learn more quickly.
+
+  Think "pair programming".
+
+- The challenge is shared.
+
+- Guarantees that you will communicate with one another!
+
+- Keeps you motivated.
+
+#### Disadvantages of working in a small group
+
+- Complicates development.
+
+  See the [sharing a git repo](Outreach-student-sharing-a-git-repo) page.
+
+- Can be awkward if one of you is ill, or on holiday, or doing most
+  of the work.
+
+- You may need to compromise on your preferred approach and on which
+  parts of the task you work on.
+
+### What are the advantages and disadvantages of working alone?
+
+#### Advantages of working individually on a task
+
+- You have full control:
+  - You get to make all the decisions.
+  - You get to write all the code.
+  - You get all the credit for the task ;)
+
+#### Disadvantages of working individually on a task
+
+- You may not communicate enough with your team.
+
+  Even if the rest of the outreach team are working on other issues,
+  you should all communicate regularly, ideally daily.
+
+- You may get "stuck".
+
+  If you don't know what to do next, or you cannot resolve an issue,
+  **speak to your mentors** who will help you overcome this! :smile:
+
+### What if I decide later that I'd like to work in a team?
+
+That can usually be accommodated, but it's easier if you make this
+decision earlier rather than later in the project cycle.
 
 ### When should I raise a PR?
 
@@ -225,6 +287,37 @@ where multiple folk have raise PRs for the same work.
 
 Hence, it is strongly suggested that you raise a PR as early as
 possible.
+
+### What if my PR hasn't been merged by the end of the outreach project?
+
+Your mentors will provide feedback to your professor or teacher as
+close to the end of the outreach project as possible, to give you as
+much time as possible to complete the task.
+
+However, if your PR hasn't been merged, this is not necessarily a
+reflection on you. The CI often complicates (slows down) PRs merging.
+
+As a minimum, by the end of the outreach project you should aim to:
+
+- Have raised at least _two_ PRs:
+  - The first is your "typo" fix.
+  - The second is your "main" work item.
+- Your typo PR should have been merged.
+- The code on your main PR should compile, and include documentation
+  if appropriate.
+- If you add unit tests, you'll get extra credit as these are
+  critically important to maintain quality.
+
+### Can I continue to work on my PR after the outreach project ends?
+
+Of course! Although you will be graded at the end of the outreach
+project, you are still allowed to finish any outstanding work after
+the project officially ends.
+
+### Can I continue to work on Kata after the outreach project ends?
+
+Again, of course! Feel free to contribute as and when you wish. All
+contributions are valuable to the project.
 
 ## Final thoughts
 
