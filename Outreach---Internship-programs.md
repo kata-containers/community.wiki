@@ -90,3 +90,13 @@ Mentors: [fidencio] [jodh-intel]
 [Christopher-C-Robinson]: https://github.com/Christopher-C-Robinson
 
 [mentor]: https://github.com/kata-containers/community/wiki/Outreach-mentor-checklist
+
+## See also
+
+- [[Outreach]]
+- [[Outreach-preflight-checklist]] 
+- [[Outreach-student-checklist]] 
+- [[Outreach-student-your-first-pr]]
+- [[Outreach-student-faq]]
+- [[Outreach-process-improvement-ideas]]
+- [[Outreach-student-sharing-a-git-repo]]
