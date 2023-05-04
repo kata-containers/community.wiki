@@ -227,6 +227,32 @@ Talk to your mentor(s) and they will likely suggest that you break the
 code into smaller parts which can be converted into individual smaller
 PRs. They will help you do this.
 
+### I don't understand / agree with some of the review comments. What do I do?
+
+When you raise a PR, members of the community will review it by making
+comments and asking questions.
+
+Sometimes, you may not understand their comment or you may disagree
+with their views. This is natural. In these cases:
+
+- Speak to your mentors.
+- Respond to the comments on your PR asking for further information or
+  clarification.
+
+Maybe the commenter may have misunderstood your code. Maybe
+you have misunderstood the task. The crucial point is to keep
+communicating until you both understand: the commenter understands
+your PR and you understand the commenters point of view.
+
+### Some of the CI checks are failing for my PR. What do I do?
+
+Talk to your mentors.
+
+But also, try clicking the failing CI to see if there are log files
+that you can look at to try to identify the failure. Our CI is very
+complex and occasionally will fail due to timeout or network issues.
+It could also fail due to a code problem unrelated to your changes.
+
 ### What if I raise my "main" rust PR at the end of the outreach project?
 
 Spending months working on a large piece of code "in private" and
