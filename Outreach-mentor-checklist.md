@@ -80,7 +80,7 @@ slowly to the "main" (bigger) tasks:
 
 ## Weekly meeting
 
-General agenda:
+### General agenda for weekly meeting
 
 - Any opens/problems/concerns/worries?
 - Round robin "status update" from each student:
@@ -88,6 +88,15 @@ General agenda:
   - Any problems? **Note:** This should **always** be "yes" as we'd like to understand the issues faces and how they overcame them! Plus, it encourages the students to talk about (minor) issues as it will hopefully encourage them to raise any big issues later!
 - Discuss plan for next meeting.
 - Offer to present to students on particular topics of interest.
+
+### Questions for final weekly meeting
+
+- Questions to ask students:
+  - What have you learned?
+  - What went well?
+  - What did not go so well?
+  - What would you do differently next time?
+  - What advice would you give to the next outreach students?
 
 ## Presentation ideas
 
