@@ -69,6 +69,8 @@ slowly to the "main" (bigger) tasks:
 
   Even a typo spelling fix is good!
 
+  - See: [[Outreach-student-your-first-pr]].
+
 - Once they have landed their first PR, help them to find a small rust
   issue to work on.
 
@@ -110,6 +112,7 @@ slowly to the "main" (bigger) tasks:
 
 - [[Outreach-preflight-checklist]] 
 - [[Outreach-student-checklist]] 
+- [[Outreach-student-your-first-pr]]
 - [[Outreach-student-faq]]
 - [[Outreach-process-improvement-ideas]]
 - [[Outreach-student-sharing-a-git-repo]]

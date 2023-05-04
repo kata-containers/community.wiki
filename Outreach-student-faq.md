@@ -284,7 +284,7 @@ reflection on you. The CI often complicates (slows down) PRs merging.
 As a minimum, by the end of the outreach project you should aim to:
 
 - Have raised at least _two_ PRs:
-  - The first is your "typo" fix.
+  - The [first PR](Outreach-student-your-first-pr) is your "typo" fix.
   - The second is your "main" work item.
 - Your typo PR should have been merged.
 - The code on your main PR should compile, and include documentation
@@ -308,5 +308,6 @@ contributions are valuable to the project.
 - [[Outreach-preflight-checklist]] 
 - [[Outreach-student-sharing-a-git-repo]]
 - [[Outreach-student-faq]]
+- [[Outreach-student-your-first-pr]]
 - [[Outreach-process-improvement-ideas]]
 - [[Outreach-mentor-checklist]] 
