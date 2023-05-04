@@ -73,8 +73,8 @@ determine the correct copyright owner_:
 
 - If your personal system is not running Linux, although it is
   _possible_ to run Kata Containers on Linux using virtualisation
-  technologies, this will require additional setup and incur a
-  performance overhead.
+  technologies on Microsoft Windows and Apple Mac systems, this will
+  require additional setup and incur a performance overhead.
 
 > **Important:**
 >

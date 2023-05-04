@@ -103,6 +103,8 @@ Key:
 
 ### Should I wait for a few weeks before asking questions?
 
+### Should I wait for a few weeks before asking questions?
+
 **No!** Please ask questions as soon as you have them so your mentors
 can help you quickly.
 
