@@ -27,4 +27,4 @@ Please get in contact with Treva!
 
 ## Current and previous outreach projects
 
-See [[Outreach---Internship-programs]].
+See the [list of Outreach Internship programmes](Outreach---Internship-programs).
