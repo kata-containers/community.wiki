@@ -33,6 +33,13 @@ successful outreach project.
 >   to reconsider as there may not be sufficient time to learn the
 >   prerequisite skills before starting on the main project.
 
+## Work in small teams or as individuals
+
+You will need to decide whether you want to work in small teams (if
+permitted by your organisation?) or as individuals.
+
+See the [[Outreach-student-faq]] for some thoughts on this.
+
 ## Copyright
 
 All Kata Containers source files must contain a
