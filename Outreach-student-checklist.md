@@ -115,7 +115,7 @@ little about you, specifically:
 - What areas interest you.
 - _etc_.
 
-### I'm not happy with the task I've been given to work out. What should I do?
+### I am not happy with the task I've been given to work out. What should I do?
 
 Speak to your mentors! They will help you to either find a different
 way of approaching the task, or identify a more suitable task for you.
