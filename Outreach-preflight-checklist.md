@@ -222,5 +222,6 @@ Each student will need an account with the following free services.
 - [[Outreach-student-sharing-a-git-repo]]
 - [[Outreach-student-checklist]] 
 - [[Outreach-student-faq]]
+- [[Outreach-student-your-first-pr]]
 - [[Outreach-process-improvement-ideas]]
 - [[Outreach-mentor-checklist]] 
