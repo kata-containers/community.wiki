@@ -94,6 +94,18 @@ The system **must** have virtualisation enabled to allow the creation
 of Virtual Machines (VMs). If the environment itself is virtualised,
 _nested virtualisation_ must also be enabled.
 
+> **Note:**
+>
+> If you are really not able to get access to a system that supports
+> virtualisation (to allow you to run Kata Containers), you can still
+> participate. However, you will be restricted to working on tasks
+> that are not directly related to creating containers. For example,
+> you may be able to make contributions to areas such as:
+>
+> - tooling
+> - unit tests (these do not create virtual machines)
+> - documentation
+
 #### System specification
 
 > **Note:**
