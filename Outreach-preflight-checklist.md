@@ -1,5 +1,10 @@
 # Kata Containers Outreach pre-flight checklist
 
+> **Note:**
+>
+> This document should be read by students and their professors /
+> teachers to ensure a successful outreach project.
+
 ## Overview
 
 This page lists the assumptions and requirements for a potential
@@ -219,6 +224,7 @@ Each student will need an account with the following free services.
 
 ## See also
 
+- [[Outreach]]
 - [[Outreach-student-sharing-a-git-repo]]
 - [[Outreach-student-checklist]] 
 - [[Outreach-student-faq]]

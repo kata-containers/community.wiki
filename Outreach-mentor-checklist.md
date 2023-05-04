@@ -110,6 +110,7 @@ slowly to the "main" (bigger) tasks:
 
 ## See also
 
+- [[Outreach]]
 - [[Outreach-preflight-checklist]] 
 - [[Outreach-student-checklist]] 
 - [[Outreach-student-your-first-pr]]

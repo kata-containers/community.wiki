@@ -154,6 +154,7 @@ $ git rebase -i main
 
 ## See also
 
+- [[Outreach]]
 - [[Outreach-preflight-checklist]] 
 - [[Outreach-student-checklist]] 
 - [[Outreach-student-sharing-a-git-repo]]

@@ -1,0 +1,30 @@
+# Kata Containers Outreach
+
+Kata Containers offers an outreach programme for students and
+individuals interested in learning more about a successful open source
+project like Kata Containers, and also being able to make real-world
+contributions under the guidance of senior members of the project.
+
+## If you want to be involved in a Kata Containers Outreach project
+
+Please get in contact with Treva!
+
+| Name / mail | Location | Timezone | Role | GitHub ID | Slack ID | Fastest contact method |
+|-|-|-|-|-|-|-|
+| Treva N. Williams | East Coast US | EST | Coordinator | [OGtrilliams] | `@trilliams` | Slack |
+
+## Starting point
+
+- For students / mentee's:
+
+  - [Student pre-flight checklist](Outreach-preflight-checklist)
+  - [Student checklist](Outreach-student-checklist)
+  - [Student FAQ](Outreach-student-faq)
+  - [Your first PR](Outreach-student-your-first-pr)
+
+- For mentors:
+  - [Outreach mentor checklist](Outreach-mentor-checklist)
+
+## Current and previous outreach projects
+
+See [[Outreach---Internship-programs]].
