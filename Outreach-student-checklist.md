@@ -101,7 +101,24 @@ Key:
 
 ## Questions and answers
 
-### Should I wait for a few weeks before asking questions?
+### What tasks should I work on?
+
+Your mentors will work with you to identify tasks that are
+interesting, challenging and educational.
+
+To help the mentors identify suitable tasks, they will need to know a
+little about you, specifically:
+
+- What computer languages you already know.
+- What computer language(s) you want to learn.
+- How long you have been programming. 
+- What areas interest you.
+- _etc_.
+
+### I'm not happy with the task I've been given to work out. What should I do?
+
+Speak to your mentors! They will help you to either find a different
+way of approaching the task, or identify a more suitable task for you.
 
 ### Should I wait for a few weeks before asking questions?
 
