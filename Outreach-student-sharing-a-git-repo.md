@@ -151,3 +151,11 @@ $ git rebase -i main
 
 - Browse to [main Kata Containers - repository](https://github.com/kata-containers/kata-containers)
   and click the yellow banner that should be displayed asking if you want to create a PR.
+
+## See also
+
+- [[Outreach-preflight-checklist]] 
+- [[Outreach-student-checklist]] 
+- [[Outreach-student-sharing-a-git-repo]]
+- [[Outreach-process-improvement-ideas]]
+- [[Outreach-mentor-checklist]] 
