@@ -161,6 +161,13 @@ The best advice we can give is:
 Ultimately, learning rust is no different to learning any other language. Eventually, your
 brain _will_ absorb it, but it does tend to take longer with rust!
 
+### When should I start writing code?
+
+Day 1, if not before! You cannot learn programming purely from books, presentations
+or videos. You need to do it ;)
+
+Have a go. Try to write a simple program. Make mistakes. If you get stuck, ask for help.
+
 ### Do I need to learn every feature in rust before I start writing PRs?
 
 Absolutely not! You **do not** need to be a rust language expert to
