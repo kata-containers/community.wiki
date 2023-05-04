@@ -125,6 +125,37 @@ way of approaching the task, or identify a more suitable task for you.
 **No!** Please ask questions as soon as you have them so your mentors
 can help you quickly.
 
+### When should I start working on my task?
+
+As soon as possible. It's important to start trying to attack the
+problem as early as possible.
+
+Also, aim to work consistently: allocate the required number of hours
+per week for the Kata Containers outreach work and stick to it.
+
+Do **not** adopt one of the following approaches:
+
+- > "I'll do the bare minimum for a few weeks, until I've learned rust."
+
+- > "I'll wait until the last week or so before starting to code."
+
+- > "I'll let my team do most of the work."
+
+Why?
+
+- Your mentors will notice and grade you accordingly!
+
+- You will not be taking advantage of the unique opportunity you have been given.
+
+  Lots of folk want to get involved in Kata Containers but don't get
+  the "one on one" mentoring opportunity you have, so don't waste it! ;)
+
+- You will be letting yourself down.
+
+  The contributions you make will exist in the git history of the
+  project forever. They can also act as part of your résumé / CV,
+  so make them good.
+
 ### I am struggling to learn rust / I give up with rust! / rust is too hard
 
 We've all been there :smile: Rust is an exceptionally difficult
