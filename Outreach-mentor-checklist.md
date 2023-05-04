@@ -111,3 +111,4 @@ slowly to the "main" (bigger) tasks:
 - [[Outreach-preflight-checklist]] 
 - [[Outreach-student-checklist]] 
 - [[Outreach-process-improvement-ideas]]
+- [[Outreach-student-sharing-a-git-repo]]

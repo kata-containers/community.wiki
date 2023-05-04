@@ -2,7 +2,7 @@
 
 This page lists some initial tasks that Kata Containers outreach students should consider performing early on in the process.
 
-### Advice
+## Advice
 
 Before we continue, let's pause for a classic quote from the cover of the Hitchhiker's Guide to the Galaxy...
 
@@ -47,12 +47,12 @@ Or in more detail...
 >
 > ... ask one of your mentors!
 
-### Assumptions and requirements
+## Assumptions and requirements
 
 For details of required skills and knowledge, required hardware, _etc_,
 see the [[pre-flight checklist page|Outreach-preflight-checklist]].
 
-### Required skills and knowledge
+## Required skills and knowledge
 
 ### Tasks
 
@@ -88,7 +88,7 @@ Key:
 
 - `(*)`: Day 1? Seriously? Yes! :smile:
 
-## Advice
+### Tasks advice
 
 > **Note:**
 >
@@ -372,3 +372,4 @@ See the [[pre-flight checklist page|Outreach-preflight-checklist]].
 - [[Outreach-preflight-checklist]] 
 - [[Outreach-mentor-checklist]] 
 - [[Outreach-process-improvement-ideas]]
+- [[Outreach-student-sharing-a-git-repo]]
