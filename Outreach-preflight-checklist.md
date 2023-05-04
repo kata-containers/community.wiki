@@ -33,7 +33,7 @@ successful outreach project.
 >   to reconsider as there may not be sufficient time to learn the
 >   prerequisite skills before starting on the main project.
 
-### Copyright
+## Copyright
 
 All Kata Containers source files must contain a
 [license header](https://github.com/kata-containers/kata-containers/blob/main/docs/Licensing-strategy.md)
