@@ -15,7 +15,6 @@ This page is designed to capture feedback on ways to improve the [Kata Container
 | Don't use "git integration" features in editors - use git on the command line | Give full control and helps you really understand what is happening |
 | Meet regularly (ideally daily) **in person** if possible | The more communication the better! ;) |
 
-
 ## Assumptions
 
 Students have familiarity with:
