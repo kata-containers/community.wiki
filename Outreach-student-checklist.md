@@ -28,15 +28,15 @@ Please continue to refer to this advice whilst reading through the remainder of 
 
 Ok? Let's do this!
 
-### The Golden Rule
+### The Golden Rules
 
 By participating in a Kata Containers Outreach project you agree to be bound by the "Golden Rule":
 
-> **Golden Rule:** If in doubt, ask a mentor!
+> **Golden Rule #1:** If in doubt, ask a mentor!
 
 Or in more detail...
 
-> **Golden Rule:** If you...
+> **Golden Rule #1:** If you...
 >
 > - get stuck
 > - have questions
@@ -46,6 +46,12 @@ Or in more detail...
 > - just want to chat ;)
 >
 > ... ask one of your mentors!
+
+> **Golden Rule #2:** Talk to each other regularly and in person if possible.
+
+If at all possible arrange to meet each other daily, in person to talk
+over progress, issues, and to discuss what you've learned and what you
+are struggling with.
 
 ## Assumptions and requirements
 

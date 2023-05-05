@@ -80,6 +80,21 @@ slowly to the "main" (bigger) tasks:
   They should now feel more comfortable with GitHub, the CI, the
   review process, rust tooling, the rust language, and Kata.
 
+- Recommend the students start using git from day 1!
+
+  Many students will need a lot of help to understand `git(1)` and GitHub.
+
+  `git` and GitHub combined are a complex system. The students will
+  need to understand concepts such as fork, clone, local clone,
+  branch, remote and rebase.
+
+  Since editors with built in "git integration" hide important details
+  from the user, recommend they use git _on the command-line_!
+
+  As an example, they could use git to keep track of notes on the
+  progress they make by creating a git repo and adding a single
+  markdown file into it.
+
 ## Weekly meeting
 
 ### General agenda for weekly meeting
