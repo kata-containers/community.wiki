@@ -95,6 +95,41 @@ slowly to the "main" (bigger) tasks:
   progress they make by creating a git repo and adding a single
   markdown file into it.
 
+## Contingency plans
+
+### Mentor absence contingencies
+
+Ensure students know of at least two other senior project members who
+can help if / when mentors are unavailable:
+
+- Project members in the `#outreach` Slack channel.
+- Also, students should look at: https://github.com/kata-containers/community/wiki/Areas-of-interest
+
+### Student task contingencies
+
+If the students are struggling, the following can help to keep them
+moving:
+
+- Arrange 1-on-1 meetings to discuss progress.
+
+- Form the students into larger groups.
+
+- Ensure the whole group of students are talking to each other
+  (ideally daily) to discuss progress and problems (in their time zone).
+
+- Point the students at reference material and code examples,
+  if possible.
+
+- If necessary, de-prioritise some of the functionality:
+  - This will make the task simpler, and thus more achievable.
+  - Get the students to raise a GitHub issue for the missing
+    functionality so that others can work on this in the future.
+
+- Worst case, get them to change to a simpler task.
+
+  Ideally, they would complete the simpler task (which will raise
+  their confidence), and then they can work on a second simpler task.
+
 ## Weekly meeting
 
 ### General agenda for weekly meeting
