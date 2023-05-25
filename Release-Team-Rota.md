@@ -20,8 +20,10 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2022-12-19 | [fidencio] | release [3.0.1](https://github.com/kata-containers/kata-containers/releases/tag/3.0.1); pre-release [3.1.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/3.1.0-alpha1) |
 | 2023-02-13 | [amshinde] | release [3.0.2](https://github.com/kata-containers/kata-containers/releases/tag/3.0.1); pre-release [3.1.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/3.1.0-rc0) |
 | 2023-03-24 | [gkurz] | release [3.1.0](https://github.com/kata-containers/kata-containers/releases/tag/3.1.0); pre-release [3.2.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0-alpha0) |
-| 2023-05-06 | [fidencio] | release [3.1.1](https://github.com/kata-containers/kata-containers/releases/tag/3.1.1); pre-release [3.2.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0-alpha1) | 
-| 2023-06-09 | [bergwolf] | release [3.1.2](https://github.com/kata-containers/kata-containers/releases/tag/3.1.2); pre-release [3.2.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0-rc0) |
+| 2023-05-06 | [fidencio] | release [3.1.1](https://github.com/kata-containers/kata-containers/releases/tag/3.1.1); pre-release [3.2.0-alpha1](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0-alpha1) |
+| 2023-05-19 | [fidencio] | release [3.1.2](https://github.com/kata-containers/kata-containers/releases/tag/3.1.2) |
+| 2023-05-23 | [fidencio] | pre-release [3.2.0-alpha2](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0-alpha2) ; pre-release [3.2.0-alpha3](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0-alpha3) |
+| 2023-06-09 | [bergwolf] | release [3.1.3](https://github.com/kata-containers/kata-containers/releases/tag/3.1.2); pre-release [3.2.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0-rc0) |
 | 2023-07-06 | HELP NEEDED | release [3.2.0](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0); pre-release [3.3.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/3.3.0-alpha0) |
 
 
