@@ -17,7 +17,9 @@ start.
 | ☐ | Initially | Agree project start and end dates | Discuss if there is any "wiggle room" (end date flexibility) |
 | ☐ | A few days before start date (latest) | Provide details of the students who will be involved | Name, email address, GitHub username and Slack ID |
 | ☐ | Before contacting mentors | Discuss timezones differences | :warning: Mentors could be anywhere in the world, so timezones must overlap within "normal work hours" :warning: |
-| ☐ | 4-8 weeks (minimum) before start date | Provide details to mentors and get their written agreement to attend | Mentors dedicate a **lot** of time to these projects in addition to their normal day jobs, so must be able to plan for a project well in advance.<br/><br/>:warning: Do not assume mentors will be available unless you have their agreement :warning:|
+| ☐ | As early as possible | Provide full details to mentors | |
+| ☐ | As early as possible | Identify two "free periods" for all students which could be used for a weekly meeting with the mentors | Each period should be at least one hour in duration. Doing this before the project start saves time for the students and mentors |
+| ☐ | 4-8 weeks (minimum) before start date | Get mentors written agreement to attend | Mentors dedicate a **lot** of time to these projects in addition to their normal day jobs, so must be able to plan for a project well in advance.<br/><br/>:warning: Do not assume mentors will be available unless you have their agreement :warning:|
 
 ### Optional checklist
 
@@ -30,4 +32,3 @@ encourage you to complete these tasks too:
 | ☐ | After initial agreement | Create contingency plan in case hardware not available or students absent / mentors unavailable | Identify at least one "backup mentor" |
 | ☐ | 3 weeks before start date | Meeting with the coordinator and the mentors to talk through the ["pre-flight checklist"](Outreach-preflight-checklist) | Allows time to arrange for hardware, _etc_ |
 | ☐ | 1 week before start date | Meeting with coordinator, students and mentor to talk through the ["pre-flight checklist"](Outreach-preflight-checklist) | Sets expectation and helps students get "up to speed" to help project run smoothly with no surprises! |
-| ☐ | As early as possible | Try to identify two "free periods" for all students which could be used for a weekly meeting with the mentors | Each period should be at least one hour in duration. Doing this before the project start saves time for the students and mentors |
