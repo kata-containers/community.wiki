@@ -7,11 +7,11 @@ contributions under the guidance of senior members of the project.
 
 ## If you want to be involved in a Kata Containers Outreach project
 
-Please get in contact with Treva!
+### Outreach coordinators
 
 | Name / mail | Location | Timezone | Role | GitHub ID | Slack ID | Fastest contact method |
 |-|-|-|-|-|-|-|
-| Treva N. Williams | East Coast US | EST | Coordinator | [OGtrilliams] | `@trilliams` | Slack |
+| Ildiko Vancsa | | | Coordinator | [ildikov] | `@Ildiko Vancsa` | Slack |
 
 ## Starting point
 
