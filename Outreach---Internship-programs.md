@@ -1,3 +1,5 @@
+Details of current and previous [[Outreach]] projects:
+
 | Program | Duration | Number of students | Hours of dedication (students) | Notes |
 |-|-|-|-|-|
 | [NDSU Capstone Class](https://csprojects.cs.ndsu.nodak.edu/capstone/) | January - May 2023 | 4-6 Students in their last year of university | 4-6 hours a week/student | <ul><li>**Dev Phase 1**: January - 3 March</li><li>**Dev Phase 2**: 6 March - 15 April</li><li>**Finalize phase**: 16 April - 3 May</li><li>**NDSU Engineering Expo** (end of project): May 4</li></ul> |
