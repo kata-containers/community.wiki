@@ -30,5 +30,6 @@ encourage you to complete these tasks too:
 | Done? | When? | Task | Notes |
 |-|-|-|-|
 | ☐ | After initial agreement | Create contingency plan in case hardware not available or students absent / mentors unavailable | Identify at least one "backup mentor" |
+| ☐ | As early as possible | Provide student skill levels and areas to focus on to mentors | Invaluable information that will help the mentors tailor the experience to make the tasks fun and suitably challenging, but achievable |
 | ☐ | 3 weeks before start date | Meeting with the coordinator and the mentors to talk through the ["pre-flight checklist"](Outreach-preflight-checklist) | Allows time to arrange for hardware, _etc_ |
 | ☐ | 1 week before start date | Meeting with coordinator, students and mentor to talk through the ["pre-flight checklist"](Outreach-preflight-checklist) | Sets expectation and helps students get "up to speed" to help project run smoothly with no surprises! |
