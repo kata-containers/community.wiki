@@ -7,6 +7,10 @@ contributions under the guidance of senior members of the project.
 
 ## If you want to be involved in a Kata Containers Outreach project
 
+To be considered for a Kata Containers outreach project, please
+contact an Outreach Coordinator. They will arrange to work through the
+[Outreach Planning Checklist](Outreach-planning-checklist) with you.
+
 ### Outreach coordinators
 
 | Name / mail | Location | Timezone | Role | GitHub ID | Slack ID | Fastest contact method |
