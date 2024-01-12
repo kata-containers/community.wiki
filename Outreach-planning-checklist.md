@@ -15,7 +15,7 @@ start.
 |-|-|-|-|
 | ☐ | Initially | Discuss and agree the content with a coordinator | |
 | ☐ | Initially | Agree project start and end dates | |
-| ☐ | Latest: a few days before start date | Provide details of the students who will be involved | Name, email address, GitHub username and Slack ID |
+| ☐ | A few days before start date (latest) | Provide details of the students who will be involved | Name, email address, GitHub username and Slack ID |
 | ☐ | 4-8 weeks (minimum) before start date | Provide details to mentors and get their written agreement to attend |
 
 ### Optional checklist
