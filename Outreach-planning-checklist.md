@@ -17,7 +17,7 @@ start.
 | ☐ | Initially | Agree project start and end dates | Discuss if there is any "wiggle room" (end date flexibility) |
 | ☐ | A few days before start date (latest) | Provide details of the students who will be involved | Name, email address, GitHub username and Slack ID |
 | ☐ | Before contacting mentors | Discuss timezones differences | :warning: Mentors could be anywhere in the world, so timezones must overlap within "normal work hours" :warning: |
-| ☐ | 4-8 weeks (minimum) before start date | Provide details to mentors and get their written agreement to attend |
+| ☐ | 4-8 weeks (minimum) before start date | Provide details to mentors and get their written agreement to attend | Mentors dedicate a **lot** of time to these projects in addition to their normal day jobs, so must be able to plan for a project well in advance |
 
 ### Optional checklist
 
