@@ -28,3 +28,5 @@ contributions under the guidance of senior members of the project.
 ## Current and previous outreach projects
 
 See the [list of Outreach Internship programmes](Outreach---Internship-programs).
+
+[ildikov]: https://github.com/ildikov
