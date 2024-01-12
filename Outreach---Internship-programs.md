@@ -94,6 +94,7 @@ Mentors: [fidencio] [jodh-intel]
 ## See also
 
 - [[Outreach]]
+- [[Outreach-planning-checklist]]
 - [[Outreach-preflight-checklist]] 
 - [[Outreach-student-checklist]] 
 - [[Outreach-student-your-first-pr]]
