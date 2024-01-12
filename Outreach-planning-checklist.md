@@ -13,9 +13,10 @@ start.
 
 | Done? | When? | Task | Notes |
 |-|-|-|-|
-| ☐ | Initially | Discuss and agree the content with a coordinator | |
+| ☐ | Initially | Discuss and agree the content with a coordinator | We can be flexible, but the current Kata focus is on rust programming |
 | ☐ | Initially | Agree project start and end dates | |
 | ☐ | A few days before start date (latest) | Provide details of the students who will be involved | Name, email address, GitHub username and Slack ID |
+| ☐ | Before contacting mentors | Discuss timezones differences | Mentors could be anywhere in the world, so timezones must overlap within "normal work hours" |
 | ☐ | 4-8 weeks (minimum) before start date | Provide details to mentors and get their written agreement to attend |
 
 ### Optional checklist
