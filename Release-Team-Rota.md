@@ -30,13 +30,13 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2024-03-20 | [fidencio]/[gkurz]/[stevenhorsman] | 3.3.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.3.0) |
 | 2024-04-19 | [sprt] | 3.4.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.4.0) |
 | 2024-05-15 | [fidencio] | 3.5.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.5.0) |
-| 2024-06    |  | 3.6.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.6.0) |
+| 2024-06    | [zvonkok]/[ananos] | 3.6.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.6.0) |
 Potential future dates/releases
 | 2024-07    |  | 3.7.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.7.0) |
 | 2024-08    |  | 3.8.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.8.0) |
 | 2024-09    |  | 3.9.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.9.0) |
 
-
+[ananos]: https://github.com/ananos
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
 [bpradipt]: https://github.com/bpradipt
@@ -56,5 +56,8 @@ Potential future dates/releases
 [raravena80]: https://github.com/raravena80
 [sboeuf]: https://github.com/sboeuf
 [sameo]: https://github.com/sameo
-[ydjainopensource]: https://github.com/ydjainopensource
 [snir911]: https://github.com/snir911
+[sprt]: https://github.com/sprt
+[stevenhorsman]: https://github.com/stevenhorsman
+[ydjainopensource]: https://github.com/ydjainopensource
+[zvonkok]: https://github.com/zvonkok
