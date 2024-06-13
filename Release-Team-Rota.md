@@ -2,13 +2,15 @@
 
 This Kata Containers project runs a rolling rota of members and volunteers who donate some of their time to make releases of the Kata Containers project. 
 
-If you wish to help out and want to be added to the below rota, please notify the Kata team via the kata developers mailing list. 
+If you wish to help out and want to be added to the below rota, please update the rota, or reach out on slack.
+
+For an understanding on the requirement and guide to the release, please refer to the [Release Process doc](https://github.com/kata-containers/kata-containers/blob/main/docs/Release-Process.md)
 
 > **Note** Do not edit the dates of other members slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
 
 ## The Rota
 
-The Rota is divided into three main regions of the world, the aim being to try and spread the teams availability evenly across timezones. This is not a strict rule, but if you can, please try to pair yourself up with members from different timezones than yourself.
+Starting with the 3.3.0 release we are aiming to do a release every month, around the middle of the month, so some slots for future release can be kept in the rota:
 
 <!--
  TIP: a single [username] is enough!
