@@ -27,6 +27,15 @@ The Rota is divided into three main regions of the world, the aim being to try a
 | 2023-08-02 | [fidencio] | pre-release [3.2.0-rc0](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0-rc0) |
 | 2023-10-23 | [gkurz] | release [3.2.0](https://github.com/kata-containers/kata-containers/releases/tag/3.2.0) |
 | 2023-10-23 | [fidencio] | pre-release [3.3.0-alpha0](https://github.com/kata-containers/kata-containers/releases/tag/3.3.0-alpha0) |
+| 2024-03-20 | [fidencio]/[gkurz]/[stevenhorsman] | 3.3.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.3.0) |
+| 2024-04-19 | [sprt] | 3.4.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.4.0) |
+| 2024-05-15 | [fidencio] | 3.5.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.5.0) |
+| 2024-06    |  | 3.6.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.6.0) |
+Potential future dates/releases
+| 2024-07    |  | 3.7.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.7.0) |
+| 2024-08    |  | 3.8.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.8.0) |
+| 2024-09    |  | 3.9.0 (https://github.com/kata-containers/kata-containers/releases/tag/3.9.0) |
+
 
 [amshinde]: https://github.com/amshinde
 [bergwolf]: https://github.com/bergwolf
