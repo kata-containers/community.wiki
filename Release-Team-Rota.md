@@ -33,9 +33,9 @@ Starting with the 3.3.0 release we are aiming to do a release every month, aroun
 | 2024-04-19 | [sprt] | [3.4.0](https://github.com/kata-containers/kata-containers/releases/tag/3.4.0) |
 | 2024-05-15 | [fidencio] | [3.5.0](https://github.com/kata-containers/kata-containers/releases/tag/3.5.0) |
 | 2024-06-17 | [zvonkok]/[ananos] | [3.6.0](https://github.com/kata-containers/kata-containers/releases/tag/3.6.0) |
-Future releases, with potential dates
 | 2024-07-17 | [wainersm]/[beraldoleal] | [3.7.0](https://github.com/kata-containers/kata-containers/releases/tag/3.7.0) |
 | 2024-08-21 | [beraldoleal] | [3.8.0](https://github.com/kata-containers/kata-containers/releases/tag/3.8.0) |
+Future releases, with potential dates
 | 2024-09-19 | [emlima] | [3.9.0](https://github.com/kata-containers/kata-containers/releases/tag/3.9.0) |
 | 2024-10    | [sprt] | [3.10.0](https://github.com/kata-containers/kata-containers/releases/tag/3.9.0) |
 
