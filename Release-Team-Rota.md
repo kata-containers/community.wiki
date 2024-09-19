@@ -4,9 +4,12 @@ This Kata Containers project runs a rolling rota of members and volunteers who d
 
 If you wish to help out and want to be added to the below rota, please update the rota, or reach out on slack.
 
+> **Note:** You need to be a Kata Containers committer to run the release workload, so if you aren't, then
+you will need to find a buddy who is to partner with.
+
 For an understanding on the requirement and guide to the release, please refer to the [Release Process doc](https://github.com/kata-containers/kata-containers/blob/main/docs/Release-Process.md)
 
-> **Note** Do not edit the dates of other members slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
+> **Note:** Do not edit the dates of other member's slots without their prior consent, as not all members are available for all slots (vacations, other commitments etc.).
 
 ## The Rota
 
