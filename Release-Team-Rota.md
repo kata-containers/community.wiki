@@ -43,7 +43,7 @@ Starting with the 3.3.0 release we are aiming to do a release every month, aroun
 | 2024-10-28 | [fidencio]/[stevenhorsman]/[gkurz] | [3.10.1](https://github.com/kata-containers/kata-containers/releases/tag/3.10.1) |
 Future releases, with potential dates
 | 2024-11    | [stevenhorsman] | [3.11.0](https://github.com/kata-containers/kata-containers/releases/tag/3.11.0) |
-| 2024-12    | [zvonkok/sprt] | [3.12.0](https://github.com/kata-containers/kata-containers/releases/tag/3.12.0) |
+| 2024-12    | [zvonkok]/[sprt] | [3.12.0](https://github.com/kata-containers/kata-containers/releases/tag/3.12.0) |
 
 [ananos]: https://github.com/ananos
 [amshinde]: https://github.com/amshinde
