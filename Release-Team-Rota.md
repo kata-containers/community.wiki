@@ -41,11 +41,11 @@ Starting with the 3.3.0 release we are aiming to do a release every month, aroun
 | 2024-09-19 | [emlima] | [3.9.0](https://github.com/kata-containers/kata-containers/releases/tag/3.9.0) |
 | 2024-10-22 | [gkurz] | [3.10.0](https://github.com/kata-containers/kata-containers/releases/tag/3.10.0) |
 | 2024-10-28 | [fidencio]/[stevenhorsman]/[gkurz] | [3.10.1](https://github.com/kata-containers/kata-containers/releases/tag/3.10.1) |
-| 2024-11-20    | [stevenhorsman] | [3.11.0](https://github.com/kata-containers/kata-containers/releases/tag/3.11.0) |
+| 2024-11-20 | [stevenhorsman] | [3.11.0](https://github.com/kata-containers/kata-containers/releases/tag/3.11.0) |
 | 2024-12-18 | [zvonkok] | [3.12.0](https://github.com/kata-containers/kata-containers/releases/tag/3.12.0) |
 Future releases, with potential dates
-| 2025-01 |  |  |
-| 2025-02 |  |  |
+| 2025-01-16 | [gkurz] | 3.13.0 |
+| 2025-02 | [zvonkok] | 3.14.0 |
 | 2025-03 |  |  |
 | 2025-04 |  |  |
 
