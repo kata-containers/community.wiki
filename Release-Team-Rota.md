@@ -45,7 +45,7 @@ Starting with the 3.3.0 release we are aiming to do a release every month, aroun
 | 2024-12-18 | [zvonkok] | [3.12.0](https://github.com/kata-containers/kata-containers/releases/tag/3.12.0) |
 | 2025-01-16 | [zvonkok] | [3.13.0](https://github.com/kata-containers/kata-containers/releases/tag/3.13.0) |
 Future releases, with potential dates
-| 2025-02 | [gkurz] | 3.14.0 |
+| 2025-02 | ? | 3.14.0 |
 | 2025-03 | [stevenhorsman] | 3.15.0 |
 | 2025-04 |  |  |
 
