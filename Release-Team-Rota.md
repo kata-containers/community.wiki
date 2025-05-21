@@ -47,8 +47,8 @@ Starting with the 3.3.0 release we are aiming to do a release every month, aroun
 | 2025-02-17 | [ananos] | [3.14.0](https://github.com/kata-containers/kata-containers/releases/tag/3.14.0) |
 | 2025-03-20 | [stevenhorsman] | [3.15.0](https://github.com/kata-containers/kata-containers/releases/tag/3.15.0) |
 | 2025-04 | [zvonkok]  | [3.16.0](https://github.com/kata-containers/kata-containers/releases/tag/3.16.0) |
-| 2025-05 | [stevenhorsman] |  |
-| 2025-06 |  |  |
+| 2025-05 | [stevenhorsman] | [3.17.0](https://github.com/kata-containers/kata-containers/releases/tag/3.17.0) |
+| 2025-06 | [ananos] |  |
 | 2025-07 |  |  |
 
 [ananos]: https://github.com/ananos
