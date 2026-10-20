@@ -58,6 +58,17 @@ Starting with the 3.3.0 release we are aiming to do a release every month, aroun
 | 2025-12 | [wainersm] | [3.24.0](https://github.com/kata-containers/kata-containers/releases/tag/3.24.0) |
 | 2026-01 | [stevenhorsman] | [3.25.0](https://github.com/kata-containers/kata-containers/releases/tag/3.25.0) |
 | 2026-02 | [] | [3.26.0] |
+| ... | [] | ... |
+| 2026-09-15 | [stevenhorsman] | [4.2.0](https://github.com/kata-containers/kata-containers/releases/tag/3.25.0) |
+| 2026-10-20 | [fidencio] | [4.3.0] |
+| 2026-11-20 | [] | [4.4.0] |
+| 2026-12-15 | [] | [4.5.0] |
+| 2027-01-19 | [] | [4.6.0] |
+| 2027-02-16 | [] | [4.7.0] |
+| 2027-03-16 | [] | [4.8.0] |
+
+
+
 
 [ananos]: https://github.com/ananos
 [amshinde]: https://github.com/amshinde
