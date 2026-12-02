@@ -13,7 +13,7 @@ For an understanding on the requirement and guide to the release, please refer t
 
 ## The Rota
 
-We have scheduled releases once a month, on the Tuesday on/after 15th of the month. See https://github.com/kata-containers/kata-containers/blob/main/docs/Release-Process.md for more information.
+We have scheduled releases once a month, on the Tuesday on/after 15th of the month as per the Release process doc linked above.
 
 <!--
  TIP: a single [username] is enough!
