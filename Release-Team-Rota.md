@@ -25,7 +25,7 @@ We have scheduled releases once a month, on the Tuesday on/after 15th of the mon
 | 2026-10-20 | [fidencio] | [4.3.0](https://github.com/kata-containers/kata-containers/releases/tag/4.3.0) |
 | 2026-10-21 | [fidencio] | [4.3.1](https://github.com/kata-containers/kata-containers/releases/tag/4.3.1) |
 | 2026-11-17 | [stevenhorsman] | [4.4.0](https://github.com/kata-containers/kata-containers/releases/tag/4.4.0) |
-| 2026-12-15 | [] | [4.5.0] |
+| 2026-12-15 | [RuoqingHe] | [4.5.0] |
 | 2027-01-19 | [] | [4.6.0] |
 | 2027-02-16 | [] | [4.7.0] |
 | 2027-03-16 | [] | [4.8.0] |
@@ -51,6 +51,7 @@ We have scheduled releases once a month, on the Tuesday on/after 15th of the mon
 [jodh-intel]: https://github.com/jodh-intel
 [marcov]: https://github.com/marcov
 [raravena80]: https://github.com/raravena80
+[RuoqingHe]: https://github.com/RuoqingHe
 [sboeuf]: https://github.com/sboeuf
 [sameo]: https://github.com/sameo
 [snir911]: https://github.com/snir911
