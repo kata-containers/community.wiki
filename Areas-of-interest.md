@@ -170,12 +170,11 @@ repositories in question.
 | Slack channels | [ildikov] | | Managed by [OpenInfra] |
 | Etherpad docs | [OpenDev infra core](https://review.openstack.org/#/admin/groups/306,members) |  | |
 | [katacontainers.io website](https://katacontainers.io) and its [sources](https://github.com/kata-containers/www.katacontainers.io) | [jimmytipit], [iamweswilson], [ildikov] | | Managed by [OpenInfra] |
-| [Twitter handle](https://twitter.com/katacontainers) ? | [ClaireMassey] | | Managed by [OpenInfra] |
-| [Facebook page](https://www.facebook.com/KataContainers) ? | [ClaireMassey] | | Managed by [OIF].|
+| [Twitter handle](https://twitter.com/katacontainers) | [ildikov] | | Managed by [OpenInfra] |
 | [OBS](https://build.opensuse.org/project/show/home:katacontainers) | [marcov] | [jcvenegas] | http://download.opensuse.org/repositories/home:/katacontainers:/ |
 | github [katabot](https://github.com/katacontainersbot) | [chavafg] | [GabyCT]  | |
 | Kata docker hub | [egernst] | [mcastelino] [chavafg]  | https://hub.docker.com/u/katadocker |
-| Community [activity dashboard](https://katacontainers.biterg.io) | [ttx] [ClaireMassey] ([OIF]) | | Bitergia setup managed by [OIF]. |
+| Community [activity dashboard](https://insights.linuxfoundation.org/project/kata-containers) | [ildikov] | | Managed by [OpenInfra] and the LF |
 | packagecloud | [jcvenegas] [marcov] | [ttx] | Managed by [OIF]. |
 
 [agent]: https://github.com/kata-containers/agent
